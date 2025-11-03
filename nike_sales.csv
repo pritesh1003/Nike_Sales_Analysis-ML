@@ -1,0 +1,2001 @@
+Product_ID,Category,Discount,Region,Season,Marketing_Spend,Online_Sales,Units_Sold,Customer_Rating,Price,Sales_Performance
+Nike_0001,Accessories,26.05,Europe,Winter,39154.81,Yes,646,4,1790,High
+Nike_0002,Shoes,17.51,Africa,Autumn,26539.02,No,693,2.1,4749,Low
+Nike_0003,Accessories,33.87,Asia,Autumn,7009.75,Yes,755,2.2,1855,Low
+Nike_0004,Accessories,37.93,North America,Autumn,18930.17,No,304,3.1,1334,Low
+Nike_0005,Shoes,0.73,Asia,Winter,18153.64,No,924,1.9,12982,Low
+Nike_0006,Shoes,10.36,North America,Autumn,41498.93,Yes,444,4.5,11102,Low
+Nike_0007,Accessories,35.66,Africa,Summer,8940.9,Yes,284,1.3,3258,Low
+Nike_0008,Apparel,19.33,Africa,Spring,41255.39,Yes,597,2.8,5088,Low
+Nike_0009,Accessories,33.12,South America,Winter,35113.26,Yes,317,4.4,4515,Low
+Nike_0010,Accessories,17.35,South America,Spring,37959.87,Yes,735,3.5,1576,Low
+Nike_0011,Accessories,19.54,South America,Summer,24449.59,No,952,2.2,2182,Low
+Nike_0012,Accessories,7.93,Africa,Autumn,35587.66,Yes,385,2.7,637,Low
+Nike_0013,Shoes,12.91,Europe,Spring,32406.3,Yes,167,3.8,7451,Low
+Nike_0014,Accessories,30.27,Africa,Summer,39604.11,Yes,823,4.9,2765,Low
+Nike_0015,Apparel,21.66,Asia,Summer,25104.64,No,213,4.6,7089,Low
+Nike_0016,Shoes,38.72,Africa,Spring,26277.15,Yes,998,2.4,3149,Low
+Nike_0017,Apparel,42.63,Africa,Winter,33960.93,No,670,5,6988,Low
+Nike_0018,Apparel,27.08,North America,Spring,9863.49,Yes,84,1,7876,Low
+Nike_0019,Apparel,37.91,North America,Winter,24631,Yes,389,1.1,4059,Low
+Nike_0020,Apparel,15.35,North America,Autumn,48737.79,Yes,750,4.3,5567,High
+Nike_0021,Shoes,20.75,Africa,Winter,6689.85,Yes,313,1.8,12327,Low
+Nike_0022,Shoes,35.64,Europe,Autumn,19220.21,Yes,71,1.2,8480,Low
+Nike_0023,Apparel,19.31,Asia,Spring,19134.94,Yes,579,1.9,4899,Low
+Nike_0024,Apparel,29.43,Asia,Autumn,33505.89,Yes,795,2.7,1688,Low
+Nike_0025,Shoes,9.27,Europe,Summer,9761.02,Yes,117,3.9,14085,Low
+Nike_0026,Shoes,29.99,Europe,Autumn,33284.48,Yes,196,3.5,14047,Low
+Nike_0027,Shoes,43.08,Asia,Winter,9276.81,No,996,2,13624,Low
+Nike_0028,Accessories,43.43,South America,Winter,9272.91,Yes,238,3,4488,Low
+Nike_0029,Accessories,36.22,North America,Winter,37768.25,Yes,57,4.7,3081,Low
+Nike_0030,Accessories,37.29,North America,Autumn,19586.08,No,840,4.3,4817,Low
+Nike_0031,Apparel,27.9,Asia,Winter,48984.03,No,277,2.3,5428,Low
+Nike_0032,Accessories,29.23,Europe,Winter,6680.88,No,736,4.9,4799,High
+Nike_0033,Apparel,6.68,South America,Summer,25029.8,Yes,811,3.8,4960,High
+Nike_0034,Apparel,22.19,Asia,Autumn,10091.12,No,263,1.2,7711,Low
+Nike_0035,Accessories,22.54,North America,Summer,20812.05,Yes,966,1.1,606,Low
+Nike_0036,Apparel,47.92,Africa,Winter,49920.01,Yes,879,1.7,2070,Low
+Nike_0037,Accessories,21.55,Europe,Winter,44997.91,No,96,3.9,4442,Low
+Nike_0038,Accessories,27.47,Africa,Winter,7174.6,Yes,190,1.7,4084,Low
+Nike_0039,Shoes,26.66,Asia,Autumn,30346.51,Yes,34,3,6375,Low
+Nike_0040,Accessories,31.84,North America,Spring,34152,Yes,967,1.4,3488,Low
+Nike_0041,Shoes,37.41,South America,Winter,14429.06,No,397,4.7,13307,Low
+Nike_0042,Accessories,11.25,Africa,Winter,11529.75,Yes,231,2.4,822,Low
+Nike_0043,Accessories,26.44,South America,Winter,45697.15,Yes,999,4.6,1326,High
+Nike_0044,Shoes,41.3,North America,Winter,48596.74,Yes,406,4.8,6941,Low
+Nike_0045,Shoes,23.16,Africa,Autumn,49635.18,Yes,947,1,13121,Low
+Nike_0046,Accessories,13.92,South America,Spring,40539.28,No,520,2.9,946,Low
+Nike_0047,Apparel,32.74,South America,Spring,34857.59,Yes,570,1.1,3000,Low
+Nike_0048,Shoes,41.19,Africa,Spring,20557.86,Yes,855,4.6,9497,Low
+Nike_0049,Apparel,3.16,North America,Winter,12712.92,No,449,3.1,5695,Low
+Nike_0050,Apparel,38.84,South America,Winter,8554.13,Yes,184,1.3,6305,Low
+Nike_0051,Apparel,41.08,Asia,Spring,36198.39,Yes,913,1.4,5231,Low
+Nike_0052,Shoes,23.08,Africa,Spring,40312.55,No,320,2.5,5620,Low
+Nike_0053,Apparel,49.17,Europe,Winter,42190.41,Yes,993,4.8,1388,Low
+Nike_0054,Shoes,39.34,Europe,Winter,46119.43,Yes,283,3.8,10056,Low
+Nike_0055,Apparel,38.68,North America,Summer,44596.83,No,44,4.5,3080,Low
+Nike_0056,Accessories,37.39,Asia,Summer,49988.36,No,226,2.5,1750,Low
+Nike_0057,Accessories,7.53,South America,Summer,15982.88,No,730,1.2,2866,Low
+Nike_0058,Shoes,10.86,Europe,Spring,39348.84,No,681,4.9,6168,High
+Nike_0059,Accessories,23.2,North America,Autumn,31390.68,No,417,1.1,2487,Low
+Nike_0060,Accessories,13.2,Asia,Winter,16756.03,No,528,4.8,938,High
+Nike_0061,Apparel,20.76,Asia,Summer,49185.74,No,278,2.5,1634,Low
+Nike_0062,Shoes,44.42,North America,Autumn,45405.41,Yes,647,1,13878,Low
+Nike_0063,Apparel,41.22,North America,Winter,10783.21,Yes,484,3.8,4529,Low
+Nike_0064,Apparel,31.5,South America,Autumn,6177.13,No,889,4.9,5537,Low
+Nike_0065,Apparel,42.91,North America,Spring,35974.88,Yes,334,4.9,4219,Low
+Nike_0066,Apparel,39.19,South America,Spring,32185.88,Yes,365,1.6,5289,Low
+Nike_0067,Apparel,21.45,South America,Spring,47111.7,Yes,99,1.7,5261,Low
+Nike_0068,Apparel,10.05,Africa,Summer,15530.24,Yes,51,3.3,3738,Low
+Nike_0069,Apparel,25.71,Asia,Winter,8797.46,Yes,374,3.5,5661,Low
+Nike_0070,Shoes,36.81,Asia,Spring,16664.69,No,680,4,11041,Low
+Nike_0071,Accessories,21.82,Asia,Summer,5851.74,No,211,1.7,4414,Low
+Nike_0072,Apparel,33.34,Africa,Summer,6615.17,No,375,4.8,6656,Low
+Nike_0073,Apparel,4.72,South America,Summer,46168.6,No,803,3.6,4740,High
+Nike_0074,Apparel,37.4,South America,Summer,20840.75,Yes,991,4.4,5208,Low
+Nike_0075,Apparel,40.64,North America,Spring,23486.41,Yes,853,3.2,4963,Low
+Nike_0076,Apparel,35.34,Africa,Summer,5826.72,Yes,297,2.7,5704,Low
+Nike_0077,Apparel,48.36,North America,Spring,17173.48,Yes,612,4.9,3357,Low
+Nike_0078,Accessories,41.33,Africa,Spring,41212.67,Yes,490,3.3,3953,Low
+Nike_0079,Accessories,45.15,North America,Summer,32697.09,Yes,646,4.5,3201,Low
+Nike_0080,Apparel,46.68,Europe,Spring,38920.13,Yes,510,4.8,6423,Low
+Nike_0081,Accessories,40.07,Asia,Winter,25124.62,Yes,647,3.7,2897,Low
+Nike_0082,Shoes,33.71,Asia,Winter,18937.81,No,61,3.2,13336,Low
+Nike_0083,Apparel,0.29,South America,Autumn,26726.45,Yes,925,1,1667,Low
+Nike_0084,Shoes,23.29,Europe,Winter,19538.2,Yes,112,1.2,3159,Low
+Nike_0085,Shoes,28.56,Asia,Spring,42753.7,Yes,370,1.8,11626,Low
+Nike_0086,Apparel,15.2,South America,Spring,18395.32,Yes,433,1.7,7711,Low
+Nike_0087,Accessories,15.91,Europe,Winter,34689.36,Yes,708,2,2054,Low
+Nike_0088,Shoes,48.06,Asia,Summer,11164.2,Yes,214,2.2,6714,Low
+Nike_0089,Apparel,44.59,North America,Summer,35908.99,Yes,23,2.4,4241,Low
+Nike_0090,Shoes,42.46,Africa,Spring,46098.49,No,949,2.7,13621,Low
+Nike_0091,Shoes,20.3,Europe,Summer,32386.24,Yes,625,1.4,9590,Low
+Nike_0092,Shoes,0.68,South America,Autumn,30193.49,No,638,1.2,14796,Low
+Nike_0093,Shoes,4.01,Europe,Autumn,48250.32,No,479,3.7,13559,Low
+Nike_0094,Accessories,15.61,South America,Winter,33232.84,Yes,475,3.1,593,Low
+Nike_0095,Shoes,0.79,Europe,Winter,16679.77,No,313,2.8,10562,Low
+Nike_0096,Shoes,0.86,South America,Summer,18157.6,Yes,614,3.5,3567,Low
+Nike_0097,Shoes,45.83,Asia,Spring,36738.8,Yes,436,4.3,12361,Low
+Nike_0098,Accessories,35.31,North America,Winter,38094.65,Yes,665,2.7,4676,Low
+Nike_0099,Shoes,15.45,Asia,Autumn,18657.33,No,119,3.6,12231,Low
+Nike_0100,Shoes,6.63,North America,Winter,20540.48,Yes,684,4.8,10597,High
+Nike_0101,Accessories,25.58,Asia,Winter,49597.54,No,574,4.4,1554,High
+Nike_0102,Accessories,0.27,Asia,Autumn,9587.86,No,939,2.7,2163,Low
+Nike_0103,Accessories,46.92,Europe,Spring,23209.03,No,524,3.6,961,Low
+Nike_0104,Shoes,20.74,Africa,Winter,7810.14,Yes,77,1.7,4702,Low
+Nike_0105,Accessories,20.12,South America,Winter,41948.53,No,255,3.2,2732,Low
+Nike_0106,Accessories,19.53,South America,Winter,9155.56,Yes,398,4.9,3481,Low
+Nike_0107,Shoes,3.47,South America,Summer,35330.33,Yes,659,3.1,12327,Low
+Nike_0108,Accessories,31.92,North America,Winter,7541.75,No,317,4.7,1114,Low
+Nike_0109,Shoes,36.65,South America,Autumn,35278.48,No,934,2.6,8857,Low
+Nike_0110,Apparel,33.81,South America,Spring,42936.66,Yes,361,5,3188,Low
+Nike_0111,Accessories,6.92,Europe,Spring,22946.97,Yes,808,3.3,3028,Low
+Nike_0112,Apparel,28.94,Asia,Autumn,28495.69,Yes,75,1.2,1881,Low
+Nike_0113,Shoes,28.47,South America,Summer,23069.38,Yes,469,3.3,3921,Low
+Nike_0114,Accessories,43.42,Africa,Autumn,18521.99,Yes,356,2.1,4728,Low
+Nike_0115,Shoes,18.96,South America,Spring,41146.85,Yes,334,1.1,5524,Low
+Nike_0116,Apparel,18.57,North America,Autumn,17240.12,Yes,942,4.3,5804,High
+Nike_0117,Shoes,30.93,North America,Summer,37532.45,No,676,2.1,6859,Low
+Nike_0118,Accessories,31.65,North America,Spring,14278.87,Yes,608,4.2,4478,Low
+Nike_0119,Accessories,23.46,South America,Summer,16243.42,No,42,2.2,1000,Low
+Nike_0120,Apparel,22.15,Europe,Autumn,20140.75,No,77,1.8,3052,Low
+Nike_0121,Shoes,24.71,Africa,Winter,31512.04,Yes,196,4.9,8689,Low
+Nike_0122,Accessories,43.05,South America,Autumn,25449,Yes,201,2.4,3819,Low
+Nike_0123,Apparel,23.06,Europe,Summer,38531.52,Yes,222,3.4,3896,Low
+Nike_0124,Accessories,47,Europe,Autumn,14610.53,No,609,3.4,1575,Low
+Nike_0125,Accessories,25.2,South America,Winter,5480.25,Yes,437,3.2,624,Low
+Nike_0126,Shoes,47.46,South America,Summer,39945.09,Yes,360,4.7,6935,Low
+Nike_0127,Accessories,41.64,Europe,Autumn,41974.22,Yes,117,3.7,2452,Low
+Nike_0128,Shoes,18.12,Europe,Summer,7676.61,Yes,249,2.6,8650,Low
+Nike_0129,Accessories,43.18,Europe,Summer,32490.84,Yes,225,4.4,2080,Low
+Nike_0130,Apparel,5.5,South America,Spring,22019.31,No,186,1.7,7667,Low
+Nike_0131,Accessories,46.25,Europe,Spring,40725.3,Yes,574,3.2,2789,Low
+Nike_0132,Shoes,31.58,North America,Summer,44348.65,No,339,4.8,12122,Low
+Nike_0133,Shoes,2.72,South America,Autumn,43295.17,No,570,3.5,4085,Low
+Nike_0134,Apparel,32.21,North America,Autumn,39974.19,Yes,890,4.3,4621,Low
+Nike_0135,Accessories,48.71,Asia,Autumn,17107.35,Yes,635,3.6,2992,Low
+Nike_0136,Accessories,3.49,South America,Winter,41535.03,No,459,4.4,1554,Low
+Nike_0137,Apparel,27.73,Asia,Summer,29006.53,No,616,4.8,3039,High
+Nike_0138,Accessories,37.39,Europe,Summer,7374.05,Yes,456,2.1,3801,Low
+Nike_0139,Accessories,40.51,Europe,Winter,25562.25,No,546,1.7,1417,Low
+Nike_0140,Shoes,20.69,Africa,Summer,47397.11,Yes,653,2.9,14996,Low
+Nike_0141,Accessories,10.21,Europe,Summer,44953.67,Yes,188,3.8,1537,Low
+Nike_0142,Accessories,2.12,Asia,Winter,9601.89,Yes,404,1.9,3098,Low
+Nike_0143,Apparel,28.99,Europe,Spring,38485.7,Yes,154,1,7443,Low
+Nike_0144,Apparel,22.65,South America,Summer,41260.68,Yes,885,2.4,4205,Low
+Nike_0145,Shoes,47.44,Europe,Winter,17212.47,Yes,971,4.9,7337,Low
+Nike_0146,Accessories,3.03,Africa,Autumn,26222.39,Yes,207,3.8,3463,Low
+Nike_0147,Accessories,34.27,Europe,Spring,36994.46,Yes,978,2.6,4453,Low
+Nike_0148,Accessories,1.25,Asia,Autumn,24756.87,No,846,1.8,729,Low
+Nike_0149,Shoes,8.57,Asia,Summer,10075.86,No,93,2.4,3707,Low
+Nike_0150,Shoes,22.68,Europe,Spring,36764.71,Yes,678,1.7,12487,Low
+Nike_0151,Apparel,22.74,Asia,Winter,46023.74,Yes,94,1.4,3379,Low
+Nike_0152,Shoes,34.29,Asia,Summer,34361.81,Yes,466,4.6,12835,Low
+Nike_0153,Accessories,45.51,Africa,Winter,39821.03,Yes,485,5,1417,Low
+Nike_0154,Accessories,31.95,South America,Spring,21126.31,Yes,262,1.7,3762,Low
+Nike_0155,Shoes,47.68,Africa,Autumn,13243.92,Yes,896,1.2,11002,Low
+Nike_0156,Accessories,44.08,North America,Summer,33924.81,No,81,2.3,2934,Low
+Nike_0157,Accessories,29.22,Africa,Summer,19749.7,No,232,2.8,4112,Low
+Nike_0158,Shoes,41.69,Europe,Winter,43703.31,Yes,285,1.8,10770,Low
+Nike_0159,Shoes,32.13,South America,Spring,10518.26,No,804,2.2,6582,Low
+Nike_0160,Accessories,3.93,Europe,Winter,24505.87,Yes,785,1.8,2635,Low
+Nike_0161,Accessories,37.03,North America,Spring,22852.74,Yes,255,4.1,1881,Low
+Nike_0162,Accessories,4.75,South America,Summer,47212.42,No,350,3.9,2563,Low
+Nike_0163,Apparel,29.7,Asia,Spring,11891.07,Yes,582,3.5,1667,Low
+Nike_0164,Apparel,35.13,Africa,Summer,5443.11,Yes,933,2.5,1349,Low
+Nike_0165,Apparel,3.33,Europe,Spring,15713.83,No,480,4.6,5487,Low
+Nike_0166,Shoes,11.54,North America,Autumn,41912.46,No,463,4.9,9849,Low
+Nike_0167,Apparel,45.78,Asia,Spring,14419.48,No,780,1.7,3594,Low
+Nike_0168,Shoes,30.82,Africa,Autumn,15839.51,No,974,1.9,5369,Low
+Nike_0169,Shoes,12.31,Asia,Spring,10845.45,No,978,3.1,4780,Low
+Nike_0170,Apparel,34.53,Africa,Spring,37194.63,Yes,16,1.4,1107,Low
+Nike_0171,Apparel,29.84,South America,Winter,8112.84,Yes,197,2.7,6951,Low
+Nike_0172,Apparel,25.08,Asia,Winter,19904.37,Yes,13,3.3,4519,Low
+Nike_0173,Accessories,48.81,Asia,Summer,17712.44,Yes,752,3.1,2244,Low
+Nike_0174,Apparel,34.17,Asia,Winter,29982.19,Yes,654,2.3,1688,Low
+Nike_0175,Accessories,18.77,South America,Spring,37868.73,Yes,916,3.2,4543,Low
+Nike_0176,Shoes,40,North America,Winter,28979.44,Yes,134,4.8,7590,Low
+Nike_0177,Accessories,44.23,Africa,Spring,46896.17,Yes,24,1.8,833,Low
+Nike_0178,Apparel,6.26,Asia,Autumn,47814.92,No,969,3.6,4097,High
+Nike_0179,Shoes,10.03,South America,Spring,21265.94,Yes,534,1.2,7018,Low
+Nike_0180,Shoes,10.81,North America,Summer,39995.62,Yes,639,1.3,13637,Low
+Nike_0181,Shoes,34.56,Africa,Autumn,38246.06,No,249,3.2,10952,Low
+Nike_0182,Accessories,30.15,South America,Summer,45183.41,No,784,1.4,3509,Low
+Nike_0183,Apparel,30.95,Africa,Summer,25157.46,Yes,369,1.1,2263,Low
+Nike_0184,Shoes,47.04,Asia,Summer,28871.29,Yes,527,1.7,3614,Low
+Nike_0185,Shoes,38.8,North America,Winter,23709.84,Yes,961,3.3,6570,Low
+Nike_0186,Shoes,6.4,South America,Summer,43266.96,Yes,329,3.8,3055,Low
+Nike_0187,Accessories,17.38,North America,Autumn,15336.6,Yes,240,1.8,4694,Low
+Nike_0188,Accessories,21.77,Asia,Spring,15786.91,Yes,955,3.7,1841,High
+Nike_0189,Apparel,19.8,North America,Summer,21767.23,Yes,39,1.7,1036,Low
+Nike_0190,Accessories,33.47,North America,Autumn,15365.43,Yes,543,3.5,984,Low
+Nike_0191,Shoes,44.59,Europe,Summer,30245.31,Yes,930,2.6,4096,Low
+Nike_0192,Apparel,15.3,North America,Spring,11052.05,No,165,3.6,7089,Low
+Nike_0193,Shoes,27.59,Africa,Autumn,19408.38,No,639,5,14434,High
+Nike_0194,Shoes,39.47,South America,Autumn,46105.01,Yes,861,4.8,8088,Low
+Nike_0195,Accessories,20.81,Europe,Spring,23415.15,Yes,944,1,2063,Low
+Nike_0196,Apparel,8.41,South America,Autumn,38670.52,Yes,972,4.5,6078,High
+Nike_0197,Accessories,23.75,South America,Spring,10105.8,Yes,910,1.3,1284,Low
+Nike_0198,Accessories,2.76,Asia,Autumn,16140.4,Yes,714,4.8,4077,High
+Nike_0199,Apparel,47.12,Asia,Autumn,41330.55,Yes,408,2.1,7811,Low
+Nike_0200,Shoes,3.74,Europe,Spring,39334.68,Yes,355,2.5,13913,Low
+Nike_0201,Shoes,21.92,Asia,Spring,22377.02,Yes,204,1.4,12487,Low
+Nike_0202,Apparel,26.49,Asia,Autumn,47947.86,Yes,177,1.4,7598,Low
+Nike_0203,Shoes,49.27,Asia,Autumn,45978.94,Yes,386,3.9,11455,Low
+Nike_0204,Apparel,8.3,South America,Spring,48303.53,Yes,498,4.8,2688,Low
+Nike_0205,Apparel,5.72,Europe,Winter,24256.16,Yes,760,3.4,6600,Low
+Nike_0206,Accessories,0.44,South America,Spring,13886.31,Yes,371,3.9,2920,Low
+Nike_0207,Apparel,7.78,Africa,Autumn,33199.64,Yes,491,4,1945,Low
+Nike_0208,Accessories,10.36,South America,Autumn,35814.79,Yes,253,2.1,4514,Low
+Nike_0209,Shoes,31.53,Africa,Autumn,10644.88,Yes,590,1.2,8743,Low
+Nike_0210,Shoes,10.99,North America,Spring,40391.74,Yes,616,1,12326,Low
+Nike_0211,Shoes,1.03,North America,Autumn,5812.71,Yes,598,2.4,5045,Low
+Nike_0212,Shoes,41.33,Africa,Winter,26722.78,Yes,180,2,9798,Low
+Nike_0213,Accessories,18.28,Africa,Summer,19895.73,Yes,522,1.2,2073,Low
+Nike_0214,Shoes,17.68,South America,Winter,38313.64,Yes,415,1.7,11168,Low
+Nike_0215,Apparel,15.12,Africa,Spring,19074.23,No,583,1.5,2041,Low
+Nike_0216,Apparel,48.77,Europe,Autumn,42206.32,No,216,4.7,5094,Low
+Nike_0217,Apparel,8.51,North America,Spring,31772.91,No,163,1.6,2360,Low
+Nike_0218,Accessories,44.91,North America,Summer,40725.2,Yes,795,3.2,4267,Low
+Nike_0219,Shoes,38.84,Africa,Spring,49520.33,No,57,3.4,3707,Low
+Nike_0220,Shoes,3.82,Asia,Autumn,35562.13,Yes,658,3.2,13062,Low
+Nike_0221,Shoes,49.34,Asia,Summer,49322.76,Yes,10,1.4,11406,Low
+Nike_0222,Accessories,13.57,Africa,Summer,6297.63,Yes,756,2.3,4030,Low
+Nike_0223,Apparel,4.93,Europe,Autumn,20216.3,No,914,1.2,4123,Low
+Nike_0224,Apparel,41.47,Asia,Autumn,9853.4,Yes,777,2.6,6485,Low
+Nike_0225,Shoes,35.33,Africa,Autumn,16803.72,No,416,1.8,8439,Low
+Nike_0226,Apparel,30.86,Europe,Spring,42749.96,Yes,116,3.2,6578,Low
+Nike_0227,Apparel,7.8,Europe,Winter,6454.55,Yes,182,3.8,7595,Low
+Nike_0228,Accessories,23.92,South America,Spring,28408.23,Yes,515,3.1,4084,Low
+Nike_0229,Accessories,39.03,Europe,Spring,30520.79,Yes,139,2.7,3509,Low
+Nike_0230,Accessories,15.18,Asia,Winter,30251.8,Yes,407,2.5,1284,Low
+Nike_0231,Accessories,15.58,Asia,Autumn,26388.37,Yes,303,4.4,1143,Low
+Nike_0232,Shoes,0.16,Africa,Autumn,40577.13,Yes,561,1.9,14152,Low
+Nike_0233,Accessories,8.71,Africa,Winter,11009.44,Yes,456,3.9,3851,Low
+Nike_0234,Apparel,43.77,Europe,Winter,18975.97,Yes,859,4,5626,Low
+Nike_0235,Shoes,22.09,North America,Spring,32707.67,No,25,2.7,9998,Low
+Nike_0236,Apparel,49.21,South America,Summer,36092.81,Yes,648,2.2,4952,Low
+Nike_0237,Apparel,19.79,North America,Winter,23186.68,Yes,894,2.9,4133,Low
+Nike_0238,Apparel,35.76,Europe,Spring,44391.71,Yes,358,1.4,7375,Low
+Nike_0239,Accessories,14.1,Europe,Summer,23697.2,Yes,212,1.2,555,Low
+Nike_0240,Accessories,18.19,North America,Autumn,23124.93,No,143,1.4,4357,Low
+Nike_0241,Shoes,9.54,South America,Autumn,6629.33,No,780,1.7,5675,Low
+Nike_0242,Shoes,17.35,North America,Spring,29801.36,Yes,535,3,13946,Low
+Nike_0243,Accessories,27.36,Africa,Spring,36890.64,Yes,517,4.4,1135,High
+Nike_0244,Apparel,49.59,Asia,Winter,10149.72,No,75,1.9,2525,Low
+Nike_0245,Shoes,33.21,Africa,Autumn,18744.47,No,489,4.7,4749,Low
+Nike_0246,Accessories,9.96,Asia,Spring,40156.56,No,872,4.8,4014,High
+Nike_0247,Accessories,2.25,Europe,Autumn,21466.37,No,468,4.8,4125,Low
+Nike_0248,Accessories,6.32,South America,Autumn,15872.11,Yes,351,4.4,3412,Low
+Nike_0249,Apparel,28.13,North America,Winter,35249.03,Yes,716,2.5,6578,Low
+Nike_0250,Accessories,38.26,South America,Summer,13854.14,Yes,635,1.3,2115,Low
+Nike_0251,Accessories,47.02,North America,Winter,45304.38,Yes,168,3.3,1749,Low
+Nike_0252,Accessories,0.79,Africa,Spring,9751.93,Yes,170,3.2,3414,Low
+Nike_0253,Accessories,26.14,Africa,Winter,36794.74,Yes,263,4.4,3884,Low
+Nike_0254,Shoes,23.54,North America,Winter,27479.69,Yes,993,5,3610,High
+Nike_0255,Shoes,32.8,South America,Autumn,44146.83,Yes,906,3,13076,Low
+Nike_0256,Accessories,27.98,North America,Winter,10678.78,Yes,949,2.4,3241,Low
+Nike_0257,Apparel,34.35,Europe,Spring,35505.27,Yes,536,1.7,5049,Low
+Nike_0258,Shoes,32.9,Africa,Summer,30742.46,Yes,558,1,14855,Low
+Nike_0259,Accessories,5.85,Europe,Winter,26604.06,No,164,3,4658,Low
+Nike_0260,Shoes,39.99,Africa,Winter,27113.33,No,495,3.2,9444,Low
+Nike_0261,Shoes,6.16,Africa,Summer,37488.96,Yes,441,4.3,3975,Low
+Nike_0262,Apparel,34.93,Asia,Spring,47198.37,Yes,36,3,1122,Low
+Nike_0263,Accessories,20.81,Europe,Spring,9106.32,Yes,21,4.7,4652,Low
+Nike_0264,Accessories,25.69,Europe,Winter,5877.62,Yes,76,3.5,3923,Low
+Nike_0265,Apparel,45.16,Asia,Autumn,41256.72,Yes,551,4.4,6887,Low
+Nike_0266,Apparel,44.49,South America,Winter,9867.62,Yes,105,1.6,6001,Low
+Nike_0267,Accessories,40.89,Europe,Summer,49401.36,No,224,4.4,4760,Low
+Nike_0268,Accessories,25.51,North America,Summer,32870.67,Yes,203,3.7,2478,Low
+Nike_0269,Apparel,36.81,Asia,Summer,34288.99,Yes,656,1.7,5661,Low
+Nike_0270,Shoes,25.64,Europe,Winter,13950.13,Yes,299,1.8,13614,Low
+Nike_0271,Shoes,43.48,South America,Winter,15814.05,Yes,553,4.7,9030,Low
+Nike_0272,Apparel,20.14,Europe,Spring,34670.76,Yes,894,1.1,7038,Low
+Nike_0273,Shoes,48.51,Africa,Autumn,45937.71,No,48,2.9,9331,Low
+Nike_0274,Apparel,46.62,North America,Winter,49207.57,Yes,873,2.3,4739,Low
+Nike_0275,Shoes,37.08,Asia,Spring,13911.39,Yes,948,3.7,13350,Low
+Nike_0276,Shoes,13.97,Africa,Winter,11035.38,Yes,948,4.4,11174,High
+Nike_0277,Accessories,6.58,South America,Spring,7538.06,Yes,215,2.4,2920,Low
+Nike_0278,Accessories,42.74,Africa,Spring,44073.37,Yes,908,2.7,3173,Low
+Nike_0279,Shoes,8.27,Africa,Autumn,18262.17,Yes,951,4.9,13418,High
+Nike_0280,Shoes,42.71,South America,Winter,5081.54,Yes,937,4.1,8396,Low
+Nike_0281,Accessories,24.54,Africa,Spring,15071.81,Yes,564,4.6,2043,High
+Nike_0282,Accessories,20.33,Asia,Summer,20319.85,No,493,2.8,3284,Low
+Nike_0283,Accessories,45.16,Europe,Summer,49594.38,Yes,346,1.9,2583,Low
+Nike_0284,Apparel,30.19,Africa,Summer,28559.37,Yes,505,2.6,1244,Low
+Nike_0285,Shoes,28.83,Asia,Autumn,14212.13,Yes,780,3.9,9497,High
+Nike_0286,Accessories,27.94,Europe,Spring,20066.83,Yes,258,1.4,4020,Low
+Nike_0287,Shoes,18.56,Europe,Autumn,19863.85,Yes,83,2.1,4867,Low
+Nike_0288,Apparel,39.28,Africa,Winter,5887.66,Yes,382,1.2,5487,Low
+Nike_0289,Apparel,12.64,Asia,Winter,11083.24,Yes,840,2.7,5418,Low
+Nike_0290,Accessories,46.94,Africa,Spring,36283.84,Yes,888,4.3,4725,Low
+Nike_0291,Apparel,44.7,South America,Summer,10411.29,Yes,817,1.1,3930,Low
+Nike_0292,Shoes,16.87,Europe,Spring,15383.04,Yes,795,3.7,7786,High
+Nike_0293,Accessories,36.47,Africa,Spring,20783.18,Yes,844,4.7,1375,Low
+Nike_0294,Shoes,28.66,Europe,Spring,39098.07,No,880,1.9,14217,Low
+Nike_0295,Shoes,16.88,Asia,Autumn,31208.04,No,711,3.8,14721,High
+Nike_0296,Apparel,49.43,North America,Winter,36005,Yes,147,4.9,4524,Low
+Nike_0297,Apparel,1.26,Africa,Spring,30515.55,Yes,957,4.8,7881,High
+Nike_0298,Apparel,12.63,Africa,Spring,35761.66,No,466,1.9,4984,Low
+Nike_0299,Apparel,26,Europe,Spring,5127.9,Yes,823,1.4,5255,Low
+Nike_0300,Apparel,26.1,Asia,Autumn,46890.42,Yes,832,1.6,4138,Low
+Nike_0301,Accessories,29.45,South America,Autumn,9991.41,No,951,3.8,4026,High
+Nike_0302,Shoes,37.58,Asia,Autumn,23281.21,Yes,852,3.9,4057,Low
+Nike_0303,Shoes,31.17,Africa,Spring,39696.73,No,453,3.7,7417,Low
+Nike_0304,Shoes,30.01,South America,Summer,24585.38,No,362,2.3,13036,Low
+Nike_0305,Shoes,2.68,Asia,Summer,47607.91,Yes,803,1.7,8565,Low
+Nike_0306,Apparel,18.83,North America,Summer,26041.5,No,420,3.3,6223,Low
+Nike_0307,Shoes,11.6,Europe,Winter,44372.27,Yes,687,2.9,10951,Low
+Nike_0308,Accessories,13.27,Asia,Spring,41487.27,Yes,799,3.9,4525,High
+Nike_0309,Accessories,27.72,Asia,Summer,49144.38,No,547,2.8,1542,Low
+Nike_0310,Shoes,9.98,North America,Summer,46694.65,Yes,991,2.4,4394,Low
+Nike_0311,Shoes,14.7,Africa,Summer,45415.57,No,462,2.2,7948,Low
+Nike_0312,Accessories,11.85,Europe,Spring,37922.2,No,428,1.8,2287,Low
+Nike_0313,Accessories,47.43,Asia,Summer,21514.92,No,459,2.1,2741,Low
+Nike_0314,Apparel,47.23,South America,Summer,9775.64,No,594,1.4,3536,Low
+Nike_0315,Accessories,30.5,Asia,Spring,35989.03,Yes,124,2.4,3433,Low
+Nike_0316,Apparel,46.23,Europe,Winter,49039.43,Yes,60,1.1,4228,Low
+Nike_0317,Apparel,39.29,Asia,Autumn,37697.2,No,378,1.7,5958,Low
+Nike_0318,Apparel,29.5,North America,Summer,46792.82,Yes,923,4,2602,High
+Nike_0319,Apparel,0.32,Asia,Autumn,41193.71,Yes,692,2.3,6970,Low
+Nike_0320,Apparel,38.63,Asia,Winter,12340.16,Yes,789,3.7,7834,Low
+Nike_0321,Shoes,35.12,South America,Winter,16214.17,No,524,3.9,12077,Low
+Nike_0322,Accessories,30.76,North America,Summer,20383.95,No,219,3.3,3509,Low
+Nike_0323,Apparel,38.02,North America,Spring,12571.72,Yes,897,4.8,1023,Low
+Nike_0324,Accessories,25.65,Asia,Winter,31174.31,Yes,912,1.1,3098,Low
+Nike_0325,Accessories,35.2,South America,Autumn,48895.27,Yes,911,4,3419,Low
+Nike_0326,Apparel,46.76,Asia,Autumn,39265.65,Yes,859,4.8,1860,Low
+Nike_0327,Shoes,18.79,Asia,Autumn,24052.4,Yes,822,4.4,14904,High
+Nike_0328,Apparel,35.41,Europe,Autumn,5202.7,Yes,904,1.7,6019,Low
+Nike_0329,Shoes,23.78,Europe,Winter,19097.42,Yes,863,2.3,5364,Low
+Nike_0330,Accessories,33.72,South America,Summer,28704.17,Yes,636,1.7,745,Low
+Nike_0331,Shoes,38.14,Africa,Summer,19591.29,Yes,688,3.4,5552,Low
+Nike_0332,Shoes,2.27,Europe,Autumn,9996.57,Yes,444,3.8,3402,Low
+Nike_0333,Shoes,32.33,Africa,Summer,24924.42,No,786,2.3,14092,Low
+Nike_0334,Accessories,11.34,North America,Autumn,16396.38,Yes,236,3.2,3621,Low
+Nike_0335,Accessories,33.5,Europe,Autumn,45915.46,Yes,672,3.8,1645,Low
+Nike_0336,Shoes,23.42,Europe,Spring,9578.95,Yes,277,2.7,4859,Low
+Nike_0337,Shoes,38.68,South America,Winter,7211.87,Yes,125,4.4,5816,Low
+Nike_0338,Apparel,6.17,Africa,Winter,5239.14,Yes,609,4.1,7771,High
+Nike_0339,Shoes,31.32,Europe,Autumn,19763.14,Yes,839,1.3,14336,Low
+Nike_0340,Apparel,13.92,Europe,Winter,34717.41,Yes,763,3.5,3484,Low
+Nike_0341,Shoes,42.65,South America,Summer,37868.62,Yes,369,1.9,14697,Low
+Nike_0342,Apparel,46.42,South America,Autumn,25396.78,No,338,3.2,7619,Low
+Nike_0343,Accessories,49.82,Africa,Spring,35794.79,Yes,854,4.8,2064,Low
+Nike_0344,Shoes,39.8,North America,Summer,21196.13,Yes,49,4.5,6570,Low
+Nike_0345,Shoes,37.69,North America,Spring,35051.28,No,191,2.6,5953,Low
+Nike_0346,Shoes,10.78,Asia,Spring,6826.82,Yes,499,2.2,8797,Low
+Nike_0347,Shoes,16.8,Europe,Winter,22583.88,No,218,1.9,4646,Low
+Nike_0348,Apparel,23.28,Africa,Winter,40588.24,No,912,3.1,2286,Low
+Nike_0349,Shoes,38.67,Europe,Autumn,41135.27,Yes,282,1.5,6468,Low
+Nike_0350,Accessories,45.75,Africa,Winter,37226.7,No,128,3.2,3076,Low
+Nike_0351,Accessories,9.46,Africa,Spring,14190.74,No,391,1,946,Low
+Nike_0352,Shoes,46.12,Africa,Spring,16124.23,No,955,2.3,3420,Low
+Nike_0353,Accessories,34.78,Europe,Summer,49823.99,Yes,545,1.9,3421,Low
+Nike_0354,Shoes,30.54,South America,Spring,9652.01,Yes,267,4.9,12715,Low
+Nike_0355,Shoes,9.99,Europe,Autumn,13129.82,No,492,3.9,11330,Low
+Nike_0356,Accessories,2.78,Africa,Autumn,10851.18,Yes,518,2.4,2938,Low
+Nike_0357,Shoes,28.42,Asia,Winter,19744.47,Yes,101,1.4,6062,Low
+Nike_0358,Accessories,32.58,North America,Winter,14457.91,Yes,988,3.1,3543,Low
+Nike_0359,Apparel,10.54,Africa,Winter,27395.96,Yes,170,1.9,6278,Low
+Nike_0360,Shoes,27.82,Asia,Autumn,26420.93,Yes,158,3.1,7526,Low
+Nike_0361,Apparel,42.82,South America,Spring,45567.75,No,126,4.3,2276,Low
+Nike_0362,Accessories,41.75,Africa,Winter,6563.3,No,467,3.5,3387,Low
+Nike_0363,Apparel,46.37,Asia,Summer,19394.58,Yes,574,3.5,4854,Low
+Nike_0364,Apparel,18.29,Africa,Winter,31849.61,No,823,3.2,2376,Low
+Nike_0365,Accessories,15.9,Europe,Autumn,32216.08,No,54,4.7,2519,Low
+Nike_0366,Apparel,37.47,Asia,Winter,26605.68,Yes,786,4.7,4395,Low
+Nike_0367,Apparel,21.56,Europe,Spring,41704.95,Yes,783,3.1,1138,Low
+Nike_0368,Accessories,4.38,Europe,Winter,7822.5,No,828,2.2,4526,Low
+Nike_0369,Apparel,14.14,Asia,Autumn,41696.95,Yes,243,2.8,7959,Low
+Nike_0370,Accessories,20.93,North America,Autumn,27263.94,No,384,1.7,3269,Low
+Nike_0371,Apparel,14.63,Asia,Summer,11019.23,No,556,3.5,2167,Low
+Nike_0372,Accessories,16.61,North America,Autumn,44856.59,Yes,859,3,4081,Low
+Nike_0373,Accessories,14.69,Africa,Summer,34215.3,Yes,958,1.4,2519,Low
+Nike_0374,Apparel,2.07,Africa,Spring,12359.56,Yes,924,1.8,2545,Low
+Nike_0375,Apparel,31.85,Asia,Autumn,6514.24,Yes,206,2.9,2012,Low
+Nike_0376,Apparel,29.86,Africa,Winter,11349.93,Yes,34,4.6,2749,Low
+Nike_0377,Shoes,32.67,South America,Spring,32395.91,No,404,3.3,10564,Low
+Nike_0378,Shoes,9.62,Europe,Winter,13068.33,Yes,723,3.7,12563,High
+Nike_0379,Shoes,14.78,Europe,Winter,15159.34,No,794,2.4,5793,Low
+Nike_0380,Accessories,30.98,North America,Winter,6131.29,Yes,45,3.3,1694,Low
+Nike_0381,Apparel,29.98,Africa,Spring,37531.88,No,483,2.8,6566,Low
+Nike_0382,Accessories,25.32,North America,Spring,41466.4,Yes,232,3.6,4869,Low
+Nike_0383,Shoes,17.52,Europe,Autumn,40858.17,No,873,1.2,12804,Low
+Nike_0384,Apparel,45.65,Europe,Winter,10740.57,No,798,3,3267,Low
+Nike_0385,Accessories,16.99,Africa,Summer,45648.55,Yes,539,2.2,1109,Low
+Nike_0386,Apparel,22.78,South America,Autumn,35252.55,No,197,2.3,5810,Low
+Nike_0387,Accessories,33.91,South America,Spring,45388.79,Yes,411,4.8,3232,Low
+Nike_0388,Apparel,27.15,Africa,Summer,25122.22,Yes,266,1.7,7794,Low
+Nike_0389,Shoes,17.34,Africa,Spring,24662.97,Yes,663,2.2,4694,Low
+Nike_0390,Shoes,21.78,North America,Summer,40304.14,No,145,3,14167,Low
+Nike_0391,Apparel,39.72,Africa,Autumn,9198.4,Yes,971,4.5,5970,Low
+Nike_0392,Accessories,13.91,South America,Summer,28439.33,Yes,828,2.7,2980,Low
+Nike_0393,Shoes,7.11,Africa,Autumn,42637.29,No,600,4,4535,High
+Nike_0394,Shoes,15.66,North America,Spring,42358.67,No,453,4.4,6299,Low
+Nike_0395,Shoes,42.48,North America,Summer,48025.98,Yes,427,2.2,12442,Low
+Nike_0396,Apparel,4.45,North America,Winter,36422.27,Yes,301,2.6,4346,Low
+Nike_0397,Apparel,49.58,North America,Winter,14349.68,Yes,583,2.4,2070,Low
+Nike_0398,Accessories,27.05,Asia,Spring,5912.61,No,138,4.3,4794,Low
+Nike_0399,Accessories,49.24,Africa,Summer,26573.71,No,350,1.2,4503,Low
+Nike_0400,Accessories,46.95,Europe,Winter,28116.67,Yes,819,2.2,3565,Low
+Nike_0401,Apparel,22.64,Africa,Autumn,15811.82,Yes,266,3.7,7209,Low
+Nike_0402,Apparel,9.92,Asia,Summer,10611.39,Yes,733,3.3,4717,Low
+Nike_0403,Accessories,8.24,North America,Summer,31379.37,No,575,2.7,4533,Low
+Nike_0404,Accessories,12,Asia,Winter,39391.51,Yes,696,3.2,2056,Low
+Nike_0405,Apparel,35.51,South America,Autumn,49691.93,Yes,109,1.8,6909,Low
+Nike_0406,Accessories,13.65,South America,Autumn,39123.62,Yes,48,2.7,3580,Low
+Nike_0407,Shoes,17.07,Africa,Autumn,40713.46,Yes,935,3,12442,Low
+Nike_0408,Apparel,22.44,Africa,Summer,32740.74,Yes,272,4.6,7234,Low
+Nike_0409,Accessories,45.66,Europe,Spring,49366.52,Yes,159,2,4536,Low
+Nike_0410,Apparel,9.47,Europe,Summer,33798.04,No,642,4.5,5889,High
+Nike_0411,Shoes,0.25,South America,Summer,43711.4,Yes,699,3.6,13614,High
+Nike_0412,Apparel,3,North America,Winter,47560.31,Yes,822,1.1,3560,Low
+Nike_0413,Apparel,45.24,Asia,Spring,46843.63,No,339,3.9,6581,Low
+Nike_0414,Apparel,32.38,Europe,Autumn,22163.69,Yes,129,1.1,7420,Low
+Nike_0415,Apparel,13.65,Europe,Winter,8539.79,Yes,593,5,1393,High
+Nike_0416,Shoes,8.86,North America,Summer,12734.32,Yes,228,4.5,4835,Low
+Nike_0417,Apparel,14.71,North America,Spring,7665.05,No,915,2.2,6717,Low
+Nike_0418,Apparel,5.74,Africa,Autumn,9742.86,Yes,919,2,6816,Low
+Nike_0419,Accessories,47.08,Asia,Autumn,13309.31,No,823,2.5,4472,Low
+Nike_0420,Apparel,39.21,North America,Summer,20349.24,Yes,132,2.4,3438,Low
+Nike_0421,Accessories,23.12,Europe,Autumn,29459.28,Yes,253,2.5,828,Low
+Nike_0422,Shoes,43.25,Europe,Autumn,37025.69,No,895,2.3,7275,Low
+Nike_0423,Shoes,12.47,South America,Spring,14491.73,No,596,3.5,4634,Low
+Nike_0424,Shoes,35.86,North America,Winter,35263.51,Yes,527,1.7,9030,Low
+Nike_0425,Shoes,42.81,Africa,Spring,36691.66,No,30,4.4,14142,Low
+Nike_0426,Accessories,17.84,Asia,Winter,30138.01,Yes,199,4.2,4131,Low
+Nike_0427,Apparel,37.87,Africa,Winter,45662.8,Yes,234,2.9,5464,Low
+Nike_0428,Shoes,14.75,Europe,Winter,9994.77,Yes,924,4.4,14152,High
+Nike_0429,Apparel,14.94,Africa,Autumn,12970.47,Yes,624,2,3494,Low
+Nike_0430,Accessories,5.35,Europe,Spring,24289.92,Yes,865,1.1,734,Low
+Nike_0431,Accessories,22,Europe,Autumn,10702.07,Yes,475,3.5,1533,Low
+Nike_0432,Accessories,36.49,Europe,Summer,30483.33,Yes,108,2.8,4058,Low
+Nike_0433,Shoes,47.01,Europe,Spring,22928.02,Yes,839,3.3,11997,Low
+Nike_0434,Apparel,30.19,Europe,Winter,17806.81,No,372,4.6,4634,Low
+Nike_0435,Apparel,43.16,South America,Autumn,12649.54,No,92,4.9,6386,Low
+Nike_0436,Apparel,41.12,Africa,Autumn,20090.22,No,702,3.5,4219,Low
+Nike_0437,Accessories,8.67,South America,Spring,32358.17,Yes,673,4.1,1020,High
+Nike_0438,Shoes,24.29,South America,Spring,30910.33,Yes,65,1.3,8565,Low
+Nike_0439,Accessories,5.85,North America,Winter,12363.08,No,711,1.6,4217,Low
+Nike_0440,Accessories,34.11,North America,Winter,10621.39,No,939,3.9,1735,Low
+Nike_0441,Apparel,47.49,North America,Summer,6200.45,Yes,31,2.7,3971,Low
+Nike_0442,Accessories,6.85,Asia,Winter,5559.15,No,589,2.8,4165,Low
+Nike_0443,Apparel,36.69,North America,Autumn,44591.47,No,194,2.2,1909,Low
+Nike_0444,Shoes,31.61,Africa,Summer,7029,No,531,3.4,7766,Low
+Nike_0445,Apparel,29.18,South America,Summer,37904.95,Yes,587,1.7,3911,Low
+Nike_0446,Shoes,19.51,Africa,Summer,44239.33,Yes,273,3.5,5040,Low
+Nike_0447,Apparel,17.76,North America,Spring,9412.6,Yes,234,1.7,6076,Low
+Nike_0448,Accessories,2.26,Asia,Winter,24633.56,Yes,644,1.3,4554,Low
+Nike_0449,Accessories,10.9,Asia,Summer,48303.63,Yes,47,2.3,588,Low
+Nike_0450,Shoes,0.76,South America,Spring,42536.24,Yes,132,1.9,12213,Low
+Nike_0451,Shoes,29.07,Africa,Spring,27036.68,No,839,4.6,13659,High
+Nike_0452,Shoes,5.29,Europe,Summer,39315.7,Yes,165,1.2,7394,Low
+Nike_0453,Apparel,43.65,Africa,Summer,42501.99,Yes,915,1.7,7359,Low
+Nike_0454,Apparel,26.16,North America,Autumn,20661.21,Yes,310,3.2,7292,Low
+Nike_0455,Shoes,34.98,Europe,Summer,45146.88,Yes,842,2.9,9170,Low
+Nike_0456,Accessories,20.54,Asia,Autumn,26171.3,No,76,1.2,4926,Low
+Nike_0457,Apparel,28.03,South America,Summer,28751.33,Yes,914,1,6575,Low
+Nike_0458,Apparel,47.13,South America,Summer,49986.84,No,654,5,6375,Low
+Nike_0459,Apparel,4.14,Asia,Winter,42948.63,Yes,883,3.6,7018,High
+Nike_0460,Shoes,12.7,North America,Summer,21279.65,Yes,403,2.5,12962,Low
+Nike_0461,Shoes,39,Asia,Summer,5465.55,No,661,2.9,7925,Low
+Nike_0462,Shoes,4.94,North America,Autumn,33177.83,Yes,603,2.1,13518,Low
+Nike_0463,Shoes,3.78,Europe,Autumn,36676.1,Yes,579,2.4,13242,Low
+Nike_0464,Shoes,18.08,Asia,Winter,34286.12,Yes,670,3.6,12491,High
+Nike_0465,Accessories,4.61,North America,Summer,48553.81,Yes,414,4.5,734,Low
+Nike_0466,Accessories,29.25,Europe,Summer,43833.7,Yes,458,1.7,3892,Low
+Nike_0467,Shoes,11.31,Asia,Autumn,25197.43,No,140,4.4,12546,Low
+Nike_0468,Apparel,44.78,South America,Spring,7828.59,Yes,78,1.5,3174,Low
+Nike_0469,Shoes,39.18,Asia,Spring,26422.64,No,354,1.9,10310,Low
+Nike_0470,Accessories,34.99,Africa,Spring,36015.98,Yes,771,1.1,2966,Low
+Nike_0471,Accessories,30.85,Asia,Autumn,32346.94,Yes,329,1.6,1105,Low
+Nike_0472,Apparel,43.17,Africa,Autumn,29216.17,Yes,186,4.7,2525,Low
+Nike_0473,Accessories,11.15,Europe,Spring,26096.85,Yes,593,2.8,4264,Low
+Nike_0474,Shoes,43.66,Asia,Spring,18219.28,Yes,538,1.3,11842,Low
+Nike_0475,Apparel,39.47,Europe,Summer,17480.6,Yes,850,4.8,1178,Low
+Nike_0476,Shoes,37.41,Europe,Autumn,27510.42,Yes,169,4.5,6133,Low
+Nike_0477,Shoes,28.06,North America,Autumn,12227.14,No,591,4,13251,High
+Nike_0478,Apparel,12.31,Europe,Spring,20330.84,Yes,634,4.7,7351,High
+Nike_0479,Shoes,21.18,Europe,Spring,19579.07,No,753,1.9,11104,Low
+Nike_0480,Accessories,39.68,Asia,Winter,31420.98,Yes,542,4.3,859,Low
+Nike_0481,Shoes,1.59,Asia,Autumn,8000.7,Yes,144,3.8,5621,Low
+Nike_0482,Apparel,39.1,South America,Winter,42335.09,Yes,784,4.5,5487,Low
+Nike_0483,Apparel,12,North America,Summer,30307.03,Yes,120,4.2,3051,Low
+Nike_0484,Apparel,7.22,Europe,Winter,35187.2,No,767,2.4,3109,Low
+Nike_0485,Shoes,5.79,North America,Spring,36639.23,Yes,292,4.1,11982,Low
+Nike_0486,Apparel,1.36,Africa,Autumn,18116.79,Yes,529,2,4539,Low
+Nike_0487,Apparel,26.18,Europe,Autumn,26166.72,Yes,978,2.3,4777,Low
+Nike_0488,Shoes,10.91,North America,Winter,48031.07,Yes,805,1.4,5161,Low
+Nike_0489,Accessories,49.47,South America,Winter,39501.74,Yes,728,4.7,762,Low
+Nike_0490,Shoes,28.72,South America,Summer,48630.06,No,203,2.2,6563,Low
+Nike_0491,Apparel,6.89,Europe,Summer,38581.45,Yes,976,3.1,5447,Low
+Nike_0492,Apparel,34.44,Africa,Spring,12902.01,No,56,2.6,1954,Low
+Nike_0493,Shoes,44.89,South America,Spring,7904.11,No,987,4.8,13624,Low
+Nike_0494,Accessories,37.26,South America,Spring,30994.76,Yes,351,2.3,1081,Low
+Nike_0495,Apparel,3.82,Africa,Winter,21101.6,Yes,251,4.1,6961,Low
+Nike_0496,Apparel,44.79,North America,Winter,17395.61,Yes,531,4.4,2205,Low
+Nike_0497,Apparel,39.7,South America,Autumn,41324.49,Yes,379,2.7,1974,Low
+Nike_0498,Shoes,7.92,Asia,Spring,21514.7,Yes,810,2.5,8644,Low
+Nike_0499,Apparel,2.59,South America,Winter,19265.04,No,912,4,3598,High
+Nike_0500,Accessories,27.87,North America,Autumn,43249.44,Yes,140,4.7,2338,Low
+Nike_0501,Apparel,7.8,North America,Spring,43082.93,Yes,279,4,4887,Low
+Nike_0502,Apparel,41.73,Europe,Summer,21036.5,Yes,949,1.9,4194,Low
+Nike_0503,Accessories,17.92,Asia,Summer,42462.44,Yes,823,4.6,1616,High
+Nike_0504,Apparel,45.64,North America,Winter,43285.03,No,70,2.6,1411,Low
+Nike_0505,Shoes,28.28,Africa,Autumn,24076.87,Yes,173,3.3,3707,Low
+Nike_0506,Shoes,9.13,Asia,Summer,7991.29,Yes,534,4.3,7536,High
+Nike_0507,Shoes,6.98,Asia,Autumn,5071.31,Yes,281,1.8,13017,Low
+Nike_0508,Accessories,28.82,Africa,Autumn,28548.16,No,729,4.1,4436,High
+Nike_0509,Apparel,38.09,South America,Summer,20483.4,Yes,767,3.4,4732,Low
+Nike_0510,Shoes,39.08,Africa,Autumn,49870.94,No,142,4.6,10533,Low
+Nike_0511,Accessories,13.79,Africa,Summer,39758.49,Yes,253,1.7,1795,Low
+Nike_0512,Apparel,10.21,South America,Winter,39257.4,Yes,994,2.7,1175,Low
+Nike_0513,Accessories,0.84,South America,Spring,47985.92,Yes,815,4.3,4308,High
+Nike_0514,Shoes,33.96,South America,Spring,44947.6,Yes,443,1.1,8743,Low
+Nike_0515,Shoes,3.83,South America,Winter,19318.44,Yes,47,1.4,10354,Low
+Nike_0516,Shoes,21.04,South America,Summer,12469.42,Yes,880,5,14996,High
+Nike_0517,Accessories,30.08,Africa,Summer,38565.15,Yes,577,2.1,1336,Low
+Nike_0518,Accessories,46.86,Europe,Summer,22022.33,Yes,328,4.9,4510,Low
+Nike_0519,Shoes,15.59,Europe,Summer,26292.77,Yes,519,1.7,3159,Low
+Nike_0520,Accessories,12.49,North America,Winter,33367.9,Yes,385,2.4,3846,Low
+Nike_0521,Shoes,32.71,Europe,Spring,45854.27,No,569,4,11988,Low
+Nike_0522,Shoes,30.96,Europe,Autumn,23858.95,Yes,626,3.6,8923,Low
+Nike_0523,Apparel,16.61,Africa,Autumn,40249.26,Yes,483,3.3,1534,Low
+Nike_0524,Accessories,46.41,South America,Spring,17075.29,Yes,68,3.1,1135,Low
+Nike_0525,Shoes,42.24,South America,Winter,36408.73,No,598,4.4,6560,Low
+Nike_0526,Shoes,11.2,Africa,Autumn,5071.07,No,949,1.9,7089,Low
+Nike_0527,Accessories,11.96,Europe,Spring,44217.82,Yes,508,2.8,1961,Low
+Nike_0528,Apparel,25.62,Africa,Winter,6367.08,Yes,227,1.6,3745,Low
+Nike_0529,Apparel,38.68,North America,Autumn,37073.92,No,904,3.4,6163,Low
+Nike_0530,Shoes,2.2,South America,Summer,7081.62,No,576,2,7412,Low
+Nike_0531,Accessories,34.67,Asia,Summer,16981.06,Yes,576,2.3,1556,Low
+Nike_0532,Apparel,32.41,North America,Winter,27374.11,No,138,2.9,5231,Low
+Nike_0533,Accessories,11.57,North America,Summer,23897.24,Yes,913,1.1,4994,Low
+Nike_0534,Accessories,34.07,Africa,Winter,13632.63,No,392,1.4,858,Low
+Nike_0535,Shoes,47.01,Europe,Spring,20021.67,Yes,397,3.7,5944,Low
+Nike_0536,Apparel,2.34,South America,Spring,37746.79,Yes,94,2.7,1900,Low
+Nike_0537,Shoes,15.98,Asia,Autumn,35116.57,Yes,519,4.5,8846,High
+Nike_0538,Apparel,21.91,North America,Winter,8231.66,No,735,3.8,1954,High
+Nike_0539,Apparel,44.96,Asia,Autumn,38629.21,No,636,1,5953,Low
+Nike_0540,Apparel,48.11,Europe,Autumn,7387.06,Yes,446,3.5,1011,Low
+Nike_0541,Apparel,22.21,Europe,Spring,29431.69,Yes,835,1.4,6656,Low
+Nike_0542,Apparel,37.5,Asia,Autumn,16702.82,Yes,302,4.1,1133,Low
+Nike_0543,Accessories,26.58,South America,Summer,31446.06,Yes,58,5,724,Low
+Nike_0544,Shoes,26.89,Europe,Autumn,16759.78,Yes,76,3.1,13624,Low
+Nike_0545,Accessories,13.9,Asia,Winter,49323.11,Yes,796,3.7,3739,High
+Nike_0546,Apparel,10.85,North America,Summer,18937.77,No,138,1.9,4483,Low
+Nike_0547,Shoes,14.4,Asia,Spring,15888.23,Yes,38,2.8,9871,Low
+Nike_0548,Apparel,27.82,Asia,Winter,17530.94,Yes,352,4.4,1448,Low
+Nike_0549,Shoes,1.46,Africa,Summer,45341.28,Yes,554,1.7,14830,Low
+Nike_0550,Accessories,45.36,Europe,Winter,33629.85,Yes,128,2.1,603,Low
+Nike_0551,Shoes,7.81,South America,Summer,37880.78,No,701,2.8,13826,Low
+Nike_0552,Shoes,11,South America,Winter,46310.47,Yes,946,3.8,9798,High
+Nike_0553,Shoes,25.91,Africa,Winter,46034.26,Yes,672,2.5,4694,Low
+Nike_0554,Shoes,35.51,South America,Summer,38252.56,Yes,142,4.7,10423,Low
+Nike_0555,Shoes,4.79,Asia,Spring,13902.1,Yes,336,1.4,12141,Low
+Nike_0556,Apparel,15.88,Africa,Spring,42951.8,Yes,194,2.5,3233,Low
+Nike_0557,Shoes,48.43,North America,Winter,14169.92,Yes,515,3.8,13892,Low
+Nike_0558,Shoes,13.12,Europe,Winter,38430.45,Yes,655,1.9,5237,Low
+Nike_0559,Accessories,15.65,Europe,Spring,35852.14,Yes,698,3.6,1417,High
+Nike_0560,Shoes,41.82,Europe,Spring,39150,Yes,543,1.7,7626,Low
+Nike_0561,Accessories,2.51,Asia,Autumn,28970.86,Yes,250,1.2,4652,Low
+Nike_0562,Apparel,23.23,North America,Spring,33742.68,Yes,598,1.5,2208,Low
+Nike_0563,Shoes,18.98,Africa,Winter,47899.4,Yes,725,4.7,11232,High
+Nike_0564,Accessories,15.83,Africa,Summer,9548.99,No,525,3.2,4308,Low
+Nike_0565,Accessories,14.28,Europe,Spring,18898.13,Yes,849,4.2,3382,High
+Nike_0566,Apparel,4.57,North America,Autumn,32511.07,Yes,969,2.3,6694,Low
+Nike_0567,Shoes,15.74,North America,Autumn,48382.44,Yes,174,3.4,14138,Low
+Nike_0568,Shoes,2.15,North America,Autumn,9300.85,Yes,936,3,7590,Low
+Nike_0569,Accessories,39.05,South America,Summer,6014.71,Yes,942,4.8,4564,Low
+Nike_0570,Shoes,19.91,South America,Spring,7508.73,No,649,4,7694,High
+Nike_0571,Accessories,22.2,Europe,Spring,7358.26,Yes,566,3.9,1570,High
+Nike_0572,Shoes,44.68,North America,Spring,45851.71,Yes,227,1.2,8906,Low
+Nike_0573,Accessories,32.9,North America,Summer,37456.61,Yes,756,3.2,805,Low
+Nike_0574,Shoes,0.4,Africa,Summer,35469.79,No,657,2.9,12373,Low
+Nike_0575,Apparel,47.16,Africa,Winter,28515.78,Yes,689,4.7,3080,Low
+Nike_0576,Shoes,11.86,Europe,Autumn,40187.87,Yes,758,2,6491,Low
+Nike_0577,Shoes,5.38,North America,Autumn,12004.16,No,614,2.1,4057,Low
+Nike_0578,Apparel,38.41,Europe,Spring,22637.35,No,14,2.6,2425,Low
+Nike_0579,Shoes,25.02,Africa,Summer,27050.19,No,677,2,10077,Low
+Nike_0580,Apparel,21.69,Africa,Summer,9968.43,Yes,766,1.5,1370,Low
+Nike_0581,Shoes,12.48,South America,Spring,23878.12,Yes,881,4.4,5711,High
+Nike_0582,Accessories,27.37,Europe,Spring,19242.58,Yes,90,3.2,1096,Low
+Nike_0583,Accessories,13.72,Europe,Winter,6601.2,Yes,256,4.4,1029,Low
+Nike_0584,Shoes,45.08,North America,Autumn,11153.09,Yes,864,4.3,4835,Low
+Nike_0585,Shoes,10.76,North America,Autumn,39381.66,No,502,2.1,9735,Low
+Nike_0586,Shoes,44.22,South America,Autumn,5811.71,No,658,3.2,9510,Low
+Nike_0587,Accessories,27.97,Asia,Winter,47041.4,Yes,395,1.3,3165,Low
+Nike_0588,Shoes,41.42,Asia,Spring,8889.11,Yes,584,4.7,10658,Low
+Nike_0589,Accessories,35.64,Asia,Spring,40965.71,Yes,316,2.6,2032,Low
+Nike_0590,Apparel,34.83,Europe,Autumn,45437.74,No,637,2.6,6287,Low
+Nike_0591,Accessories,16.22,Europe,Autumn,47351.1,Yes,634,2.2,1995,Low
+Nike_0592,Accessories,11.69,Africa,Winter,44036.47,No,552,2.8,3753,Low
+Nike_0593,Apparel,10.54,Europe,Summer,17939.75,Yes,16,2,4171,Low
+Nike_0594,Accessories,42.86,Europe,Summer,19988.92,Yes,935,2.5,3324,Low
+Nike_0595,Shoes,41.02,Europe,Autumn,24194.56,No,963,4.2,13186,Low
+Nike_0596,Shoes,22.03,South America,Winter,11268.35,Yes,524,4.3,13567,High
+Nike_0597,Accessories,6.62,Europe,Autumn,6002.26,Yes,828,2.2,4963,Low
+Nike_0598,Shoes,19.11,North America,Summer,44110.47,No,764,2.9,4694,Low
+Nike_0599,Accessories,30.97,North America,Autumn,29935.79,Yes,577,4.5,3620,Low
+Nike_0600,Shoes,22.72,Africa,Summer,32392.53,Yes,82,1.2,5935,Low
+Nike_0601,Shoes,39.01,South America,Summer,46714.48,Yes,19,4.6,6759,Low
+Nike_0602,Accessories,49.88,North America,Summer,34930.41,Yes,582,1.9,745,Low
+Nike_0603,Shoes,9.56,South America,Spring,36088.41,No,571,3.7,4031,High
+Nike_0604,Accessories,22.98,South America,Spring,40413.59,No,131,3.3,2931,Low
+Nike_0605,Shoes,21.55,Africa,Autumn,10235.68,No,696,3.2,10020,Low
+Nike_0606,Shoes,15.22,South America,Summer,21207.3,Yes,995,4.4,3025,High
+Nike_0607,Apparel,9.9,Europe,Spring,48569.36,Yes,522,1.4,5825,Low
+Nike_0608,Apparel,3.28,South America,Autumn,46531.85,Yes,999,2.4,2404,Low
+Nike_0609,Accessories,44.36,Africa,Autumn,44783.39,No,450,3.2,3986,Low
+Nike_0610,Apparel,20.99,Africa,Autumn,25343.98,Yes,47,4.2,7257,Low
+Nike_0611,Accessories,24.84,Africa,Autumn,43573.68,Yes,711,1.9,580,Low
+Nike_0612,Apparel,45.85,North America,Autumn,7177.81,No,600,4.2,3274,Low
+Nike_0613,Shoes,38.81,Europe,Winter,11683.28,Yes,354,2.6,9413,Low
+Nike_0614,Accessories,6.53,North America,Summer,23628.55,Yes,975,1.8,4090,Low
+Nike_0615,Accessories,28.27,Asia,Autumn,26752.64,Yes,347,4,3830,Low
+Nike_0616,Shoes,22.11,Europe,Winter,16857.82,No,970,1.4,9856,Low
+Nike_0617,Accessories,39.86,South America,Summer,21041.45,Yes,711,3.1,684,Low
+Nike_0618,Accessories,36.21,Africa,Spring,12324.92,No,193,1.3,4141,Low
+Nike_0619,Apparel,34.52,Asia,Autumn,27011.03,Yes,76,2.4,1760,Low
+Nike_0620,Accessories,17.03,Europe,Winter,40722.95,No,26,3.4,1517,Low
+Nike_0621,Shoes,40.25,North America,Spring,34761.22,Yes,392,3.2,10093,Low
+Nike_0622,Apparel,2.62,Africa,Winter,9850.65,Yes,377,2.6,2760,Low
+Nike_0623,Apparel,7.98,North America,Summer,26941.17,No,913,2.7,4223,Low
+Nike_0624,Shoes,16.78,Europe,Summer,36394.09,No,325,1.9,10660,Low
+Nike_0625,Shoes,3.84,Europe,Spring,28845.29,Yes,506,2.8,13242,Low
+Nike_0626,Apparel,11.75,Asia,Winter,22625.4,No,817,4.8,3812,High
+Nike_0627,Accessories,41.51,South America,Autumn,32986.15,No,730,4.4,1261,Low
+Nike_0628,Apparel,47.41,North America,Autumn,48588.74,Yes,354,1.6,6910,Low
+Nike_0629,Shoes,15.23,Asia,Spring,9270.86,Yes,967,1.1,7803,Low
+Nike_0630,Apparel,13.23,Africa,Spring,22550.72,No,562,4.7,7179,High
+Nike_0631,Shoes,13.99,South America,Spring,23297.26,Yes,917,3.1,4363,Low
+Nike_0632,Apparel,13.89,Asia,Winter,30963.53,Yes,998,3.2,1557,Low
+Nike_0633,Accessories,1.8,North America,Autumn,11847.86,No,482,4.1,3006,Low
+Nike_0634,Apparel,46.35,Europe,Autumn,12948.94,Yes,124,2.3,6613,Low
+Nike_0635,Apparel,10.68,Africa,Autumn,17841.26,Yes,109,2.9,7234,Low
+Nike_0636,Shoes,21,North America,Spring,48014.15,No,894,4.9,3838,High
+Nike_0637,Shoes,0.48,South America,Autumn,38034.89,Yes,447,3.7,10533,Low
+Nike_0638,Shoes,42.9,South America,Summer,34776.2,No,354,1.6,7139,Low
+Nike_0639,Apparel,36.56,Europe,Spring,41763.1,No,358,1.5,5854,Low
+Nike_0640,Accessories,47.34,Europe,Autumn,10740.94,Yes,148,1.8,4953,Low
+Nike_0641,Shoes,39.08,Africa,Winter,43669.98,Yes,837,4.1,8656,Low
+Nike_0642,Shoes,15.69,Africa,Spring,31767.47,Yes,333,2.2,6759,Low
+Nike_0643,Apparel,12.39,Europe,Summer,20089.81,Yes,855,1.1,1102,Low
+Nike_0644,Shoes,34.89,Europe,Summer,41713.49,Yes,311,4.8,14528,Low
+Nike_0645,Accessories,18.21,South America,Winter,41115.4,Yes,303,1.7,1670,Low
+Nike_0646,Accessories,28.31,Europe,Winter,43056.89,Yes,966,1,2643,Low
+Nike_0647,Shoes,0.31,Asia,Spring,10198.31,Yes,538,1.9,7310,Low
+Nike_0648,Shoes,3.09,North America,Spring,48621.26,Yes,843,1.9,14971,Low
+Nike_0649,Apparel,26.77,Europe,Summer,48183.18,Yes,977,2.7,3692,Low
+Nike_0650,Accessories,28.3,Africa,Winter,21086.13,Yes,301,4.7,2787,Low
+Nike_0651,Accessories,37.57,Asia,Spring,7965.23,Yes,83,4.5,1468,Low
+Nike_0652,Shoes,6.6,Africa,Summer,12517.51,Yes,784,2.8,14085,Low
+Nike_0653,Apparel,25.66,Asia,Winter,49677.39,Yes,493,2.6,2355,Low
+Nike_0654,Accessories,9.72,Europe,Summer,30335.58,Yes,25,3.2,4009,Low
+Nike_0655,Accessories,4.66,North America,Autumn,21047.98,No,535,2,4676,Low
+Nike_0656,Apparel,20.52,Africa,Winter,17969.12,Yes,345,1.2,7834,Low
+Nike_0657,Apparel,8.17,Asia,Spring,16564.63,Yes,802,4.8,6992,High
+Nike_0658,Accessories,11.09,South America,Spring,34886.87,Yes,882,1.7,1208,Low
+Nike_0659,Accessories,15.88,Europe,Autumn,23872.45,Yes,525,1.8,3359,Low
+Nike_0660,Apparel,12.97,North America,Winter,48443.48,Yes,934,2.9,7290,Low
+Nike_0661,Accessories,4.38,Europe,Summer,35772.94,No,136,3,1750,Low
+Nike_0662,Shoes,4.5,South America,Spring,40642.01,Yes,833,1.1,3433,Low
+Nike_0663,Shoes,9.66,North America,Autumn,18173.37,No,527,1.6,3055,Low
+Nike_0664,Apparel,2.53,South America,Autumn,8563.39,Yes,138,2.5,4097,Low
+Nike_0665,Apparel,31.32,Europe,Winter,26952.03,Yes,520,3.7,4322,Low
+Nike_0666,Apparel,14.37,Asia,Winter,19156.17,Yes,432,1.9,4807,Low
+Nike_0667,Shoes,13.99,Europe,Spring,14093.74,Yes,394,2.7,4744,Low
+Nike_0668,Accessories,16.6,Europe,Autumn,47868.9,Yes,892,3.2,3865,Low
+Nike_0669,Shoes,33.14,Europe,Summer,24979.47,Yes,241,4.6,5161,Low
+Nike_0670,Accessories,43.53,Africa,Autumn,12861.89,Yes,968,2.3,4029,Low
+Nike_0671,Shoes,37.95,South America,Summer,13939.28,Yes,834,1.5,6540,Low
+Nike_0672,Accessories,36.38,South America,Summer,17631.94,Yes,204,3,880,Low
+Nike_0673,Shoes,24.22,South America,Spring,49969.23,Yes,74,4,9674,Low
+Nike_0674,Apparel,34.69,Africa,Autumn,17060.52,Yes,842,1.4,5965,Low
+Nike_0675,Shoes,27.64,Asia,Summer,19796.08,Yes,624,2.7,3586,Low
+Nike_0676,Accessories,10.81,Europe,Winter,34669.77,No,286,1.1,3797,Low
+Nike_0677,Shoes,10.43,Asia,Summer,18228.26,Yes,679,1.1,5416,Low
+Nike_0678,Shoes,14.82,Africa,Winter,14711.19,Yes,233,2.9,10965,Low
+Nike_0679,Shoes,45.54,South America,Winter,12138.67,Yes,810,2.2,10564,Low
+Nike_0680,Apparel,27.37,Europe,Autumn,19070.72,No,953,4.4,5428,High
+Nike_0681,Shoes,36.7,North America,Winter,9766.21,Yes,287,3.4,11939,Low
+Nike_0682,Apparel,17.33,North America,Summer,5839.1,Yes,999,2.8,4490,Low
+Nike_0683,Apparel,20.39,Asia,Winter,41208.88,Yes,703,2.6,1232,Low
+Nike_0684,Shoes,6.28,South America,Autumn,11205.27,Yes,375,3,13097,Low
+Nike_0685,Shoes,8.56,North America,Spring,39918.96,Yes,525,1.2,8882,Low
+Nike_0686,Shoes,41.37,Asia,Summer,40889.41,Yes,224,4.6,11887,Low
+Nike_0687,Accessories,29.24,Africa,Summer,29206.38,No,448,5,516,Low
+Nike_0688,Shoes,16.88,Asia,Autumn,18935.69,Yes,437,1.7,14608,Low
+Nike_0689,Apparel,40.14,Asia,Autumn,11526.47,Yes,738,1.5,1106,Low
+Nike_0690,Shoes,12.33,Asia,Autumn,38156.23,Yes,405,1.6,14067,Low
+Nike_0691,Accessories,48.8,Europe,Autumn,32062.41,Yes,218,3.6,3502,Low
+Nike_0692,Shoes,17.24,Asia,Summer,34495.41,Yes,510,3.6,9195,High
+Nike_0693,Accessories,16.87,Asia,Spring,5390.11,Yes,472,4.4,3714,Low
+Nike_0694,Accessories,15.6,Europe,Winter,46738.27,Yes,595,4,3539,High
+Nike_0695,Shoes,6.11,Europe,Winter,7983.06,Yes,236,2.8,3509,Low
+Nike_0696,Apparel,5.56,Africa,Spring,21506.26,Yes,384,3.5,4348,Low
+Nike_0697,Accessories,32.41,South America,Spring,23122.02,Yes,509,3.8,4394,Low
+Nike_0698,Shoes,43.76,North America,Spring,5061,Yes,957,3.1,8723,Low
+Nike_0699,Shoes,39.53,North America,Autumn,27369.02,Yes,102,2.9,5199,Low
+Nike_0700,Apparel,7.06,Asia,Summer,38876.4,No,469,3.6,1054,Low
+Nike_0701,Accessories,27.28,Africa,Summer,42047.09,Yes,586,3.2,3541,Low
+Nike_0702,Accessories,5.28,Asia,Summer,44572.86,Yes,330,3.6,3652,Low
+Nike_0703,Shoes,2.26,North America,Autumn,26947.35,No,19,3.5,12494,Low
+Nike_0704,Shoes,32.82,Europe,Summer,33378.63,Yes,923,3.9,5255,Low
+Nike_0705,Apparel,26.76,South America,Autumn,8578.39,No,312,3.6,4255,Low
+Nike_0706,Apparel,4.1,Africa,Summer,26961.72,Yes,331,3.1,5889,Low
+Nike_0707,Accessories,1.75,Europe,Spring,11966.71,Yes,826,3.7,3620,High
+Nike_0708,Accessories,49.49,South America,Winter,21633.94,Yes,465,2.8,2519,Low
+Nike_0709,Shoes,1.5,Africa,Winter,19818.74,No,287,2,10806,Low
+Nike_0710,Accessories,22.23,Africa,Autumn,24059.33,Yes,607,1,4324,Low
+Nike_0711,Apparel,25.23,North America,Summer,30723.65,No,547,3.2,2549,Low
+Nike_0712,Apparel,5.86,Europe,Winter,45629.45,Yes,739,3.4,3160,Low
+Nike_0713,Shoes,8.45,Africa,Spring,22751.81,No,402,4.9,13392,Low
+Nike_0714,Apparel,17.59,Africa,Spring,49150.9,Yes,926,2.4,7514,Low
+Nike_0715,Apparel,38.08,South America,Spring,39156.26,Yes,104,2.6,2298,Low
+Nike_0716,Apparel,25.35,North America,Autumn,28016.65,No,765,1.8,3590,Low
+Nike_0717,Apparel,31.9,Asia,Autumn,33981.19,No,968,1.3,4133,Low
+Nike_0718,Shoes,49.26,North America,Summer,9600.09,Yes,116,4.1,12282,Low
+Nike_0719,Shoes,38.4,Asia,Spring,43003.47,Yes,399,2,5660,Low
+Nike_0720,Accessories,21.72,Europe,Summer,31206.09,Yes,769,3.4,1686,Low
+Nike_0721,Apparel,22.32,Europe,Summer,49373.04,Yes,535,3.8,7329,High
+Nike_0722,Accessories,30.94,Africa,Spring,33639.29,Yes,682,2.9,2741,Low
+Nike_0723,Shoes,33.27,Europe,Summer,42535.02,Yes,80,4.5,6117,Low
+Nike_0724,Shoes,25.04,Africa,Winter,40989.32,Yes,673,2.8,9705,Low
+Nike_0725,Shoes,32.24,North America,Autumn,20545.75,No,978,2.1,7451,Low
+Nike_0726,Shoes,1.18,Europe,Summer,16682.48,Yes,596,4.6,10675,High
+Nike_0727,Shoes,21.48,North America,Spring,24372.21,Yes,385,4.4,12068,Low
+Nike_0728,Shoes,13.95,North America,Autumn,26025.86,Yes,736,1.7,10975,Low
+Nike_0729,Shoes,6.46,Europe,Autumn,15803.81,Yes,377,1.1,13238,Low
+Nike_0730,Apparel,4.98,North America,Summer,45256.9,Yes,60,1.4,6421,Low
+Nike_0731,Accessories,30.16,Europe,Winter,29414.65,Yes,907,2.1,3908,Low
+Nike_0732,Shoes,26.18,Europe,Summer,49030,Yes,152,4.9,3810,Low
+Nike_0733,Apparel,12.68,Europe,Winter,41450.8,No,428,3.2,6835,Low
+Nike_0734,Apparel,23.55,Asia,Autumn,30006.72,Yes,557,2.5,3993,Low
+Nike_0735,Accessories,24.61,North America,Summer,47616.81,No,509,4.6,3582,High
+Nike_0736,Shoes,9.75,South America,Spring,27719.37,No,895,2.8,6576,Low
+Nike_0737,Accessories,32.6,Europe,Summer,44919.79,No,997,2.3,1221,Low
+Nike_0738,Shoes,39.05,North America,Winter,21116.52,Yes,176,4.8,14255,Low
+Nike_0739,Apparel,39.57,Africa,Winter,22038.91,Yes,757,4.4,5397,Low
+Nike_0740,Apparel,30.12,Europe,Summer,23815.88,Yes,269,4.4,1030,Low
+Nike_0741,Apparel,25.58,Europe,Winter,29598.15,Yes,201,3,2601,Low
+Nike_0742,Apparel,3.05,South America,Autumn,29907.06,Yes,211,4.2,1161,Low
+Nike_0743,Accessories,14.39,Asia,Summer,27337.95,Yes,783,1.7,3509,Low
+Nike_0744,Shoes,4.66,Asia,Winter,18770.04,Yes,194,3.3,7272,Low
+Nike_0745,Shoes,48.19,Europe,Summer,46724.29,Yes,167,4.9,11064,Low
+Nike_0746,Accessories,6.75,North America,Summer,31486.37,Yes,767,2.2,3501,Low
+Nike_0747,Shoes,7.59,Africa,Spring,23348.26,No,631,4.2,3921,High
+Nike_0748,Apparel,44.48,Africa,Summer,34302.96,Yes,108,3,1069,Low
+Nike_0749,Shoes,47.2,North America,Spring,39558.5,Yes,250,1.2,12167,Low
+Nike_0750,Apparel,38.29,Europe,Winter,48232.76,Yes,500,4.1,1910,Low
+Nike_0751,Accessories,0.27,Africa,Spring,27479.71,No,211,1.7,1287,Low
+Nike_0752,Shoes,0.07,Asia,Spring,10044.43,Yes,643,3.5,4817,Low
+Nike_0753,Accessories,18.91,North America,Spring,24834.46,Yes,518,1.3,3172,Low
+Nike_0754,Shoes,7.17,South America,Autumn,26553.68,Yes,638,4.8,14943,High
+Nike_0755,Apparel,0.92,Europe,Spring,45364.73,Yes,105,2.2,6950,Low
+Nike_0756,Accessories,23.2,North America,Summer,22766.03,Yes,755,1.9,4876,Low
+Nike_0757,Shoes,47.15,Africa,Spring,47899.59,No,499,1.5,12460,Low
+Nike_0758,Apparel,16.19,Europe,Summer,26830.94,No,588,4.8,1335,High
+Nike_0759,Accessories,33.06,Asia,Spring,48820.12,No,897,3.8,859,Low
+Nike_0760,Accessories,32.61,Europe,Autumn,5368.92,No,227,4,3409,Low
+Nike_0761,Shoes,12.55,Europe,Winter,45446.69,Yes,536,3,12083,Low
+Nike_0762,Shoes,32.52,Asia,Spring,46900.42,No,282,2.9,3390,Low
+Nike_0763,Shoes,10.62,Asia,Spring,48245.94,Yes,228,1.4,5458,Low
+Nike_0764,Apparel,6.1,Europe,Autumn,5588.44,Yes,795,3.2,7945,Low
+Nike_0765,Shoes,35.07,Asia,Spring,12726.54,Yes,892,2,9382,Low
+Nike_0766,Accessories,5.67,North America,Summer,34419.4,Yes,668,4.9,1575,High
+Nike_0767,Accessories,49.85,Asia,Spring,6146.27,Yes,341,4.2,2133,Low
+Nike_0768,Shoes,9.17,Asia,Spring,7862.4,Yes,865,2.7,9228,Low
+Nike_0769,Shoes,29.71,Europe,Winter,14948.55,Yes,462,1.6,6204,Low
+Nike_0770,Accessories,20.57,North America,Winter,28059.79,No,161,4.1,2849,Low
+Nike_0771,Apparel,6.32,South America,Spring,29565.62,Yes,356,1.5,5577,Low
+Nike_0772,Shoes,1.39,South America,Autumn,6541.75,Yes,825,1.8,10312,Low
+Nike_0773,Shoes,31.14,Africa,Winter,12666.53,No,423,1.8,9073,Low
+Nike_0774,Accessories,40.34,Asia,Spring,27486.76,Yes,536,3.2,1939,Low
+Nike_0775,Shoes,42.1,Asia,Winter,31727.33,No,440,4.1,14788,Low
+Nike_0776,Apparel,24.14,North America,Spring,11678.08,Yes,388,2.3,1731,Low
+Nike_0777,Accessories,38.87,South America,Winter,22947.86,No,904,1.3,2063,Low
+Nike_0778,Shoes,33.64,Africa,Winter,45698.06,Yes,437,2.9,9062,Low
+Nike_0779,Accessories,36.21,North America,Summer,49950.47,Yes,875,4,2035,Low
+Nike_0780,Shoes,24.63,Asia,Spring,49424.65,Yes,932,1.9,10617,Low
+Nike_0781,Shoes,31.67,South America,Spring,44675.35,Yes,93,1.9,6314,Low
+Nike_0782,Shoes,40.28,Africa,Spring,22759.7,No,201,4.8,7272,Low
+Nike_0783,Apparel,19.89,Europe,Spring,35895.84,Yes,50,4.8,1161,Low
+Nike_0784,Apparel,40.3,South America,Winter,23746.65,Yes,873,5,6635,Low
+Nike_0785,Accessories,29.6,Africa,Summer,34183.72,Yes,845,4.2,3243,High
+Nike_0786,Shoes,8.3,North America,Summer,18924.46,No,782,1.8,10952,Low
+Nike_0787,Shoes,1.23,Europe,Autumn,32279.1,Yes,318,1.8,12612,Low
+Nike_0788,Apparel,18.14,Africa,Spring,28569.13,No,387,2.4,5465,Low
+Nike_0789,Shoes,27.33,Africa,Autumn,6101.61,Yes,145,2.3,4461,Low
+Nike_0790,Apparel,41.99,Asia,Winter,40581.63,Yes,799,4.8,4052,Low
+Nike_0791,Shoes,6.37,South America,Autumn,5535.4,Yes,115,4.2,12526,Low
+Nike_0792,Accessories,40.01,Asia,Spring,18192.02,No,528,3.9,1335,Low
+Nike_0793,Shoes,43.15,Europe,Summer,5266.58,No,927,1.7,10001,Low
+Nike_0794,Shoes,7.53,Africa,Summer,21929.06,Yes,823,4.6,11287,High
+Nike_0795,Apparel,42.58,Asia,Spring,7842.22,Yes,551,4.3,2440,Low
+Nike_0796,Shoes,49.57,South America,Winter,46107.99,No,135,1.7,7723,Low
+Nike_0797,Shoes,36.34,Europe,Spring,23705.57,Yes,366,4.5,10274,Low
+Nike_0798,Apparel,39.24,North America,Winter,25677.31,Yes,409,2.1,2267,Low
+Nike_0799,Accessories,49.72,Asia,Summer,20743.26,Yes,88,1.3,4108,Low
+Nike_0800,Accessories,30.27,Europe,Winter,33237.78,Yes,398,3.6,4963,Low
+Nike_0801,Apparel,15.39,North America,Spring,40298.37,Yes,588,3.6,6050,High
+Nike_0802,Apparel,41.88,Asia,Spring,34166.6,Yes,544,1.4,6013,Low
+Nike_0803,Apparel,30.72,Europe,Spring,38669.32,Yes,710,2.3,1249,Low
+Nike_0804,Apparel,29.06,Europe,Winter,45768.81,No,83,5,3036,Low
+Nike_0805,Apparel,12.68,Asia,Winter,43859.59,Yes,14,3.7,6718,Low
+Nike_0806,Accessories,37.82,Europe,Winter,35332.63,No,928,3.9,2336,Low
+Nike_0807,Accessories,4.08,Africa,Summer,14658.71,Yes,472,1.9,4959,Low
+Nike_0808,Apparel,46.21,Asia,Autumn,33696.63,Yes,91,1.3,5563,Low
+Nike_0809,Shoes,16.29,Europe,Autumn,27773.74,Yes,546,2.1,5747,Low
+Nike_0810,Apparel,6.39,North America,Spring,37274.87,No,785,2,6001,Low
+Nike_0811,Shoes,22.12,North America,Summer,42481.92,Yes,414,1.9,14443,Low
+Nike_0812,Apparel,2.12,Africa,Winter,38422.47,No,523,1.8,1475,Low
+Nike_0813,Apparel,34.23,Asia,Spring,43095.25,Yes,287,3.3,5648,Low
+Nike_0814,Accessories,45.14,Europe,Summer,7873.99,Yes,849,2.3,3448,Low
+Nike_0815,Shoes,41.86,Europe,Spring,6422.9,No,864,4.3,7376,Low
+Nike_0816,Shoes,6.37,North America,Summer,16632.53,Yes,233,1.7,9051,Low
+Nike_0817,Accessories,6.31,Africa,Summer,45529.97,Yes,593,2.9,4442,Low
+Nike_0818,Accessories,40.67,North America,Autumn,42064.67,No,77,1.1,3241,Low
+Nike_0819,Accessories,46.21,North America,Spring,35722.73,Yes,329,2.9,4165,Low
+Nike_0820,Accessories,23.03,Africa,Winter,36534.14,Yes,615,1.2,1395,Low
+Nike_0821,Shoes,24.95,Asia,Autumn,37700.17,No,28,4.9,11174,Low
+Nike_0822,Shoes,15.91,Europe,Autumn,47417.12,Yes,649,4.2,7829,High
+Nike_0823,Apparel,44.71,Asia,Winter,42448.6,No,352,3,6889,Low
+Nike_0824,Apparel,32.25,South America,Summer,33052.57,Yes,603,1.3,7793,Low
+Nike_0825,Accessories,14.41,South America,Winter,34957.19,No,775,3.4,2121,Low
+Nike_0826,Accessories,14.94,South America,Spring,14618.31,Yes,958,4,4955,High
+Nike_0827,Accessories,44.56,Africa,Winter,34579.35,No,742,1.8,2476,Low
+Nike_0828,Apparel,0.68,North America,Summer,24110.56,Yes,352,3.3,6734,Low
+Nike_0829,Apparel,16.14,Asia,Winter,11883.28,Yes,106,4.3,3732,Low
+Nike_0830,Apparel,27.72,Europe,Summer,41288.13,Yes,61,4.1,6575,Low
+Nike_0831,Apparel,7.41,South America,Summer,27961.12,Yes,184,4.2,3727,Low
+Nike_0832,Apparel,4.6,Asia,Spring,48984.13,No,347,4.5,3993,Low
+Nike_0833,Apparel,40.76,South America,Winter,17675.57,No,703,4.8,5695,Low
+Nike_0834,Apparel,44.72,South America,Winter,26630.16,Yes,949,2.6,1486,Low
+Nike_0835,Accessories,41.18,Europe,Spring,25159.8,No,362,3.3,1774,Low
+Nike_0836,Accessories,44.94,Africa,Summer,10435.08,Yes,400,4.2,936,Low
+Nike_0837,Accessories,27.66,North America,Winter,24175.19,Yes,124,3.8,2105,Low
+Nike_0838,Accessories,40.61,Africa,Spring,17939.91,Yes,357,5,4597,Low
+Nike_0839,Apparel,19.2,Asia,Summer,12214.42,Yes,10,1.1,7384,Low
+Nike_0840,Shoes,33.31,Africa,Spring,17697,Yes,72,2.4,12888,Low
+Nike_0841,Apparel,49.44,Asia,Winter,15496.33,No,769,2.1,7337,Low
+Nike_0842,Shoes,11.29,Asia,Spring,38033.31,Yes,752,2,14993,Low
+Nike_0843,Accessories,19.49,North America,Autumn,6384.88,Yes,235,1.9,4275,Low
+Nike_0844,Apparel,24,Europe,Summer,32785.82,Yes,432,3.8,4178,Low
+Nike_0845,Accessories,6.9,North America,Autumn,39229.76,No,28,1.3,3697,Low
+Nike_0846,Apparel,4.05,Africa,Autumn,26632.56,Yes,40,4,2891,Low
+Nike_0847,Accessories,41.49,Asia,Summer,46920.42,Yes,854,3.8,1504,Low
+Nike_0848,Shoes,48.84,South America,Summer,36854.63,Yes,642,2,3399,Low
+Nike_0849,Shoes,20.24,South America,Spring,38656.56,No,33,2,3687,Low
+Nike_0850,Shoes,4.38,Asia,Summer,13862.01,Yes,846,3.5,11108,Low
+Nike_0851,Apparel,3.29,North America,Autumn,39978.3,No,992,4,1714,High
+Nike_0852,Shoes,44.57,Europe,Autumn,42444.26,Yes,220,4.5,8884,Low
+Nike_0853,Apparel,23.19,North America,Winter,21256.99,No,970,4.4,2376,High
+Nike_0854,Shoes,16,Asia,Summer,14601.34,Yes,170,4.9,7925,Low
+Nike_0855,Shoes,23.82,Asia,Autumn,22327.28,Yes,264,3.3,8078,Low
+Nike_0856,Apparel,15.92,Europe,Winter,38282.36,Yes,580,4.6,7039,High
+Nike_0857,Apparel,24.45,Africa,Winter,23793.76,Yes,123,4.2,3727,Low
+Nike_0858,Shoes,42.98,Africa,Spring,38149.33,Yes,513,4.6,3519,Low
+Nike_0859,Apparel,29.62,Europe,Autumn,10110.4,No,938,1,4650,Low
+Nike_0860,Shoes,34.73,Africa,Spring,41270.53,No,681,4.9,12703,Low
+Nike_0861,Apparel,18.23,South America,Autumn,16394.34,No,964,2.9,3412,Low
+Nike_0862,Accessories,36.93,Africa,Spring,16201.8,Yes,229,4.2,1097,Low
+Nike_0863,Accessories,33.33,Africa,Spring,31567.14,Yes,366,1.5,1297,Low
+Nike_0864,Accessories,5.98,Africa,Summer,8155.31,Yes,178,2.6,1838,Low
+Nike_0865,Accessories,28.63,South America,Spring,6183.4,Yes,533,2.1,3315,Low
+Nike_0866,Accessories,12.84,Africa,Summer,16746.29,No,978,2.2,3833,Low
+Nike_0867,Shoes,40.2,South America,Winter,29213.04,Yes,251,1.5,4780,Low
+Nike_0868,Accessories,21.3,Europe,Autumn,45842.74,No,384,4.2,3241,Low
+Nike_0869,Accessories,49.73,North America,Winter,43089.58,Yes,148,1,3430,Low
+Nike_0870,Accessories,4.63,Europe,Autumn,27070.09,No,106,2.3,2849,Low
+Nike_0871,Accessories,39.02,North America,Winter,6667.34,Yes,156,1.7,2213,Low
+Nike_0872,Apparel,33.69,Europe,Autumn,29086.37,No,191,3.4,4288,Low
+Nike_0873,Shoes,38.37,North America,Spring,36715.8,Yes,66,2,6596,Low
+Nike_0874,Accessories,15.38,North America,Autumn,20262.4,Yes,51,2,1193,Low
+Nike_0875,Accessories,24.6,Asia,Autumn,9997.85,No,875,3,1029,Low
+Nike_0876,Accessories,39.83,North America,Winter,17535.56,Yes,720,3.6,2308,Low
+Nike_0877,Shoes,11.63,North America,Winter,39721.5,Yes,552,1.5,9501,Low
+Nike_0878,Apparel,11.3,Asia,Winter,20805.97,Yes,701,1.7,3267,Low
+Nike_0879,Shoes,27.55,Africa,Summer,41539.17,Yes,11,2,10013,Low
+Nike_0880,Apparel,26.18,Africa,Summer,19378.47,Yes,988,4.9,7793,High
+Nike_0881,Accessories,14.11,Asia,Autumn,12359.98,Yes,943,2.6,637,Low
+Nike_0882,Accessories,14.9,South America,Autumn,24613.18,Yes,297,3.4,2815,Low
+Nike_0883,Shoes,13.89,North America,Spring,25352.35,Yes,147,2,6571,Low
+Nike_0884,Shoes,38.58,North America,Spring,5724.87,Yes,626,3,4694,Low
+Nike_0885,Apparel,32.6,Asia,Autumn,10267.03,Yes,521,1.3,6696,Low
+Nike_0886,Apparel,41.62,Asia,Summer,13321.67,No,913,1.1,2458,Low
+Nike_0887,Shoes,48.77,South America,Autumn,10111.43,No,739,2.9,3559,Low
+Nike_0888,Apparel,23.71,Africa,Spring,20368.67,Yes,231,2.6,6857,Low
+Nike_0889,Shoes,3.33,Europe,Summer,48408.03,Yes,340,1.5,12023,Low
+Nike_0890,Apparel,2.4,Africa,Summer,27915.01,Yes,626,3.8,3109,High
+Nike_0891,Shoes,14.78,North America,Spring,33240.02,No,413,5,12140,Low
+Nike_0892,Shoes,46.63,Asia,Autumn,21037.39,Yes,517,2.6,7521,Low
+Nike_0893,Shoes,26.16,South America,Winter,19556.95,Yes,925,3.5,9295,Low
+Nike_0894,Apparel,13.59,Africa,Autumn,6041.6,Yes,136,4.9,4847,Low
+Nike_0895,Apparel,19.96,South America,Autumn,27515.01,Yes,274,4.3,1051,Low
+Nike_0896,Apparel,29.93,Africa,Spring,26762.41,Yes,721,2.9,3750,Low
+Nike_0897,Shoes,32.65,North America,Summer,12102.38,Yes,773,3.9,6264,Low
+Nike_0898,Apparel,7.7,Europe,Spring,39394.58,Yes,24,1.5,6898,Low
+Nike_0899,Apparel,48.85,South America,Autumn,27170.34,Yes,235,3,3781,Low
+Nike_0900,Shoes,27.24,South America,Winter,20254.73,Yes,993,2.1,3276,Low
+Nike_0901,Accessories,6.78,Europe,Winter,11610.9,No,874,1.6,4219,Low
+Nike_0902,Shoes,44.68,South America,Winter,29847.24,Yes,114,2.7,10476,Low
+Nike_0903,Apparel,3.73,South America,Spring,38876.77,Yes,754,1.5,1974,Low
+Nike_0904,Shoes,45.39,Africa,Summer,17689.97,Yes,502,3.8,12979,Low
+Nike_0905,Accessories,49.83,Africa,Spring,14845.75,Yes,328,2.8,721,Low
+Nike_0906,Shoes,35.02,Europe,Winter,28487.07,Yes,228,3.1,3390,Low
+Nike_0907,Apparel,38.52,North America,Autumn,11990.45,Yes,286,1.6,3720,Low
+Nike_0908,Accessories,16.87,South America,Summer,34997.6,No,782,1.6,3704,Low
+Nike_0909,Apparel,47.08,North America,Spring,32240.46,Yes,902,3.3,2893,Low
+Nike_0910,Accessories,26.49,Europe,Spring,8918.69,Yes,940,4.9,4009,High
+Nike_0911,Accessories,36.62,Europe,Summer,6643.42,Yes,350,1.4,3876,Low
+Nike_0912,Shoes,46.21,Africa,Summer,32912.99,Yes,461,2.1,8765,Low
+Nike_0913,Shoes,48.76,South America,Autumn,18243.22,No,378,4.5,11380,Low
+Nike_0914,Apparel,41.66,Asia,Summer,8890.06,Yes,953,1.3,6125,Low
+Nike_0915,Shoes,15.15,Europe,Autumn,39174.29,Yes,857,4.5,9991,High
+Nike_0916,Shoes,48.33,South America,Winter,19131.98,No,483,3.1,6563,Low
+Nike_0917,Accessories,31.41,North America,Winter,25681.98,No,199,2.6,2527,Low
+Nike_0918,Shoes,46.53,Africa,Spring,15656.58,Yes,893,2.2,12906,Low
+Nike_0919,Accessories,33.81,North America,Winter,33229.27,Yes,428,2.2,4129,Low
+Nike_0920,Accessories,15.36,Europe,Winter,18566.98,Yes,719,2.2,2111,Low
+Nike_0921,Accessories,18.5,Europe,Autumn,48560.94,Yes,874,4.5,4684,High
+Nike_0922,Apparel,27.52,North America,Spring,36632.64,No,798,3.9,1621,High
+Nike_0923,Apparel,39.5,Europe,Summer,11152.5,Yes,857,3.7,7373,Low
+Nike_0924,Apparel,15.9,South America,Spring,23751.27,Yes,504,4.2,3302,High
+Nike_0925,Accessories,28.99,Europe,Winter,22343.95,Yes,48,2,2535,Low
+Nike_0926,Apparel,17.28,Africa,Summer,29041.12,Yes,171,3.5,4867,Low
+Nike_0927,Apparel,40.79,South America,Spring,42886.88,Yes,130,2.8,4056,Low
+Nike_0928,Shoes,23.34,Asia,Spring,31253.99,No,901,4.1,4452,High
+Nike_0929,Apparel,3.84,Europe,Spring,7770.05,Yes,408,2.2,5407,Low
+Nike_0930,Apparel,8.3,Europe,Spring,34493.71,Yes,271,3.6,4988,Low
+Nike_0931,Accessories,3.06,Africa,Autumn,5371.94,No,971,4.5,2476,High
+Nike_0932,Accessories,24.97,Africa,Spring,40098.22,Yes,737,2.6,2045,Low
+Nike_0933,Accessories,5.32,North America,Winter,34998.62,No,833,1.3,3119,Low
+Nike_0934,Accessories,5.71,North America,Winter,18895.35,Yes,570,3.1,932,Low
+Nike_0935,Accessories,47.05,North America,Autumn,18159.88,Yes,613,2.4,2658,Low
+Nike_0936,Accessories,43.63,Africa,Summer,40922.28,Yes,138,3.7,852,Low
+Nike_0937,Apparel,22.6,North America,Summer,40250.15,No,842,4.8,3233,High
+Nike_0938,Accessories,49.29,North America,Winter,20853.61,Yes,549,2.9,3681,Low
+Nike_0939,Accessories,0.01,Asia,Winter,18452.65,Yes,365,2.9,1105,Low
+Nike_0940,Shoes,30.7,North America,Autumn,30192.12,No,669,3.6,10860,Low
+Nike_0941,Apparel,30.82,Europe,Summer,5376.45,Yes,441,1.4,5823,Low
+Nike_0942,Apparel,22.87,Africa,Summer,8720.02,Yes,849,2,1920,Low
+Nike_0943,Apparel,19.85,South America,Spring,10677.63,Yes,74,4.7,3971,Low
+Nike_0944,Accessories,22.77,Asia,Spring,13343.53,Yes,227,3.7,1902,Low
+Nike_0945,Accessories,20.75,Africa,Spring,28040.82,Yes,572,1.1,4753,Low
+Nike_0946,Accessories,36.52,Africa,Autumn,49650.89,Yes,436,1.8,1632,Low
+Nike_0947,Shoes,6.77,Europe,Winter,34367.6,No,826,3.7,9096,High
+Nike_0948,Accessories,9.88,North America,Autumn,7758.45,No,930,4.1,827,High
+Nike_0949,Shoes,9.03,Europe,Summer,28651.07,Yes,83,4.4,12982,Low
+Nike_0950,Apparel,13.12,North America,Winter,27349.03,No,469,2.2,7942,Low
+Nike_0951,Accessories,26.26,North America,Spring,11487.55,Yes,434,4.7,3140,Low
+Nike_0952,Shoes,5.56,Africa,Autumn,46412.26,Yes,720,3.2,7786,Low
+Nike_0953,Shoes,43.41,North America,Autumn,24834.44,Yes,201,3.8,8462,Low
+Nike_0954,Accessories,14.87,Asia,Spring,49755.16,Yes,198,3.4,3410,Low
+Nike_0955,Apparel,8.13,Asia,Autumn,23903.25,No,21,1.5,5083,Low
+Nike_0956,Apparel,33.78,Asia,Spring,32358.1,Yes,248,4.9,5767,Low
+Nike_0957,Apparel,1.9,Africa,Summer,9714.31,Yes,881,1.5,6363,Low
+Nike_0958,Shoes,31,Europe,Winter,25440.25,Yes,602,2,11254,Low
+Nike_0959,Shoes,34.91,South America,Summer,15744.47,Yes,462,4.3,12448,Low
+Nike_0960,Shoes,10.75,North America,Summer,42600.42,Yes,392,3.5,8856,Low
+Nike_0961,Shoes,2.1,South America,Spring,40276.38,Yes,791,4.4,11463,High
+Nike_0962,Apparel,18.18,Europe,Autumn,42088.1,Yes,811,3.1,6616,Low
+Nike_0963,Accessories,4.93,Europe,Summer,37562.42,No,57,2.5,4128,Low
+Nike_0964,Shoes,5.82,Africa,Summer,42470.75,Yes,326,4.7,8723,Low
+Nike_0965,Shoes,12.71,Asia,Summer,14037.29,Yes,218,1.1,4135,Low
+Nike_0966,Apparel,14.77,Asia,Autumn,25341.97,Yes,556,4.4,3248,High
+Nike_0967,Accessories,26.5,Europe,Autumn,36133.11,No,128,1.9,1574,Low
+Nike_0968,Accessories,33.92,Africa,Spring,33682.66,Yes,586,4.4,1771,Low
+Nike_0969,Apparel,29.64,Africa,Summer,37235.95,No,324,1.6,6180,Low
+Nike_0970,Apparel,7.42,North America,Winter,15091.63,No,763,3.3,6262,Low
+Nike_0971,Accessories,8.6,Asia,Autumn,9429.56,No,45,4.6,2519,Low
+Nike_0972,Shoes,43.94,Europe,Spring,46256.3,No,472,2.9,14299,Low
+Nike_0973,Accessories,27.92,South America,Summer,30207.74,No,773,4,1598,High
+Nike_0974,Apparel,43.5,Asia,Winter,11922.17,Yes,924,4.2,5838,Low
+Nike_0975,Shoes,18.58,North America,Autumn,40704.65,No,764,3.9,9621,High
+Nike_0976,Shoes,30.72,Africa,Winter,46171.85,Yes,563,4.7,14217,Low
+Nike_0977,Apparel,26.18,Europe,Autumn,12630.36,No,590,2.8,5761,Low
+Nike_0978,Apparel,15.96,Asia,Spring,41783.56,Yes,412,1.7,4072,Low
+Nike_0979,Apparel,23.5,South America,Winter,46995.13,Yes,116,1.2,6812,Low
+Nike_0980,Accessories,25.12,North America,Summer,47226.27,Yes,48,2,507,Low
+Nike_0981,Accessories,10.04,North America,Summer,46137.04,Yes,590,1.6,571,Low
+Nike_0982,Shoes,15.75,Asia,Autumn,29588.95,Yes,189,3.2,6941,Low
+Nike_0983,Apparel,39.57,South America,Summer,21029.51,Yes,21,1.7,1615,Low
+Nike_0984,Shoes,45.79,North America,Winter,5327.28,No,348,1.2,10039,Low
+Nike_0985,Shoes,17.99,Europe,Spring,7741.05,Yes,952,1.1,11254,Low
+Nike_0986,Shoes,15.35,North America,Autumn,24297.76,Yes,725,4.3,4327,High
+Nike_0987,Shoes,9.76,South America,Winter,22969.68,No,557,3.4,9051,Low
+Nike_0988,Apparel,33.92,Africa,Autumn,13312.13,Yes,135,2.4,4838,Low
+Nike_0989,Shoes,16.15,Africa,Spring,22796.6,Yes,72,4.6,11199,Low
+Nike_0990,Apparel,49.39,Asia,Autumn,12859.25,Yes,853,1.3,6116,Low
+Nike_0991,Apparel,16.28,South America,Summer,43195.61,No,91,4.9,5919,Low
+Nike_0992,Accessories,19.71,North America,Summer,18418.77,Yes,828,3.5,4308,Low
+Nike_0993,Apparel,30.17,North America,Autumn,31935.4,Yes,308,1.7,3768,Low
+Nike_0994,Accessories,40.08,Africa,Spring,27627.94,Yes,43,3.7,792,Low
+Nike_0995,Apparel,23.48,Africa,Spring,7334.69,Yes,761,4.1,6305,High
+Nike_0996,Apparel,21.13,Europe,Summer,47400.52,Yes,618,2.7,1371,Low
+Nike_0997,Apparel,49.78,Africa,Spring,28725.17,No,58,4.4,4514,Low
+Nike_0998,Accessories,0.52,Europe,Autumn,19627.59,No,667,1.6,3610,Low
+Nike_0999,Accessories,44.75,North America,Winter,12115.7,Yes,646,2.1,1120,Low
+Nike_1000,Shoes,7.46,Europe,Autumn,20233.7,Yes,710,1.4,3068,Low
+Nike_1001,Accessories,39.3,Europe,Summer,5923.02,No,66,1.8,1686,Low
+Nike_1002,Accessories,30.9,Asia,Summer,21360.12,Yes,870,2,724,Low
+Nike_1003,Accessories,17.09,Africa,Summer,28916.87,Yes,118,4.7,4657,Low
+Nike_1004,Accessories,43.69,Europe,Spring,44233.98,Yes,526,1.3,4163,Low
+Nike_1005,Shoes,0.65,North America,Autumn,35931.85,Yes,994,2.7,13789,Low
+Nike_1006,Accessories,11.33,South America,Winter,10021.2,No,33,3.1,4324,Low
+Nike_1007,Apparel,28.34,Europe,Autumn,11648.58,Yes,230,4.6,3576,Low
+Nike_1008,Apparel,17.58,Africa,Winter,24265.55,Yes,969,5,6704,High
+Nike_1009,Accessories,30.52,Asia,Autumn,13806.85,Yes,324,4,3009,Low
+Nike_1010,Accessories,1.21,North America,Summer,6253.24,No,303,4.9,4691,Low
+Nike_1011,Apparel,5.82,Asia,Winter,41225.67,Yes,938,4.1,2812,High
+Nike_1012,Apparel,6.35,South America,Autumn,5878.52,Yes,19,4.9,6560,Low
+Nike_1013,Shoes,9.46,Europe,Spring,42381.03,Yes,686,3.8,13294,High
+Nike_1014,Apparel,22.97,Europe,Spring,11484.68,Yes,490,1.3,7952,Low
+Nike_1015,Apparel,37.61,Africa,Autumn,48860.53,Yes,736,2.6,4831,Low
+Nike_1016,Accessories,45.28,Europe,Summer,32174.33,Yes,647,3.6,2789,Low
+Nike_1017,Apparel,41.77,North America,Winter,38074.23,Yes,276,2.4,1633,Low
+Nike_1018,Shoes,9.84,South America,Autumn,9971.76,Yes,801,2.1,9192,Low
+Nike_1019,Apparel,22.06,Asia,Spring,43794.68,No,97,3.3,6070,Low
+Nike_1020,Accessories,9.97,South America,Winter,42763.66,Yes,464,4.7,3914,Low
+Nike_1021,Accessories,13.22,Europe,Spring,34384.67,Yes,635,1.1,1081,Low
+Nike_1022,Apparel,25.18,Asia,Spring,27602.37,Yes,542,4.1,4794,High
+Nike_1023,Accessories,3.41,Africa,Autumn,37467.01,Yes,157,3.9,1155,Low
+Nike_1024,Shoes,10.91,South America,Spring,5266.77,Yes,766,4.9,4638,High
+Nike_1025,Shoes,46.77,Asia,Winter,31659.83,No,787,4.7,7018,Low
+Nike_1026,Apparel,23.31,Asia,Summer,43133.28,No,738,4,4213,High
+Nike_1027,Apparel,22.27,Asia,Autumn,21060.49,Yes,440,3.1,4477,Low
+Nike_1028,Apparel,0.73,North America,Winter,9873.02,Yes,761,1.8,6358,Low
+Nike_1029,Accessories,12.37,South America,Autumn,23939.48,Yes,952,3.2,2043,Low
+Nike_1030,Shoes,43.31,Asia,Spring,37719.7,Yes,920,4.1,13815,Low
+Nike_1031,Shoes,8.23,South America,Spring,9828.55,Yes,949,4.6,9365,High
+Nike_1032,Accessories,20.76,Asia,Winter,14272.19,Yes,753,4.2,1894,High
+Nike_1033,Shoes,0.72,Africa,Winter,11639.83,No,753,1.8,4876,Low
+Nike_1034,Apparel,23.92,Africa,Summer,40862.65,Yes,251,3.4,2217,Low
+Nike_1035,Apparel,1.05,Africa,Winter,7830.17,Yes,711,2.3,1338,Low
+Nike_1036,Apparel,40.98,Europe,Winter,35896.39,No,911,1,6693,Low
+Nike_1037,Shoes,41.24,Asia,Autumn,21490.56,Yes,750,1.8,3837,Low
+Nike_1038,Apparel,39.39,Europe,Spring,39010.61,Yes,75,1.5,7230,Low
+Nike_1039,Accessories,14.17,South America,Winter,48397.25,Yes,981,4.4,4073,High
+Nike_1040,Accessories,41.86,Europe,Summer,10154.54,Yes,387,2,708,Low
+Nike_1041,Shoes,27.15,South America,Winter,19147.33,No,397,2.1,7661,Low
+Nike_1042,Accessories,18.69,South America,Spring,41455.64,No,800,4.8,4701,High
+Nike_1043,Accessories,31.27,South America,Winter,16977.13,No,790,2.5,989,Low
+Nike_1044,Shoes,0.62,Europe,Autumn,14680.43,No,218,1,3994,Low
+Nike_1045,Apparel,7.15,Asia,Spring,42142.01,Yes,424,2.1,1955,Low
+Nike_1046,Apparel,37.11,Europe,Winter,49418.71,No,25,1.5,4219,Low
+Nike_1047,Apparel,12.21,Asia,Autumn,30059.63,No,306,1.4,7841,Low
+Nike_1048,Shoes,29.9,Asia,Spring,17512.19,Yes,995,1.3,8292,Low
+Nike_1049,Accessories,19.26,South America,Winter,22935.47,Yes,229,3.4,3119,Low
+Nike_1050,Apparel,42.74,Europe,Autumn,12655.86,Yes,778,1.8,1612,Low
+Nike_1051,Apparel,47.62,Asia,Summer,39284.93,Yes,376,2.4,1771,Low
+Nike_1052,Shoes,44.18,Africa,Autumn,39806.33,Yes,789,4.4,11882,Low
+Nike_1053,Apparel,13.53,Asia,Summer,44380.44,No,238,2.7,6600,Low
+Nike_1054,Shoes,9.71,Africa,Winter,6197.12,No,640,4.7,13301,High
+Nike_1055,Accessories,23.72,Europe,Autumn,30289.16,Yes,449,3,3736,Low
+Nike_1056,Shoes,0.37,Europe,Summer,14641.49,Yes,699,2.6,4096,Low
+Nike_1057,Shoes,1.29,Europe,Spring,20339.74,No,541,4,11740,High
+Nike_1058,Shoes,27.66,Asia,Autumn,40323,Yes,459,1.3,4115,Low
+Nike_1059,Shoes,26.02,North America,Winter,13641.51,Yes,45,1.4,14067,Low
+Nike_1060,Accessories,49.73,Asia,Spring,33725.38,No,856,3.6,3174,Low
+Nike_1061,Accessories,10.09,Asia,Summer,34455.48,No,431,2.9,2357,Low
+Nike_1062,Apparel,12.91,South America,Autumn,47934.23,No,927,4.2,2572,High
+Nike_1063,Accessories,5.68,South America,Autumn,39882.24,Yes,629,4.7,4154,High
+Nike_1064,Accessories,45.88,Asia,Winter,41163.58,Yes,198,2.6,4521,Low
+Nike_1065,Apparel,38.89,Africa,Spring,28922.03,No,187,3.4,5703,Low
+Nike_1066,Accessories,41.12,South America,Autumn,13405.14,Yes,617,3,2982,Low
+Nike_1067,Shoes,45.14,Asia,Autumn,24150.35,No,324,4.9,12977,Low
+Nike_1068,Shoes,26.24,North America,Spring,29727.03,Yes,29,4.3,6052,Low
+Nike_1069,Apparel,22.56,Africa,Autumn,35528.87,Yes,685,4.6,1740,High
+Nike_1070,Apparel,16.52,Europe,Spring,32346.91,Yes,391,2,3786,Low
+Nike_1071,Apparel,29.46,Asia,Spring,22729,Yes,618,4.1,2525,High
+Nike_1072,Shoes,22.71,Asia,Spring,16939.09,No,152,2.1,12816,Low
+Nike_1073,Accessories,22.58,Africa,Winter,12570.39,Yes,71,1.8,4552,Low
+Nike_1074,Shoes,46.85,South America,Spring,36223.04,No,251,4.8,14629,Low
+Nike_1075,Apparel,49.2,South America,Spring,34042.94,No,247,1.1,6492,Low
+Nike_1076,Accessories,39.82,South America,Summer,35931.76,Yes,140,4.9,3315,Low
+Nike_1077,Accessories,37.84,Europe,Summer,21763.74,No,614,1.6,1584,Low
+Nike_1078,Shoes,34.03,Africa,Winter,16808.35,Yes,612,4.3,13438,Low
+Nike_1079,Apparel,8.3,Africa,Spring,39187.46,No,654,2.1,7351,Low
+Nike_1080,Shoes,2.96,South America,Summer,39814.13,Yes,132,2.4,11138,Low
+Nike_1081,Accessories,34.54,South America,Summer,25502.74,Yes,449,1.9,2663,Low
+Nike_1082,Shoes,36.44,North America,Autumn,32535.68,Yes,936,3.3,9295,Low
+Nike_1083,Shoes,2.35,North America,Spring,21808.38,Yes,351,2.4,14459,Low
+Nike_1084,Apparel,46.4,Asia,Summer,36587.62,No,428,3.6,3065,Low
+Nike_1085,Apparel,4.56,Asia,Winter,42607.47,Yes,639,1.1,5578,Low
+Nike_1086,Accessories,14.3,Africa,Autumn,35970.5,Yes,464,1.3,4222,Low
+Nike_1087,Shoes,33.62,Africa,Autumn,28066.22,Yes,207,1.4,6534,Low
+Nike_1088,Shoes,8.49,Europe,Spring,25639.61,No,291,2.7,8680,Low
+Nike_1089,Shoes,2.77,Europe,Spring,33904.38,Yes,895,4.3,6646,High
+Nike_1090,Accessories,16.56,North America,Autumn,35591.49,Yes,10,4.6,1092,Low
+Nike_1091,Accessories,38.3,Asia,Winter,30142.82,Yes,732,2,2991,Low
+Nike_1092,Apparel,20.68,North America,Spring,33122.4,Yes,784,3.3,6646,Low
+Nike_1093,Apparel,32.65,North America,Spring,9346.49,No,941,4.1,2127,Low
+Nike_1094,Apparel,28.98,Asia,Autumn,47829.45,No,341,2.2,6358,Low
+Nike_1095,Shoes,1.11,Europe,Autumn,40584.79,No,221,2.6,4522,Low
+Nike_1096,Shoes,49.43,Asia,Spring,21826.75,Yes,96,3.1,9220,Low
+Nike_1097,Apparel,2.07,South America,Summer,30326.57,No,674,1.5,6019,Low
+Nike_1098,Shoes,48.39,South America,Spring,7129.6,Yes,871,1.1,14406,Low
+Nike_1099,Apparel,27.49,South America,Summer,6855.25,No,708,1.6,4879,Low
+Nike_1100,Accessories,48.16,Africa,Autumn,16285.93,Yes,70,3.5,3481,Low
+Nike_1101,Apparel,5.74,Europe,Summer,36036.57,Yes,806,1.3,6973,Low
+Nike_1102,Accessories,24.52,Europe,Winter,43346.65,Yes,104,1.8,1502,Low
+Nike_1103,Shoes,8.48,Africa,Autumn,30163.36,Yes,795,2.4,3948,Low
+Nike_1104,Apparel,2.55,North America,Spring,28945.97,Yes,562,1.3,5099,Low
+Nike_1105,Shoes,30.88,South America,Spring,23103.93,No,156,1.8,6598,Low
+Nike_1106,Accessories,10.39,South America,Autumn,12271.91,Yes,255,4.6,3465,Low
+Nike_1107,Accessories,29.38,North America,Autumn,10325.93,No,653,1.1,3284,Low
+Nike_1108,Accessories,5.62,Asia,Winter,39230.59,Yes,970,3.6,2213,High
+Nike_1109,Shoes,16.6,Asia,Autumn,46737.66,Yes,306,2.5,12745,Low
+Nike_1110,Shoes,39.08,Europe,Spring,25622.74,No,132,3.7,4746,Low
+Nike_1111,Shoes,21.85,Africa,Winter,34675.05,Yes,664,3.4,5995,Low
+Nike_1112,Shoes,31.39,Europe,Spring,46150.59,Yes,703,1.9,9643,Low
+Nike_1113,Accessories,32.37,Asia,Summer,9055.11,No,713,4.4,554,Low
+Nike_1114,Accessories,42.19,North America,Autumn,39671.67,Yes,465,3,668,Low
+Nike_1115,Apparel,16.25,Europe,Summer,32756.76,Yes,408,4.3,2957,Low
+Nike_1116,Apparel,34.36,South America,Spring,31938.67,No,728,2.6,7542,Low
+Nike_1117,Shoes,48.08,South America,Summer,18164.32,Yes,955,4.9,8375,Low
+Nike_1118,Accessories,36.51,North America,Summer,35775.2,No,240,4.1,1509,Low
+Nike_1119,Accessories,24.49,Asia,Spring,40765.9,Yes,543,4.9,4827,High
+Nike_1120,Accessories,31.54,South America,Spring,10078.62,Yes,411,3.1,4217,Low
+Nike_1121,Apparel,36.98,South America,Autumn,29008.46,Yes,601,2.9,4340,Low
+Nike_1122,Apparel,30.61,Africa,Summer,9556.93,No,139,4,7576,Low
+Nike_1123,Accessories,0.83,Europe,Winter,44265.83,Yes,301,4.5,3055,Low
+Nike_1124,Accessories,9.74,Asia,Winter,27843.65,No,285,4.9,1567,Low
+Nike_1125,Accessories,40.52,Europe,Spring,41358.46,Yes,921,2.3,2342,Low
+Nike_1126,Apparel,13.63,Asia,Spring,21563.85,Yes,844,4.2,7389,High
+Nike_1127,Accessories,36.58,South America,Summer,10628.52,No,385,1.8,2789,Low
+Nike_1128,Accessories,18.61,Africa,Spring,6867.47,Yes,935,3.2,4463,Low
+Nike_1129,Shoes,26.09,Europe,Winter,17667.93,Yes,64,1.7,3402,Low
+Nike_1130,Shoes,3.4,South America,Autumn,15990.52,Yes,587,2.4,5161,Low
+Nike_1131,Apparel,9.06,Asia,Autumn,30215.84,Yes,748,4.7,1113,High
+Nike_1132,Accessories,47.86,Europe,Summer,5978.25,Yes,35,1.6,2336,Low
+Nike_1133,Accessories,44.51,Europe,Autumn,28425.67,Yes,450,3.5,503,Low
+Nike_1134,Shoes,32.61,South America,Spring,22629.73,Yes,774,3.4,12292,Low
+Nike_1135,Apparel,22.98,Europe,Spring,30970.5,Yes,206,1.5,3357,Low
+Nike_1136,Shoes,33.79,Africa,Spring,36608.79,Yes,651,2.3,5154,Low
+Nike_1137,Shoes,30.93,Africa,Spring,33534.14,Yes,252,3.3,6574,Low
+Nike_1138,Shoes,28.43,South America,Summer,49309,No,833,1.7,7947,Low
+Nike_1139,Shoes,2.96,Asia,Autumn,11221.94,No,733,4.2,9365,High
+Nike_1140,Accessories,31.64,South America,Winter,24338.17,Yes,199,4.9,1774,Low
+Nike_1141,Accessories,38.45,Africa,Autumn,24117.38,Yes,811,1.9,1008,Low
+Nike_1142,Shoes,49.7,North America,Spring,23767.39,No,747,1.7,4488,Low
+Nike_1143,Apparel,0.55,North America,Winter,34870.93,Yes,767,2.8,4997,Low
+Nike_1144,Apparel,36.51,Europe,Summer,27042.26,Yes,577,4,6960,Low
+Nike_1145,Apparel,28.59,Europe,Spring,28284.47,Yes,576,2.1,6951,Low
+Nike_1146,Apparel,21.7,North America,Spring,24456.02,No,285,1.1,2935,Low
+Nike_1147,Shoes,6.38,Africa,Winter,49626.48,Yes,827,3.2,7590,Low
+Nike_1148,Accessories,20.45,Europe,Summer,46740.26,No,418,4.8,3439,Low
+Nike_1149,Apparel,17.72,South America,Winter,18847.59,No,349,2.6,3064,Low
+Nike_1150,Shoes,15.14,South America,Summer,10021.73,Yes,162,2.7,3141,Low
+Nike_1151,Apparel,36.54,Africa,Spring,42789.41,No,574,4.9,3223,Low
+Nike_1152,Apparel,35.04,Europe,Autumn,49872.66,Yes,407,3.8,3202,Low
+Nike_1153,Shoes,29.45,South America,Spring,18167.4,Yes,453,3.9,5799,Low
+Nike_1154,Accessories,46.93,Europe,Autumn,21100.32,Yes,632,3.3,1656,Low
+Nike_1155,Accessories,17.49,Europe,Autumn,47373.49,Yes,436,4.9,995,Low
+Nike_1156,Shoes,12.19,South America,Summer,37000.83,Yes,967,3.8,3977,High
+Nike_1157,Accessories,32.8,North America,Winter,18303.72,Yes,496,4.6,1570,Low
+Nike_1158,Shoes,9.94,South America,Summer,31147.09,Yes,213,3.8,7606,Low
+Nike_1159,Shoes,15.75,Africa,Spring,47490.33,Yes,121,3.9,3552,Low
+Nike_1160,Shoes,11.23,Asia,Winter,41531.59,Yes,334,2.2,7874,Low
+Nike_1161,Accessories,3.46,South America,Autumn,38382.47,No,968,2.2,2430,Low
+Nike_1162,Shoes,41.37,Europe,Autumn,38164.83,Yes,267,4.1,7451,Low
+Nike_1163,Apparel,12.73,Europe,Spring,13010.91,Yes,959,2.2,6718,Low
+Nike_1164,Accessories,23.65,South America,Winter,42110.66,Yes,537,3.3,1110,Low
+Nike_1165,Accessories,2.17,Asia,Spring,17425.34,Yes,960,2,715,Low
+Nike_1166,Accessories,34.97,South America,Spring,46866.5,Yes,359,4.3,3483,Low
+Nike_1167,Accessories,16.53,Asia,Summer,21408.8,Yes,948,1.4,2121,Low
+Nike_1168,Apparel,37.24,Asia,Spring,43594.72,Yes,966,4.3,3669,Low
+Nike_1169,Accessories,20.62,Africa,Winter,16980.51,Yes,687,3.4,3009,Low
+Nike_1170,Accessories,9.79,Europe,Spring,28153.71,No,822,1.7,1980,Low
+Nike_1171,Shoes,25.66,Europe,Winter,9809.84,No,903,3.2,3757,Low
+Nike_1172,Accessories,6.53,Asia,Autumn,34705.35,Yes,444,2.1,3532,Low
+Nike_1173,Apparel,22.03,Europe,Spring,42623.57,No,435,2.3,3159,Low
+Nike_1174,Apparel,15.87,North America,Winter,37330.13,Yes,289,2.4,5226,Low
+Nike_1175,Apparel,45.6,Asia,Autumn,28546.63,Yes,380,1.3,6612,Low
+Nike_1176,Apparel,3.05,Europe,Winter,7030.21,No,679,4.9,2504,High
+Nike_1177,Accessories,34.7,North America,Autumn,47004.85,Yes,942,1.1,2473,Low
+Nike_1178,Accessories,9.14,Africa,Summer,36747.03,Yes,258,3.6,3593,Low
+Nike_1179,Apparel,15.95,Europe,Spring,38563.89,Yes,900,2.5,7952,Low
+Nike_1180,Apparel,20.78,North America,Spring,40760.63,Yes,190,3.6,2855,Low
+Nike_1181,Accessories,45.4,South America,Autumn,38648.45,Yes,712,2.4,3112,Low
+Nike_1182,Apparel,12.13,South America,Summer,24850.23,Yes,660,3.7,5821,High
+Nike_1183,Shoes,4.57,North America,Winter,38012.98,Yes,87,3.9,6571,Low
+Nike_1184,Apparel,15.93,Asia,Summer,33126.21,Yes,928,3.8,3737,High
+Nike_1185,Apparel,5.23,Asia,Winter,43430.74,No,894,1.5,1956,Low
+Nike_1186,Shoes,6.43,Europe,Winter,41110.69,Yes,345,3.6,6215,Low
+Nike_1187,Shoes,28.69,South America,Spring,6861.85,No,59,2.1,14683,Low
+Nike_1188,Accessories,3.05,Asia,Autumn,22049.92,Yes,94,1.1,4793,Low
+Nike_1189,Accessories,1.55,Asia,Spring,6562.23,No,704,2.7,4033,Low
+Nike_1190,Shoes,35.72,South America,Spring,9593.37,No,704,2.7,6513,Low
+Nike_1191,Shoes,18.08,Africa,Spring,32063.48,Yes,13,2.9,4568,Low
+Nike_1192,Accessories,6.27,Asia,Winter,44321.98,Yes,959,3.8,1217,High
+Nike_1193,Apparel,12.68,North America,Spring,10392.11,Yes,326,2.2,6504,Low
+Nike_1194,Shoes,32.1,Europe,Winter,25299.02,No,120,2.3,7516,Low
+Nike_1195,Accessories,13.78,Asia,Autumn,45989.55,Yes,343,1.2,688,Low
+Nike_1196,Apparel,24.73,Asia,Winter,41643.54,Yes,860,3.7,3786,High
+Nike_1197,Shoes,6.08,Africa,Winter,28385.06,Yes,772,3.3,8502,Low
+Nike_1198,Apparel,29.4,North America,Summer,39720.71,No,142,2.4,4938,Low
+Nike_1199,Accessories,15.8,Europe,Spring,28521.22,Yes,621,3.8,3845,High
+Nike_1200,Shoes,31.35,Asia,Spring,12114.16,Yes,923,3.1,9345,Low
+Nike_1201,Apparel,40.42,Europe,Spring,10613.13,Yes,693,2.9,3380,Low
+Nike_1202,Shoes,30.58,South America,Spring,13476.57,No,808,3,5430,Low
+Nike_1203,Apparel,14.79,Asia,Summer,20791.49,Yes,128,3.5,7884,Low
+Nike_1204,Accessories,12.79,Asia,Summer,46873.82,Yes,359,3.6,3419,Low
+Nike_1205,Accessories,16.37,South America,Summer,40985.53,Yes,926,2.2,4485,Low
+Nike_1206,Shoes,8.23,Africa,Summer,24476.07,Yes,696,1.6,11585,Low
+Nike_1207,Apparel,9.06,Asia,Spring,27188.45,No,551,1.6,3777,Low
+Nike_1208,Shoes,39.53,Europe,Winter,16952.43,Yes,64,3.6,10243,Low
+Nike_1209,Shoes,19.24,North America,Autumn,36695.88,Yes,370,4.5,12373,Low
+Nike_1210,Apparel,21.8,Europe,Summer,41124.46,No,717,2.6,2922,Low
+Nike_1211,Apparel,29.7,Africa,Winter,15750.71,No,462,1.7,5995,Low
+Nike_1212,Apparel,29.48,North America,Summer,6881.97,Yes,562,4,6826,High
+Nike_1213,Accessories,3.37,Europe,Spring,33075,Yes,694,4.3,570,High
+Nike_1214,Shoes,41.58,Europe,Spring,30313.05,No,339,4.5,13008,Low
+Nike_1215,Shoes,8.87,South America,Winter,23095.9,Yes,228,3.4,6756,Low
+Nike_1216,Accessories,36.15,Africa,Winter,33975.23,No,217,4.4,4310,Low
+Nike_1217,Apparel,38.63,South America,Winter,29777.6,No,679,1.1,6328,Low
+Nike_1218,Accessories,35.74,North America,Spring,16276.17,Yes,854,1.4,1623,Low
+Nike_1219,Accessories,28.95,South America,Spring,22897.8,No,749,1.4,1951,Low
+Nike_1220,Accessories,0.73,Africa,Autumn,24265.11,Yes,94,3.9,722,Low
+Nike_1221,Shoes,18.02,Asia,Winter,44611.16,Yes,694,1.3,14621,Low
+Nike_1222,Accessories,30.24,Asia,Autumn,48240.69,Yes,254,3,2120,Low
+Nike_1223,Shoes,19.37,North America,Summer,45185.06,No,881,2.9,5498,Low
+Nike_1224,Shoes,43.17,Asia,Autumn,37363.01,Yes,694,2.2,5161,Low
+Nike_1225,Shoes,15.44,South America,Summer,31324.67,Yes,344,4.5,3172,Low
+Nike_1226,Apparel,14.68,North America,Summer,36016.77,No,221,1.7,5619,Low
+Nike_1227,Shoes,13.3,Africa,Autumn,47259.91,Yes,605,2.4,14458,Low
+Nike_1228,Shoes,16.64,North America,Winter,16249.94,Yes,694,4.1,10290,High
+Nike_1229,Apparel,27.87,North America,Summer,29080.42,No,192,1.1,6349,Low
+Nike_1230,Shoes,35.35,Europe,Winter,36032.36,No,964,3.7,9340,Low
+Nike_1231,Accessories,33.13,Europe,Spring,35566.12,No,142,4.3,2564,Low
+Nike_1232,Accessories,40.39,North America,Summer,16352.55,No,901,4.7,3156,Low
+Nike_1233,Shoes,44.3,Asia,Spring,31402.92,Yes,809,4.5,11945,Low
+Nike_1234,Apparel,40.8,Europe,Autumn,40816.09,Yes,783,2.3,5199,Low
+Nike_1235,Accessories,0.95,Africa,Winter,26378.55,Yes,359,3.3,3851,Low
+Nike_1236,Apparel,36.8,South America,Autumn,40698.41,Yes,291,1.3,6504,Low
+Nike_1237,Apparel,10.42,Europe,Summer,21194.72,Yes,302,2,6373,Low
+Nike_1238,Accessories,6.65,North America,Spring,47244.21,No,278,1.4,634,Low
+Nike_1239,Apparel,31.92,Asia,Summer,29026.78,Yes,870,2.3,7179,Low
+Nike_1240,Accessories,15.99,South America,Autumn,31817.66,Yes,206,4.5,3868,Low
+Nike_1241,Apparel,2.86,Europe,Winter,6411.27,Yes,546,2.4,4457,Low
+Nike_1242,Accessories,6.88,Asia,Winter,12662.11,Yes,662,3.2,1057,Low
+Nike_1243,Shoes,0.05,Asia,Summer,33482.02,Yes,993,2.7,6754,Low
+Nike_1244,Accessories,45.16,Asia,Summer,23894.17,Yes,744,2.8,3812,Low
+Nike_1245,Accessories,1.23,North America,Spring,27867.37,Yes,29,4.9,4132,Low
+Nike_1246,Accessories,10.47,Africa,Autumn,7833.71,Yes,768,2.2,3851,Low
+Nike_1247,Accessories,20.81,Asia,Summer,42536.09,No,849,3.5,4758,Low
+Nike_1248,Apparel,17.83,South America,Spring,40302.75,No,965,2.7,4353,Low
+Nike_1249,Shoes,45.59,Europe,Summer,13340.93,Yes,722,1.2,9577,Low
+Nike_1250,Accessories,2.01,South America,Winter,33544.82,No,414,3,1841,Low
+Nike_1251,Apparel,25.61,North America,Spring,41824.18,Yes,124,4.3,7714,Low
+Nike_1252,Shoes,34.02,North America,Spring,33838.44,Yes,904,1.4,10177,Low
+Nike_1253,Shoes,46.58,South America,Summer,18967.91,Yes,710,1.3,4325,Low
+Nike_1254,Shoes,31.02,Africa,Autumn,34525,Yes,989,1.6,9490,Low
+Nike_1255,Shoes,40.19,North America,Winter,14470.78,No,984,4.1,11102,Low
+Nike_1256,Accessories,4.19,North America,Autumn,19321.47,Yes,35,3.9,731,Low
+Nike_1257,Accessories,19.3,South America,Spring,15803.13,No,575,3.3,1762,Low
+Nike_1258,Apparel,18.7,North America,Autumn,30061.63,Yes,691,2.9,5574,Low
+Nike_1259,Apparel,44.31,Africa,Spring,9870.2,Yes,404,4.6,4450,Low
+Nike_1260,Apparel,7.57,Africa,Autumn,46998.97,No,942,4.1,7405,High
+Nike_1261,Shoes,7.59,Africa,Summer,20008.06,Yes,390,4.2,8078,Low
+Nike_1262,Shoes,16.43,Europe,Autumn,14853.66,Yes,532,4.3,11041,High
+Nike_1263,Accessories,2.72,Africa,Spring,27344.74,Yes,548,3.6,4316,High
+Nike_1264,Shoes,9.12,Africa,Winter,17464.9,Yes,871,2.8,7600,Low
+Nike_1265,Shoes,48.26,Europe,Winter,29070.68,Yes,92,4.5,10177,Low
+Nike_1266,Shoes,21.41,Asia,Winter,20682.91,Yes,811,4.7,8873,High
+Nike_1267,Apparel,31.6,North America,Spring,10943.01,Yes,559,1.1,7871,Low
+Nike_1268,Apparel,36.31,Africa,Autumn,16965.29,Yes,454,1.2,1606,Low
+Nike_1269,Accessories,18.35,North America,Winter,24729.79,Yes,96,4.8,1713,Low
+Nike_1270,Shoes,7.36,South America,Winter,6363.2,Yes,958,2.1,9255,Low
+Nike_1271,Shoes,10.33,North America,Winter,39678.91,Yes,842,4.5,6368,High
+Nike_1272,Accessories,15.66,Europe,Summer,32982.11,Yes,396,2.6,3140,Low
+Nike_1273,Shoes,31.8,North America,Spring,32061.18,Yes,972,1.5,5793,Low
+Nike_1274,Shoes,19.91,North America,Spring,29572.25,Yes,677,1.3,11907,Low
+Nike_1275,Apparel,0.34,North America,Spring,31564.09,Yes,407,1.6,6970,Low
+Nike_1276,Accessories,26.17,Asia,Spring,47059.34,Yes,829,2,2767,Low
+Nike_1277,Accessories,46.08,Asia,Spring,5385.61,Yes,295,3,1575,Low
+Nike_1278,Accessories,40.6,South America,Summer,7150.99,Yes,707,3.8,1993,Low
+Nike_1279,Accessories,41.26,Europe,Autumn,13617.2,Yes,703,4.9,4300,Low
+Nike_1280,Apparel,39.75,North America,Summer,12528.56,Yes,974,2.8,7089,Low
+Nike_1281,Apparel,16.19,North America,Winter,13153.75,Yes,378,3.1,3684,Low
+Nike_1282,Shoes,38.26,North America,Summer,35237.47,Yes,664,3.1,6722,Low
+Nike_1283,Shoes,7.16,North America,Spring,25676.75,Yes,431,3.2,6511,Low
+Nike_1284,Shoes,32.89,Asia,Summer,49630.05,Yes,727,3.1,13546,Low
+Nike_1285,Shoes,32.08,South America,Spring,15209.87,Yes,663,1,5392,Low
+Nike_1286,Apparel,1.28,Africa,Summer,18987.35,No,706,1,6050,Low
+Nike_1287,Accessories,39.4,Europe,Spring,49290.83,Yes,452,1.4,1077,Low
+Nike_1288,Apparel,45.16,North America,Winter,42429.12,No,762,1.4,1370,Low
+Nike_1289,Shoes,13.37,South America,Spring,26140.96,No,529,3.8,11100,High
+Nike_1290,Apparel,40.62,Africa,Summer,29956.86,Yes,593,1.8,4597,Low
+Nike_1291,Accessories,4.12,South America,Winter,42943.01,Yes,924,4.6,2451,High
+Nike_1292,Accessories,30,Asia,Summer,26644.11,Yes,297,4.7,2430,Low
+Nike_1293,Apparel,24.28,Africa,Winter,14271.07,Yes,104,4.9,7074,Low
+Nike_1294,Apparel,27.3,South America,Autumn,42280,Yes,678,4.8,6696,High
+Nike_1295,Apparel,46.31,Asia,Autumn,29199.76,No,50,2.1,5677,Low
+Nike_1296,Shoes,43.57,South America,Autumn,11886.92,No,340,3,3064,Low
+Nike_1297,Apparel,39.25,South America,Summer,27751.36,Yes,822,1.7,3494,Low
+Nike_1298,Apparel,13.68,Africa,Summer,23594.15,Yes,790,4.2,7230,High
+Nike_1299,Apparel,45.59,Asia,Winter,44457.91,Yes,164,4.6,6692,Low
+Nike_1300,Accessories,4.88,North America,Winter,10672.49,No,513,4.4,4752,High
+Nike_1301,Accessories,42.67,Europe,Winter,44384.44,No,284,2.7,2174,Low
+Nike_1302,Shoes,16.41,Africa,Winter,28049.5,No,675,4,4436,High
+Nike_1303,Shoes,2.69,Asia,Spring,23196.4,Yes,574,1.4,9544,Low
+Nike_1304,Accessories,33.47,South America,Autumn,12288.52,Yes,188,1.2,2483,Low
+Nike_1305,Accessories,11.56,Asia,Spring,36536.81,Yes,942,4,3207,High
+Nike_1306,Accessories,12.18,Europe,Spring,46706.3,Yes,761,2.7,1908,Low
+Nike_1307,Apparel,15.3,Europe,Spring,21891.98,No,146,5,4926,Low
+Nike_1308,Apparel,3.18,North America,Spring,15871.33,No,776,1.4,1881,Low
+Nike_1309,Accessories,8.86,North America,Autumn,29969.01,Yes,997,4.4,3586,High
+Nike_1310,Apparel,0.26,Europe,Spring,40828.37,Yes,745,2.9,2129,Low
+Nike_1311,Apparel,22.27,Africa,Winter,5169.55,Yes,189,4.3,4412,Low
+Nike_1312,Shoes,4.21,Africa,Summer,33411.98,No,191,4.3,4144,Low
+Nike_1313,Accessories,34.13,South America,Winter,31843.22,Yes,268,4.7,4564,Low
+Nike_1314,Accessories,11.78,North America,Summer,19316.85,Yes,252,2.2,3057,Low
+Nike_1315,Apparel,47.18,South America,Winter,25314.04,Yes,105,4.8,6291,Low
+Nike_1316,Accessories,43.56,North America,Winter,16113.35,Yes,206,1.6,3561,Low
+Nike_1317,Shoes,14.47,Europe,Summer,40544.86,No,913,1.3,9270,Low
+Nike_1318,Shoes,39.16,Africa,Autumn,33554.07,Yes,535,2.7,12715,Low
+Nike_1319,Shoes,40.16,Africa,Spring,28972.02,Yes,641,4.3,13251,Low
+Nike_1320,Accessories,49.33,Europe,Winter,22663.68,Yes,396,2.9,1961,Low
+Nike_1321,Accessories,29.89,South America,Autumn,18112.3,Yes,417,4.3,1915,Low
+Nike_1322,Accessories,4.1,South America,Spring,42023.14,Yes,278,3.9,1119,Low
+Nike_1323,Accessories,32.34,Asia,Autumn,25313.35,Yes,180,1.8,857,Low
+Nike_1324,Accessories,31.25,North America,Autumn,27565.13,Yes,934,4.8,4845,Low
+Nike_1325,Shoes,31.92,South America,Spring,28437.29,No,593,1.2,7536,Low
+Nike_1326,Apparel,15.36,Europe,Winter,25176.51,Yes,700,4.6,1497,High
+Nike_1327,Shoes,42.98,South America,Autumn,16523.98,Yes,179,2.2,10641,Low
+Nike_1328,Accessories,47.97,Africa,Winter,10415.32,Yes,168,3,2720,Low
+Nike_1329,Shoes,10.89,North America,Winter,9434.18,Yes,518,2.7,7511,Low
+Nike_1330,Accessories,4.41,Asia,Winter,39085.81,Yes,456,1.7,1492,Low
+Nike_1331,Accessories,9.73,North America,Spring,15058.75,No,675,2.4,1031,Low
+Nike_1332,Shoes,41.03,Africa,Summer,7505.28,Yes,923,1.8,10951,Low
+Nike_1333,Accessories,33.83,Africa,Winter,40888.28,Yes,91,1.8,4794,Low
+Nike_1334,Apparel,31.8,Africa,Summer,11932.77,Yes,66,1.7,3728,Low
+Nike_1335,Accessories,20.09,Africa,Summer,33131.57,Yes,528,3,517,Low
+Nike_1336,Apparel,28.89,Europe,Autumn,20238.95,Yes,121,4.2,6504,Low
+Nike_1337,Apparel,15.39,Asia,Winter,10691.61,Yes,57,3.3,6473,Low
+Nike_1338,Accessories,23.86,Africa,Winter,23651.64,Yes,601,4.6,4171,High
+Nike_1339,Shoes,39.65,Africa,Winter,5666.4,Yes,896,3.5,10641,Low
+Nike_1340,Apparel,49.06,South America,Summer,42847.02,Yes,385,3.8,6581,Low
+Nike_1341,Shoes,46.62,Asia,Spring,28107.41,Yes,837,3.7,8709,Low
+Nike_1342,Apparel,46.69,North America,Summer,11262.2,Yes,42,2.8,1909,Low
+Nike_1343,Accessories,20.11,Asia,Winter,15664.11,Yes,513,3.8,2938,High
+Nike_1344,Accessories,23.44,Asia,Winter,25158.88,Yes,636,1.3,1383,Low
+Nike_1345,Apparel,35.28,Asia,Winter,13499.12,No,905,4.4,6380,Low
+Nike_1346,Accessories,46.11,Africa,Summer,17086.96,Yes,12,4.1,1515,Low
+Nike_1347,Apparel,7.1,Africa,Winter,29047.35,Yes,495,2,1416,Low
+Nike_1348,Accessories,15.21,Europe,Autumn,42467.41,Yes,525,4.1,1330,High
+Nike_1349,Shoes,6.96,North America,Winter,23082.79,No,877,1.1,7701,Low
+Nike_1350,Accessories,30.6,South America,Spring,37263.89,No,781,1.9,2861,Low
+Nike_1351,Shoes,15.32,Asia,Autumn,44450.79,Yes,51,1.3,6490,Low
+Nike_1352,Accessories,16.31,North America,Winter,14733.54,Yes,18,4.1,2156,Low
+Nike_1353,Shoes,3.55,North America,Autumn,41323.64,No,828,4,14687,High
+Nike_1354,Accessories,17.49,Europe,Winter,39083.1,Yes,666,4.3,1208,High
+Nike_1355,Shoes,43.12,South America,Spring,21062.18,Yes,922,1,13238,Low
+Nike_1356,Apparel,11.65,Asia,Winter,49528.4,No,618,3,4596,Low
+Nike_1357,Apparel,34.76,South America,Autumn,16815.76,Yes,797,3.8,1529,Low
+Nike_1358,Shoes,31.48,Europe,Spring,16466.15,Yes,151,1.6,3140,Low
+Nike_1359,Accessories,43.17,Africa,Summer,39751.66,No,799,3.6,4379,Low
+Nike_1360,Shoes,6.61,North America,Spring,24559.58,Yes,445,1.3,5189,Low
+Nike_1361,Accessories,48.88,Asia,Spring,19885.77,Yes,36,1.7,4151,Low
+Nike_1362,Apparel,29.13,Africa,Spring,13039.83,Yes,52,2.9,2091,Low
+Nike_1363,Accessories,49.77,Europe,Autumn,39439.96,Yes,140,3.6,3509,Low
+Nike_1364,Apparel,45.58,South America,Spring,40384.48,Yes,225,1.6,1776,Low
+Nike_1365,Accessories,11.08,North America,Winter,30495.38,Yes,615,1.7,3472,Low
+Nike_1366,Accessories,2.81,Asia,Spring,48079.11,Yes,529,1.8,3009,Low
+Nike_1367,Accessories,12.78,Africa,Spring,19317.35,No,607,2,3104,Low
+Nike_1368,Shoes,26.38,Africa,Winter,14882.86,Yes,354,1.9,9104,Low
+Nike_1369,Shoes,8.58,North America,Winter,35486,No,517,2.6,13302,Low
+Nike_1370,Apparel,8.37,South America,Summer,39128.39,No,659,3.6,3698,High
+Nike_1371,Apparel,23.13,Europe,Spring,15120.77,Yes,890,2.8,5219,Low
+Nike_1372,Shoes,1.66,South America,Autumn,8447.48,Yes,422,4.1,9790,Low
+Nike_1373,Apparel,6.09,South America,Spring,41473.24,No,945,3.9,2437,High
+Nike_1374,Shoes,20.79,South America,Spring,48942.59,Yes,255,1.5,7767,Low
+Nike_1375,Accessories,3.16,North America,Winter,34010.25,Yes,458,1.2,2851,Low
+Nike_1376,Apparel,19.84,North America,Summer,17504.01,Yes,30,4.5,4239,Low
+Nike_1377,Apparel,23.7,Europe,Spring,49850.27,No,417,1.3,3001,Low
+Nike_1378,Shoes,22.56,South America,Autumn,45197,Yes,466,1.6,10232,Low
+Nike_1379,Apparel,43.46,North America,Spring,28102.13,Yes,453,1.1,7561,Low
+Nike_1380,Apparel,26.5,Europe,Autumn,42139.46,Yes,931,3.5,1667,Low
+Nike_1381,Accessories,23.4,Europe,Winter,41711.92,No,274,3.3,4989,Low
+Nike_1382,Apparel,20.54,South America,Summer,47065.95,Yes,669,4.9,2896,High
+Nike_1383,Accessories,40.88,Asia,Spring,42841.57,Yes,193,4.5,1117,Low
+Nike_1384,Shoes,44.75,South America,Summer,33965.57,Yes,236,2.6,14617,Low
+Nike_1385,Apparel,42.66,Asia,Spring,32418.67,Yes,813,2.5,6878,Low
+Nike_1386,Accessories,33.68,Europe,Autumn,26031.08,Yes,557,2.2,2342,Low
+Nike_1387,Shoes,6.87,North America,Summer,33191.85,Yes,255,1.6,12463,Low
+Nike_1388,Apparel,13.84,Africa,Spring,40784.75,Yes,82,1.6,6892,Low
+Nike_1389,Shoes,2.3,Europe,Winter,48606.69,No,159,1.5,8797,Low
+Nike_1390,Apparel,46.54,North America,Autumn,26027.93,Yes,522,1.5,7040,Low
+Nike_1391,Shoes,33.04,Europe,Summer,30814.39,Yes,78,2,3055,Low
+Nike_1392,Shoes,37.32,South America,Spring,25016.25,No,978,2.2,6591,Low
+Nike_1393,Accessories,15.58,Asia,Summer,35081.99,Yes,814,4.8,1605,High
+Nike_1394,Shoes,42.28,Europe,Spring,33346.42,Yes,239,3.3,14212,Low
+Nike_1395,Apparel,12.98,North America,Autumn,5802.52,No,732,5,7834,High
+Nike_1396,Apparel,0.08,South America,Winter,29352.27,Yes,81,2.5,1102,Low
+Nike_1397,Accessories,18.82,Africa,Autumn,8981.91,Yes,884,2.8,1713,Low
+Nike_1398,Apparel,28.54,South America,Summer,6187.26,Yes,617,2.3,6928,Low
+Nike_1399,Apparel,23.94,Asia,Summer,40603.87,Yes,406,1.7,7285,Low
+Nike_1400,Apparel,43.1,South America,Spring,16639.24,Yes,93,1.6,5798,Low
+Nike_1401,Shoes,5.27,Africa,Autumn,20329.48,No,749,4.8,7310,High
+Nike_1402,Shoes,27.69,North America,Spring,7883.81,Yes,308,4.9,8243,Low
+Nike_1403,Apparel,25.65,Europe,Autumn,13077.51,Yes,757,1.2,6529,Low
+Nike_1404,Accessories,14.07,Asia,Summer,39452.22,Yes,302,1.6,1397,Low
+Nike_1405,Shoes,41.11,Africa,Spring,27208.89,No,743,2.7,12494,Low
+Nike_1406,Accessories,37.64,Asia,Spring,44630.08,No,979,1.7,2645,Low
+Nike_1407,Apparel,36.64,South America,Autumn,22875.9,Yes,232,2.5,2819,Low
+Nike_1408,Apparel,43.81,Asia,Winter,17091.53,No,802,1.5,2100,Low
+Nike_1409,Shoes,36.14,Africa,Autumn,20641.99,No,742,2.8,3743,Low
+Nike_1410,Apparel,11.59,Europe,Winter,37074.73,Yes,225,2.1,4411,Low
+Nike_1411,Shoes,35.28,Europe,Autumn,29975.26,Yes,240,2.4,14782,Low
+Nike_1412,Apparel,15.39,Asia,Summer,45688.6,Yes,414,1.4,7161,Low
+Nike_1413,Apparel,12.11,North America,Spring,32097.59,No,178,2.7,3291,Low
+Nike_1414,Shoes,3.65,Asia,Autumn,27185.82,No,338,4.9,3838,Low
+Nike_1415,Shoes,37.2,South America,Summer,40358.87,Yes,435,2.3,7474,Low
+Nike_1416,Shoes,35.55,Europe,Autumn,47639.02,Yes,563,4.5,14257,Low
+Nike_1417,Apparel,11.72,Europe,Spring,21013.07,Yes,779,4.4,4127,High
+Nike_1418,Apparel,37.47,Europe,Autumn,16244.43,No,205,4.8,5289,Low
+Nike_1419,Accessories,45.89,North America,Winter,32729.78,No,913,4.2,1097,Low
+Nike_1420,Shoes,5.4,North America,Spring,27449.28,Yes,617,3.6,4208,High
+Nike_1421,Apparel,11.63,Africa,Winter,49513.35,Yes,838,4.4,7815,High
+Nike_1422,Apparel,37.51,Asia,Summer,25806.28,Yes,535,1.3,6990,Low
+Nike_1423,Shoes,13.73,Asia,Summer,8344.92,No,634,2.9,12713,Low
+Nike_1424,Accessories,31.23,South America,Autumn,48981.61,Yes,86,5,1959,Low
+Nike_1425,Shoes,4.06,Europe,Winter,42961.41,Yes,286,4.1,8182,Low
+Nike_1426,Accessories,22.61,North America,Winter,13021.26,No,929,4.8,3364,High
+Nike_1427,Apparel,36.95,South America,Spring,45707.24,Yes,955,4.1,2216,Low
+Nike_1428,Accessories,34.33,South America,Winter,20330.01,No,475,4.5,2342,Low
+Nike_1429,Apparel,40.75,North America,Winter,21970.04,Yes,950,3.8,3007,Low
+Nike_1430,Shoes,43.87,Asia,Spring,45787.62,Yes,457,4,8319,Low
+Nike_1431,Shoes,38.66,Europe,Spring,28855.2,No,329,3.1,11962,Low
+Nike_1432,Shoes,33.58,Asia,Winter,11199.33,Yes,931,4.7,3393,Low
+Nike_1433,Accessories,1.59,South America,Autumn,21607.53,Yes,169,4.3,3269,Low
+Nike_1434,Apparel,26.75,Europe,Spring,37494.39,Yes,501,4.4,6928,High
+Nike_1435,Shoes,1.88,Africa,Spring,12838.29,Yes,322,3.7,5243,Low
+Nike_1436,Shoes,40.4,South America,Winter,31560.4,Yes,640,2.2,10529,Low
+Nike_1437,Apparel,16.04,Asia,Winter,36287.34,No,958,1.1,5564,Low
+Nike_1438,Shoes,28.12,Asia,Spring,20473.41,No,170,4.7,10039,Low
+Nike_1439,Apparel,13.97,Asia,Winter,36224.63,No,317,3.3,2539,Low
+Nike_1440,Apparel,39.13,North America,Spring,44789.33,Yes,872,2.2,6747,Low
+Nike_1441,Apparel,44.33,South America,Autumn,26245.25,No,155,1.6,2980,Low
+Nike_1442,Apparel,19.93,Europe,Autumn,22230.92,No,684,4.3,1453,High
+Nike_1443,Apparel,43.15,Asia,Spring,16302.13,Yes,405,4.3,1102,Low
+Nike_1444,Accessories,13.35,Asia,Spring,32189.25,Yes,700,4.3,2645,High
+Nike_1445,Shoes,26.73,North America,Summer,44593.34,Yes,98,3.6,10858,Low
+Nike_1446,Accessories,42.94,Europe,Summer,19609.76,No,744,2.5,2388,Low
+Nike_1447,Shoes,16.29,South America,Winter,22830.6,Yes,787,2.2,14184,Low
+Nike_1448,Accessories,47.7,Africa,Winter,23298.15,No,760,1,3412,Low
+Nike_1449,Apparel,6.09,North America,Spring,30236.56,Yes,317,4.3,6578,Low
+Nike_1450,Shoes,0.91,South America,Spring,15278.4,No,555,1.3,7635,Low
+Nike_1451,Shoes,45.21,Africa,Summer,41999.5,Yes,380,3.5,11041,Low
+Nike_1452,Accessories,3.43,Asia,Summer,18302.1,Yes,460,3,2309,Low
+Nike_1453,Accessories,49.59,Asia,Spring,36741.32,Yes,176,3.1,2928,Low
+Nike_1454,Shoes,47.57,Europe,Autumn,28094.71,Yes,401,4.7,3050,Low
+Nike_1455,Accessories,6.85,Africa,Autumn,31365.39,No,646,1.1,4621,Low
+Nike_1456,Accessories,26.88,Asia,Winter,13082.39,No,745,4.1,982,High
+Nike_1457,Accessories,9.25,Asia,Spring,38076.04,Yes,500,1.2,3996,Low
+Nike_1458,Apparel,21.41,Europe,Spring,13487.92,Yes,934,1.2,1524,Low
+Nike_1459,Apparel,3.07,South America,Winter,10106.31,Yes,159,2.7,7837,Low
+Nike_1460,Accessories,11.2,Asia,Summer,29600.58,Yes,477,1.3,3582,Low
+Nike_1461,Accessories,18.16,North America,Summer,36918.37,Yes,975,4.2,2237,High
+Nike_1462,Apparel,21.93,North America,Autumn,7251.61,No,710,3.1,2428,Low
+Nike_1463,Apparel,48.87,South America,Spring,8122.79,No,52,1.1,7636,Low
+Nike_1464,Shoes,40.39,Africa,Summer,41120.56,Yes,954,1.2,3245,Low
+Nike_1465,Shoes,36.87,Europe,Autumn,41406.47,Yes,38,3.5,4892,Low
+Nike_1466,Apparel,26.85,North America,Autumn,16038.71,Yes,883,4.2,7127,High
+Nike_1467,Accessories,42,North America,Autumn,32685.27,Yes,641,2.8,4154,Low
+Nike_1468,Accessories,16.97,South America,Summer,24943.1,Yes,858,3.2,4724,Low
+Nike_1469,Accessories,35.44,Africa,Summer,33471.32,Yes,40,4.2,1291,Low
+Nike_1470,Accessories,49.69,Africa,Spring,43829.57,Yes,702,3.4,2303,Low
+Nike_1471,Shoes,15.73,South America,Spring,8593.54,Yes,683,1.9,4069,Low
+Nike_1472,Apparel,33.7,North America,Autumn,40009.3,Yes,137,3.5,5510,Low
+Nike_1473,Accessories,42.22,Europe,Autumn,27186.31,Yes,776,3.5,3639,Low
+Nike_1474,Shoes,45.79,North America,Summer,30385.71,Yes,303,3.9,13511,Low
+Nike_1475,Accessories,35.9,Africa,Summer,34426.91,No,450,3.5,3623,Low
+Nike_1476,Apparel,14.18,North America,Spring,46518.04,No,878,4.9,1678,High
+Nike_1477,Shoes,16.31,Europe,Spring,7552.4,No,397,1.8,6236,Low
+Nike_1478,Apparel,1.04,Asia,Winter,6326.44,Yes,775,4.8,4010,High
+Nike_1479,Apparel,38.04,North America,Spring,13021.78,Yes,651,3.2,2174,Low
+Nike_1480,Shoes,2.14,South America,Summer,49390.15,Yes,533,3.7,9338,High
+Nike_1481,Shoes,43.23,Asia,Autumn,37178.44,Yes,556,1.4,4870,Low
+Nike_1482,Shoes,5.93,South America,Winter,32658.85,No,719,2.5,8088,Low
+Nike_1483,Shoes,8.59,South America,Spring,7116.76,Yes,769,4.1,14560,High
+Nike_1484,Shoes,23.83,South America,Spring,44559.96,Yes,119,3.8,5523,Low
+Nike_1485,Shoes,36.89,North America,Summer,41574.06,Yes,337,1.2,13008,Low
+Nike_1486,Shoes,6.95,Africa,Winter,34916,Yes,414,3.2,3643,Low
+Nike_1487,Accessories,22,Asia,Spring,20260.89,No,254,1.4,1699,Low
+Nike_1488,Apparel,24.14,Europe,Autumn,8172.72,Yes,771,5,3965,High
+Nike_1489,Shoes,10.61,Africa,Summer,31101.73,Yes,887,4.6,7390,High
+Nike_1490,Accessories,5.78,North America,Winter,37386.26,Yes,838,1.1,1465,Low
+Nike_1491,Accessories,41.82,South America,Spring,9240.82,No,172,4.4,634,Low
+Nike_1492,Accessories,25.12,Europe,Spring,33519.54,Yes,569,4.7,3501,High
+Nike_1493,Apparel,0.72,Asia,Winter,17886.47,Yes,408,2.4,5023,Low
+Nike_1494,Shoes,40.15,Africa,Summer,39390.99,Yes,592,3.9,14796,Low
+Nike_1495,Accessories,49.04,Africa,Winter,29282.71,No,408,2.8,639,Low
+Nike_1496,Apparel,30.3,Europe,Winter,10806.66,Yes,502,3.6,6223,Low
+Nike_1497,Apparel,25.19,North America,Summer,28693.38,Yes,655,2.4,6293,Low
+Nike_1498,Apparel,43.92,Asia,Spring,22808.16,No,248,2.3,2015,Low
+Nike_1499,Accessories,47.63,Europe,Autumn,13116.02,No,474,2.7,4307,Low
+Nike_1500,Shoes,37.73,South America,Summer,42868.21,Yes,589,1.6,9871,Low
+Nike_1501,Accessories,22.27,Asia,Autumn,5496.28,No,799,4.3,2035,High
+Nike_1502,Accessories,29.61,Africa,Spring,19045.77,Yes,41,2.4,849,Low
+Nike_1503,Shoes,35.05,Europe,Winter,5566.78,No,132,2.6,6419,Low
+Nike_1504,Shoes,9.71,Africa,Autumn,9320.31,Yes,543,4.6,7390,High
+Nike_1505,Shoes,22.36,Africa,Spring,18369.33,Yes,676,3,7027,Low
+Nike_1506,Apparel,41.49,Africa,Spring,7442.2,No,119,3.2,1829,Low
+Nike_1507,Shoes,32.74,North America,Winter,31848.37,No,280,4.8,8060,Low
+Nike_1508,Accessories,20.56,Africa,Winter,8908.83,Yes,389,4.5,2886,Low
+Nike_1509,Shoes,33.17,South America,Spring,36577.11,No,309,1.7,3481,Low
+Nike_1510,Accessories,5.91,South America,Spring,7368.9,Yes,636,2.9,3440,Low
+Nike_1511,Apparel,20.07,Asia,Autumn,7668.9,No,991,4.9,4346,High
+Nike_1512,Accessories,39.66,Africa,Spring,18739.67,Yes,741,2.5,3366,Low
+Nike_1513,Accessories,11.03,Africa,Spring,45345.72,Yes,751,2.5,885,Low
+Nike_1514,Shoes,9.3,Europe,Autumn,33862.7,Yes,773,1.8,3237,Low
+Nike_1515,Shoes,47.54,North America,Summer,39655.91,Yes,258,1.5,3594,Low
+Nike_1516,Accessories,10.49,Asia,Autumn,11369.84,Yes,530,4,3753,High
+Nike_1517,Shoes,13.05,Africa,Autumn,42535.64,Yes,43,4.1,7723,Low
+Nike_1518,Apparel,48.48,Europe,Winter,5366.58,Yes,237,4.9,1881,Low
+Nike_1519,Apparel,36.74,North America,Autumn,14587.58,No,594,4.1,4322,Low
+Nike_1520,Shoes,34.98,Asia,Spring,32724.15,Yes,408,2,11800,Low
+Nike_1521,Apparel,42.65,Asia,Spring,21886.09,Yes,967,1.2,1763,Low
+Nike_1522,Shoes,5.79,Africa,Spring,49288.7,Yes,822,4.9,7018,High
+Nike_1523,Accessories,35.3,Asia,Summer,6365.27,Yes,733,2.4,4493,Low
+Nike_1524,Accessories,25.18,Europe,Spring,49936.92,Yes,593,2.2,2815,Low
+Nike_1525,Apparel,41.46,Asia,Summer,33063.25,Yes,579,4.6,1434,Low
+Nike_1526,Shoes,25.41,South America,Spring,30141.81,Yes,229,3.3,4310,Low
+Nike_1527,Shoes,31.01,Europe,Autumn,7678.06,Yes,380,1.9,4194,Low
+Nike_1528,Apparel,23.89,North America,Winter,17299.8,Yes,796,4.6,7375,High
+Nike_1529,Accessories,23.91,North America,Spring,46609.82,Yes,770,5,4578,High
+Nike_1530,Apparel,38.4,Africa,Summer,20941.07,No,537,1.3,7359,Low
+Nike_1531,Accessories,31.43,Africa,Summer,34774.39,Yes,84,4.4,4952,Low
+Nike_1532,Shoes,31.66,South America,Winter,49977.34,No,627,2.6,6174,Low
+Nike_1533,Accessories,22.51,North America,Spring,16838.14,Yes,145,3.1,4559,Low
+Nike_1534,Apparel,26.56,North America,Autumn,30923.64,No,938,4.7,1201,High
+Nike_1535,Shoes,37.29,North America,Spring,36339.7,Yes,83,4.9,12108,Low
+Nike_1536,Apparel,41.3,North America,Spring,12408.23,Yes,263,2,4737,Low
+Nike_1537,Apparel,34.83,Asia,Winter,11690.27,No,27,1.9,1457,Low
+Nike_1538,Accessories,46.2,Europe,Spring,25533.86,Yes,940,1.3,3820,Low
+Nike_1539,Apparel,41.02,Europe,Autumn,22361.56,Yes,52,3.2,2607,Low
+Nike_1540,Accessories,28.09,South America,Summer,37139.69,Yes,59,1.1,3652,Low
+Nike_1541,Shoes,33.57,Asia,Winter,8127.89,No,524,2.6,8923,Low
+Nike_1542,Accessories,46.32,North America,Autumn,48747.5,Yes,753,1.3,4778,Low
+Nike_1543,Shoes,30.96,North America,Summer,5642.46,Yes,740,2.6,7862,Low
+Nike_1544,Accessories,41.24,Africa,Winter,32059.26,No,580,1.2,3382,Low
+Nike_1545,Apparel,34.44,Africa,Winter,30318.47,Yes,805,4.3,7542,Low
+Nike_1546,Accessories,27.6,South America,Summer,11062.21,No,823,1.8,2303,Low
+Nike_1547,Accessories,12.09,North America,Summer,11791.22,Yes,585,2.3,2309,Low
+Nike_1548,Shoes,21.3,South America,Autumn,40670.49,No,591,4.5,14774,High
+Nike_1549,Apparel,48.39,Asia,Spring,44940.31,Yes,312,4,4902,Low
+Nike_1550,Accessories,32.89,Europe,Spring,17735.76,Yes,151,1.9,4141,Low
+Nike_1551,Apparel,28.22,North America,Spring,24708.38,Yes,912,1.3,2216,Low
+Nike_1552,Accessories,46.65,Asia,Spring,20974.78,Yes,211,3.9,4165,Low
+Nike_1553,Accessories,29.33,North America,Spring,8264.62,Yes,216,2.6,4475,Low
+Nike_1554,Apparel,26.3,Africa,Autumn,35294.19,Yes,424,4.1,4008,Low
+Nike_1555,Accessories,37.97,South America,Winter,42133.68,Yes,230,2.8,2248,Low
+Nike_1556,Apparel,35.63,Africa,Autumn,18719.57,Yes,371,2.4,7692,Low
+Nike_1557,Accessories,9.66,Europe,Autumn,49557.91,Yes,767,2.8,1627,Low
+Nike_1558,Shoes,23.57,Africa,Autumn,8413.32,Yes,90,4,13085,Low
+Nike_1559,Apparel,23.63,North America,Winter,34780.58,Yes,772,4.6,5208,High
+Nike_1560,Accessories,18.91,Africa,Autumn,25170.26,Yes,572,1.2,3685,Low
+Nike_1561,Accessories,25.86,North America,Autumn,25097.09,Yes,294,3.1,2336,Low
+Nike_1562,Shoes,20.66,Europe,Winter,25594.05,Yes,378,1.1,7487,Low
+Nike_1563,Apparel,9.97,Africa,Autumn,16640.68,No,501,2.9,5720,Low
+Nike_1564,Accessories,20.62,South America,Spring,37200.33,Yes,920,4.5,4715,High
+Nike_1565,Shoes,3.61,South America,Summer,37470.94,Yes,905,2.4,7980,Low
+Nike_1566,Accessories,28.79,South America,Autumn,17707.87,Yes,355,4.7,3269,Low
+Nike_1567,Apparel,42.68,Africa,Summer,42588.79,No,213,3.5,6022,Low
+Nike_1568,Accessories,36.26,Africa,Autumn,19258.02,Yes,34,4.7,4728,Low
+Nike_1569,Accessories,18.02,Africa,Autumn,37629.19,No,966,4,2520,High
+Nike_1570,Accessories,4.35,North America,Spring,10444.99,Yes,562,1.4,4721,Low
+Nike_1571,Accessories,10.11,Europe,Winter,12591.57,No,78,1.9,3535,Low
+Nike_1572,Shoes,27.27,South America,Summer,19210.8,Yes,525,2.6,12662,Low
+Nike_1573,Shoes,10.35,North America,Winter,31724.32,Yes,501,1.7,4568,Low
+Nike_1574,Apparel,27.2,South America,Spring,34048.02,Yes,249,3,2298,Low
+Nike_1575,Shoes,11.58,North America,Spring,22836.03,No,370,2.9,13505,Low
+Nike_1576,Shoes,42.45,Africa,Summer,8502.76,No,450,4.8,11703,Low
+Nike_1577,Apparel,19.86,South America,Winter,21813.56,Yes,40,2.7,4522,Low
+Nike_1578,Shoes,12.28,Africa,Spring,35994.54,Yes,908,4.1,4753,High
+Nike_1579,Shoes,40.62,South America,Autumn,35194.8,Yes,638,4.8,10860,Low
+Nike_1580,Apparel,17.14,Asia,Autumn,12208.84,Yes,716,4.5,2188,High
+Nike_1581,Apparel,5.57,North America,Autumn,5350.28,Yes,611,1.8,2572,Low
+Nike_1582,Apparel,28.52,Asia,Winter,38884.17,Yes,699,3,7316,Low
+Nike_1583,Accessories,29.08,North America,Autumn,9786.57,No,666,2.4,4979,Low
+Nike_1584,Accessories,35.73,Europe,Autumn,8705.71,Yes,965,2.6,3373,Low
+Nike_1585,Apparel,12.01,South America,Spring,5121.55,Yes,723,2.4,7569,Low
+Nike_1586,Apparel,22.19,Europe,Spring,24467.06,Yes,331,4.3,1965,Low
+Nike_1587,Apparel,14.12,Europe,Autumn,27646.88,No,353,2.8,2014,Low
+Nike_1588,Accessories,4.05,North America,Autumn,33694.88,No,724,3.1,1887,Low
+Nike_1589,Accessories,43.83,Asia,Spring,18322.87,Yes,545,4.9,2111,Low
+Nike_1590,Shoes,36.44,Africa,Summer,36969.11,No,364,1.2,13615,Low
+Nike_1591,Shoes,15.07,North America,Winter,12619.93,No,480,3,14839,Low
+Nike_1592,Apparel,29.97,Africa,Winter,42439.55,Yes,937,4.1,7665,High
+Nike_1593,Accessories,10.06,Europe,Spring,30733.17,Yes,992,1.6,643,Low
+Nike_1594,Accessories,44.51,Africa,Winter,31275.04,No,114,3.4,1221,Low
+Nike_1595,Accessories,5.75,Asia,Spring,14439.89,Yes,796,2,1407,Low
+Nike_1596,Apparel,0.19,North America,Spring,8334.89,Yes,331,4.5,4011,Low
+Nike_1597,Shoes,25.1,Asia,Spring,25912.62,Yes,581,2.3,8891,Low
+Nike_1598,Apparel,29.16,Asia,Spring,32702.54,Yes,892,2.3,6278,Low
+Nike_1599,Shoes,28.95,North America,Summer,9277.09,No,971,3.4,12906,Low
+Nike_1600,Shoes,2.73,Asia,Autumn,47774.05,Yes,536,1.7,7526,Low
+Nike_1601,Apparel,15.7,South America,Autumn,49118.65,Yes,513,2.1,4051,Low
+Nike_1602,Shoes,24.96,South America,Summer,29545.55,No,94,2.7,7948,Low
+Nike_1603,Shoes,10.83,South America,Winter,47753.11,Yes,940,2.4,12529,Low
+Nike_1604,Accessories,43.63,Africa,Winter,13075.04,Yes,718,3.1,2379,Low
+Nike_1605,Shoes,4.36,Asia,Autumn,6143.93,No,244,3.4,10181,Low
+Nike_1606,Apparel,24.37,North America,Winter,6773.43,Yes,932,3.3,6387,Low
+Nike_1607,Apparel,34.57,North America,Autumn,31438.06,Yes,865,3.6,4802,Low
+Nike_1608,Shoes,13.09,Africa,Autumn,7773.88,Yes,272,2.2,7914,Low
+Nike_1609,Accessories,31.21,North America,Summer,48134.55,Yes,15,1.5,1244,Low
+Nike_1610,Accessories,41.47,South America,Winter,11386.99,No,503,4,4217,Low
+Nike_1611,Shoes,9.52,Asia,Summer,18712.53,Yes,902,4.4,13532,High
+Nike_1612,Shoes,45.86,North America,Autumn,42013.3,Yes,298,2,12714,Low
+Nike_1613,Apparel,27.68,North America,Autumn,14843.31,Yes,579,2.6,1023,Low
+Nike_1614,Shoes,14.96,Europe,Autumn,15933.58,Yes,954,3,10834,Low
+Nike_1615,Accessories,21.54,Europe,Spring,33903.9,No,666,3.1,3799,Low
+Nike_1616,Shoes,15.61,Europe,Spring,17423.87,No,887,3.6,14993,High
+Nike_1617,Apparel,36.26,Asia,Spring,14785.14,No,563,1.2,1448,Low
+Nike_1618,Apparel,39.82,South America,Summer,16438,Yes,359,3.9,6483,Low
+Nike_1619,Apparel,41.65,South America,Autumn,27079.14,No,209,1.2,6149,Low
+Nike_1620,Apparel,49.29,South America,Winter,48474.49,Yes,945,2.9,7398,Low
+Nike_1621,Apparel,39.56,Asia,Summer,42450.71,No,695,4.3,6909,Low
+Nike_1622,Shoes,30.07,Asia,Summer,17807.46,No,976,2.8,9466,Low
+Nike_1623,Shoes,16.96,Europe,Summer,21351.79,Yes,975,1.6,8387,Low
+Nike_1624,Shoes,27.23,North America,Winter,25903.05,Yes,973,4.9,11183,High
+Nike_1625,Shoes,2.05,Africa,Autumn,49051.83,Yes,906,4.6,8182,High
+Nike_1626,Apparel,37.24,Africa,Spring,12757.57,Yes,344,4.1,1339,Low
+Nike_1627,Accessories,22.3,North America,Autumn,21086.74,No,616,2.6,3410,Low
+Nike_1628,Shoes,1,Europe,Autumn,37824.17,Yes,226,1.7,12703,Low
+Nike_1629,Accessories,3.13,North America,Summer,48377.47,Yes,632,4.8,2224,High
+Nike_1630,Shoes,19.37,North America,Summer,12005.38,Yes,362,3.1,12923,Low
+Nike_1631,Shoes,29.17,Africa,Summer,15232.1,No,701,4.4,13502,High
+Nike_1632,Accessories,23.21,Europe,Spring,15156.26,Yes,684,2.4,2092,Low
+Nike_1633,Apparel,30.96,Asia,Spring,5941.94,Yes,640,2.3,2205,Low
+Nike_1634,Shoes,24.01,Africa,Spring,32185.2,Yes,334,4.9,10329,Low
+Nike_1635,Shoes,33.09,Asia,Autumn,35181.64,Yes,910,3.1,3589,Low
+Nike_1636,Shoes,10.96,Europe,Summer,32113.67,Yes,237,1.6,4576,Low
+Nike_1637,Accessories,5.64,North America,Winter,8209.53,No,154,1.9,4436,Low
+Nike_1638,Apparel,29.82,South America,Autumn,8115.36,Yes,958,2.9,4519,Low
+Nike_1639,Accessories,24.23,South America,Spring,14467.39,Yes,317,1.2,3587,Low
+Nike_1640,Accessories,1.34,Europe,Winter,18063.25,Yes,663,2.9,2972,Low
+Nike_1641,Apparel,19.02,South America,Winter,40394.46,Yes,643,2.7,6761,Low
+Nike_1642,Accessories,5.31,Asia,Summer,12172.56,Yes,294,4.1,654,Low
+Nike_1643,Apparel,26.57,South America,Winter,6984.15,Yes,401,2.4,4293,Low
+Nike_1644,Shoes,19.79,Europe,Spring,22729.44,Yes,747,4.9,12435,High
+Nike_1645,Apparel,30.66,Europe,Summer,23737.65,Yes,369,1.7,1244,Low
+Nike_1646,Shoes,40.28,Asia,Winter,25290.83,Yes,778,3.4,12804,Low
+Nike_1647,Accessories,14.98,South America,Summer,42210.66,No,806,1.4,1406,Low
+Nike_1648,Accessories,48.11,South America,Winter,9410.24,Yes,941,3.9,759,Low
+Nike_1649,Shoes,26.78,North America,Autumn,36677.39,No,956,5,4419,High
+Nike_1650,Accessories,30.91,Africa,Autumn,20207.55,No,174,4.3,1577,Low
+Nike_1651,Apparel,34.03,Europe,Spring,18949.11,Yes,742,3.2,5488,Low
+Nike_1652,Shoes,33.34,North America,Autumn,46964.44,No,590,2.9,6513,Low
+Nike_1653,Accessories,25.55,Europe,Autumn,16181.08,Yes,830,4.3,708,High
+Nike_1654,Shoes,21.44,North America,Autumn,33913.93,Yes,233,4.7,3972,Low
+Nike_1655,Apparel,2.69,Africa,Winter,17380.75,Yes,133,5,7532,Low
+Nike_1656,Apparel,1.1,North America,Winter,27821.47,Yes,957,2.6,1085,Low
+Nike_1657,Accessories,17.9,Europe,Summer,40383.18,Yes,353,5,1750,Low
+Nike_1658,Apparel,16.68,South America,Winter,44677.51,Yes,860,1.6,5350,Low
+Nike_1659,Shoes,19.38,Europe,Autumn,42741.38,Yes,533,2,8857,Low
+Nike_1660,Apparel,6.92,Asia,Winter,31198.13,Yes,61,1.4,6910,Low
+Nike_1661,Shoes,36.91,Asia,Spring,16196.73,Yes,138,2.1,3018,Low
+Nike_1662,Shoes,42.85,Asia,Summer,34755.5,Yes,144,4.1,8994,Low
+Nike_1663,Apparel,46.94,Asia,Summer,36945.73,Yes,666,4.4,6515,Low
+Nike_1664,Accessories,24.62,Africa,Winter,5481.14,Yes,136,4.1,2544,Low
+Nike_1665,Apparel,35.04,South America,Autumn,24764.47,Yes,747,3.5,5566,Low
+Nike_1666,Shoes,42.78,South America,Summer,42946.79,Yes,948,3.1,7960,Low
+Nike_1667,Shoes,20.91,Europe,Spring,27031.44,No,80,3.8,13438,Low
+Nike_1668,Apparel,15.47,North America,Spring,19011.89,No,282,2.6,5838,Low
+Nike_1669,Accessories,46.84,Europe,Summer,44230.9,Yes,196,4.4,921,Low
+Nike_1670,Accessories,25.78,Europe,Autumn,12014.63,No,12,3.7,1284,Low
+Nike_1671,Shoes,24.86,Europe,Autumn,14290.04,Yes,294,3.8,12989,Low
+Nike_1672,Shoes,8.92,Europe,Winter,35931.76,Yes,31,3.1,3787,Low
+Nike_1673,Accessories,5.41,South America,Winter,20859.62,No,175,4.5,1988,Low
+Nike_1674,Apparel,42.11,North America,Summer,37085.76,Yes,319,2,3859,Low
+Nike_1675,Shoes,30.71,Europe,Winter,12096.66,No,884,2.5,3513,Low
+Nike_1676,Shoes,16.29,South America,Winter,16352.11,Yes,486,4.1,12582,Low
+Nike_1677,Accessories,9.59,Europe,Winter,12049.13,Yes,507,3,1142,Low
+Nike_1678,Apparel,27.77,Asia,Spring,47880.96,Yes,443,4.6,7952,Low
+Nike_1679,Accessories,29.2,Europe,Winter,23243.18,Yes,767,2.4,3864,Low
+Nike_1680,Apparel,10.35,Europe,Summer,20174.9,Yes,243,2.5,7638,Low
+Nike_1681,Apparel,42.57,Africa,Autumn,5639.1,Yes,846,4.6,4648,Low
+Nike_1682,Apparel,4.21,Asia,Winter,11903.79,No,679,2.9,5420,Low
+Nike_1683,Shoes,17.8,North America,Autumn,23951.11,Yes,672,3.1,9144,Low
+Nike_1684,Accessories,34.02,Europe,Winter,8082.63,Yes,734,2.3,1793,Low
+Nike_1685,Accessories,13.71,North America,Summer,27983.27,Yes,385,2.1,4057,Low
+Nike_1686,Apparel,41.38,Asia,Spring,25475.69,No,739,3.6,4008,Low
+Nike_1687,Shoes,36.99,Europe,Summer,39522.57,Yes,255,1.5,14071,Low
+Nike_1688,Shoes,39.45,Africa,Spring,34691.12,Yes,312,4.5,3637,Low
+Nike_1689,Accessories,5.96,South America,Winter,25067.63,No,414,4.1,3539,Low
+Nike_1690,Shoes,7.03,Africa,Winter,15109.73,Yes,797,1.8,9104,Low
+Nike_1691,Shoes,14.32,Africa,Spring,37708.86,Yes,672,3.8,3422,High
+Nike_1692,Apparel,25.9,South America,Summer,36853.79,No,717,3.4,6423,Low
+Nike_1693,Shoes,37.4,South America,Summer,11898.33,No,926,1.7,12270,Low
+Nike_1694,Apparel,41.83,South America,Spring,46163.83,Yes,30,2.1,1332,Low
+Nike_1695,Accessories,35.22,Europe,Winter,7898.23,Yes,266,2.6,1423,Low
+Nike_1696,Shoes,46.43,North America,Spring,7476.7,No,408,3.8,7530,Low
+Nike_1697,Accessories,36.94,North America,Winter,13430.77,Yes,538,3.6,4585,Low
+Nike_1698,Accessories,15.31,South America,Spring,45925.74,No,60,3.1,3161,Low
+Nike_1699,Shoes,13.25,Africa,Winter,28399.92,Yes,456,4.1,3855,Low
+Nike_1700,Shoes,34.81,Asia,Spring,40457.34,Yes,279,4,8999,Low
+Nike_1701,Accessories,9.64,South America,Autumn,15252.94,Yes,836,3.5,1718,Low
+Nike_1702,Shoes,4.64,Africa,Winter,27059.99,No,604,4.1,11585,High
+Nike_1703,Apparel,26.61,Africa,Summer,21123.03,No,827,2.3,7513,Low
+Nike_1704,Apparel,41.08,Europe,Spring,42252.29,Yes,645,4.5,6041,Low
+Nike_1705,Shoes,5.07,Europe,Summer,6017.2,No,811,3.5,8813,Low
+Nike_1706,Accessories,39.59,North America,Spring,15972.92,Yes,271,4.3,3011,Low
+Nike_1707,Shoes,40.58,North America,Summer,11865.84,Yes,374,3.2,4419,Low
+Nike_1708,Shoes,24.11,Asia,Summer,43663.51,No,58,1.9,9792,Low
+Nike_1709,Accessories,2.87,Asia,Spring,26039.47,No,527,3.2,4848,Low
+Nike_1710,Accessories,8.73,Asia,Spring,23189.9,No,638,2.5,3405,Low
+Nike_1711,Apparel,35.37,Asia,Summer,25226.72,No,127,3.8,4287,Low
+Nike_1712,Accessories,35.59,Africa,Summer,48736.6,Yes,462,2.9,4043,Low
+Nike_1713,Apparel,44.92,Africa,Summer,43262.03,Yes,784,4.3,7853,Low
+Nike_1714,Accessories,29.13,North America,Winter,36786.59,No,874,3.7,4254,High
+Nike_1715,Shoes,6.21,Europe,Winter,18071.55,Yes,982,3.7,11406,High
+Nike_1716,Apparel,6.07,Europe,Autumn,12432.78,Yes,956,1.9,7139,Low
+Nike_1717,Apparel,36.06,South America,Winter,46464.51,Yes,895,4.9,4166,Low
+Nike_1718,Apparel,9.19,Africa,Winter,24038.4,Yes,650,4.4,5810,High
+Nike_1719,Shoes,16.42,Asia,Spring,17544.01,No,406,4.2,6041,Low
+Nike_1720,Shoes,24.36,Asia,Autumn,26191.44,Yes,692,2.3,3308,Low
+Nike_1721,Shoes,1.24,South America,Autumn,46303.13,No,36,3.1,12494,Low
+Nike_1722,Shoes,12.44,Europe,Winter,22418.03,Yes,720,1.5,7779,Low
+Nike_1723,Shoes,20.39,Asia,Spring,30318.84,Yes,381,3.2,8985,Low
+Nike_1724,Apparel,13.98,Europe,Spring,41133.48,Yes,908,1.6,7417,Low
+Nike_1725,Shoes,6.82,South America,Autumn,24220.96,Yes,835,3.2,13834,Low
+Nike_1726,Apparel,36.4,Europe,Spring,15509.38,Yes,866,3.6,7390,Low
+Nike_1727,Shoes,40.66,Europe,Summer,49753.66,Yes,106,2.6,9593,Low
+Nike_1728,Accessories,12.87,Europe,Winter,48045.69,Yes,538,3,2308,Low
+Nike_1729,Apparel,38.72,Asia,Summer,42956.56,Yes,694,4.5,5810,Low
+Nike_1730,Accessories,19.28,North America,Autumn,35976.82,Yes,983,1.4,2101,Low
+Nike_1731,Apparel,25.33,Africa,Autumn,18268.95,Yes,622,4.2,6961,High
+Nike_1732,Accessories,42.8,Europe,Spring,46103.58,Yes,195,1.7,3200,Low
+Nike_1733,Shoes,37.5,Europe,Spring,17400.05,Yes,705,1.1,10003,Low
+Nike_1734,Shoes,40.26,Europe,Autumn,41036.43,No,959,1.7,5498,Low
+Nike_1735,Shoes,6.84,North America,Autumn,46321.62,Yes,224,4.1,8891,Low
+Nike_1736,Apparel,3.49,South America,Summer,32135.17,No,260,2.6,7155,Low
+Nike_1737,Accessories,44.67,Asia,Summer,41137.53,No,225,4.5,2130,Low
+Nike_1738,Shoes,19.39,North America,Spring,40626.28,Yes,38,3.1,11078,Low
+Nike_1739,Accessories,14.39,Europe,Summer,13692.1,No,111,1.1,921,Low
+Nike_1740,Accessories,36.23,North America,Spring,35056.6,Yes,132,3.9,2565,Low
+Nike_1741,Shoes,41.82,North America,Spring,9206.06,No,63,1.4,6479,Low
+Nike_1742,Shoes,43.12,North America,Winter,27853.26,No,292,4.2,11645,Low
+Nike_1743,Accessories,15.8,South America,Spring,12300.6,Yes,623,1.7,4778,Low
+Nike_1744,Shoes,42.61,Africa,Summer,23735.73,Yes,126,2.4,4887,Low
+Nike_1745,Shoes,2.05,Asia,Autumn,42484.19,Yes,625,4,9790,High
+Nike_1746,Shoes,2.48,South America,Autumn,49422.55,Yes,566,4.8,5040,High
+Nike_1747,Apparel,31.18,South America,Summer,19308.19,Yes,123,2.5,3812,Low
+Nike_1748,Accessories,3.16,Africa,Autumn,28938.01,Yes,864,4.3,2663,High
+Nike_1749,Accessories,16.23,South America,Spring,28008.41,Yes,552,1.8,4090,Low
+Nike_1750,Apparel,33.64,North America,Autumn,47948.07,Yes,685,4.2,4079,Low
+Nike_1751,Accessories,16.86,North America,Summer,26536.27,No,986,3.6,2915,High
+Nike_1752,Shoes,8.98,Europe,Autumn,36459.78,No,710,1.8,12931,Low
+Nike_1753,Accessories,14.07,South America,Spring,46480.52,Yes,302,2.2,3862,Low
+Nike_1754,Shoes,22.88,Europe,Spring,21802.04,Yes,204,1.5,9405,Low
+Nike_1755,Apparel,23.77,Asia,Summer,45595.5,Yes,301,2.5,1547,Low
+Nike_1756,Shoes,39.15,North America,Summer,46285.53,Yes,896,1.8,5407,Low
+Nike_1757,Accessories,37.51,Asia,Summer,46879.81,No,270,3.6,4073,Low
+Nike_1758,Accessories,22.84,Africa,Winter,17170.08,Yes,951,5,1198,High
+Nike_1759,Accessories,42.28,North America,Winter,23016,Yes,216,1,522,Low
+Nike_1760,Apparel,5.71,Asia,Spring,44167.82,No,573,3.2,6644,Low
+Nike_1761,Apparel,12.77,Africa,Winter,21162.28,No,58,3.3,7800,Low
+Nike_1762,Accessories,41.4,Asia,Winter,32011.39,Yes,15,4.7,3916,Low
+Nike_1763,Shoes,18.9,Africa,Autumn,10312.45,Yes,388,3,4085,Low
+Nike_1764,Apparel,49.06,Africa,Winter,7532.37,Yes,403,3.2,7952,Low
+Nike_1765,Accessories,23.31,North America,Autumn,23539.73,Yes,895,2.9,1221,Low
+Nike_1766,Accessories,39.6,Europe,Summer,31051.24,No,233,2.1,1764,Low
+Nike_1767,Apparel,20.12,Africa,Autumn,22671.46,Yes,32,1.2,1855,Low
+Nike_1768,Apparel,21.25,Africa,Autumn,30998.11,Yes,666,2.6,2896,Low
+Nike_1769,Apparel,19.14,North America,Summer,28178.8,No,119,1.2,3381,Low
+Nike_1770,Shoes,35.95,Europe,Summer,35856.83,No,733,3.2,7635,Low
+Nike_1771,Shoes,27.38,South America,Spring,34228.96,No,821,2.2,11740,Low
+Nike_1772,Accessories,47.19,South America,Spring,24091.06,Yes,562,3.1,3772,Low
+Nike_1773,Apparel,12.54,Europe,Spring,24124.79,Yes,408,1.5,1822,Low
+Nike_1774,Shoes,5.03,Asia,Spring,11335.03,Yes,181,4.7,13559,Low
+Nike_1775,Apparel,19.66,North America,Autumn,28095.74,Yes,707,4.6,2680,High
+Nike_1776,Accessories,30.84,Europe,Autumn,31423.06,Yes,735,1.8,3845,Low
+Nike_1777,Shoes,43.04,South America,Spring,26442.02,Yes,315,2.4,10056,Low
+Nike_1778,Shoes,17.31,Africa,Winter,19656.83,Yes,573,3.5,4753,Low
+Nike_1779,Shoes,32.69,South America,Spring,37474.18,No,591,1.4,7090,Low
+Nike_1780,Accessories,17.51,Africa,Winter,8359.77,Yes,717,2.4,1537,Low
+Nike_1781,Apparel,30.86,North America,Summer,46149.82,No,968,2,6357,Low
+Nike_1782,Shoes,44.24,Africa,Autumn,5928.95,Yes,963,4.7,10529,Low
+Nike_1783,Accessories,11.57,Europe,Autumn,48305.76,No,160,4.4,1240,Low
+Nike_1784,Apparel,20.21,Africa,Winter,25806,Yes,437,3.3,2645,Low
+Nike_1785,Accessories,49.66,Asia,Spring,23570.15,No,630,3.1,3923,Low
+Nike_1786,Apparel,43.43,Europe,Autumn,16539.98,Yes,476,4.7,6842,Low
+Nike_1787,Accessories,28.23,North America,Winter,5453.2,Yes,639,4.7,936,High
+Nike_1788,Apparel,25.83,Europe,Summer,17365.56,No,886,4.9,4218,High
+Nike_1789,Shoes,14.23,Asia,Summer,9923,Yes,616,1.5,11896,Low
+Nike_1790,Apparel,25.86,North America,Autumn,34691.94,Yes,777,1.6,6769,Low
+Nike_1791,Accessories,42.41,South America,Spring,19358.37,No,565,3.7,4117,Low
+Nike_1792,Accessories,34.26,Asia,Winter,39523.07,No,957,3.2,645,Low
+Nike_1793,Apparel,14.5,North America,Autumn,14311.23,Yes,76,1.1,7203,Low
+Nike_1794,Shoes,10.07,Africa,Summer,45510.57,Yes,165,1.2,9643,Low
+Nike_1795,Shoes,13.26,Europe,Spring,28534.17,Yes,844,4.6,4085,High
+Nike_1796,Apparel,8.49,North America,Winter,10152.78,Yes,215,4.5,1555,Low
+Nike_1797,Apparel,4.78,Europe,Autumn,23038.04,No,795,2.4,3426,Low
+Nike_1798,Accessories,20.96,Africa,Winter,14304.22,Yes,164,4.6,858,Low
+Nike_1799,Shoes,5.66,North America,Spring,13985.84,Yes,700,3.4,9270,Low
+Nike_1800,Apparel,8.6,South America,Spring,27786.64,No,518,4.2,1547,High
+Nike_1801,Shoes,27.37,Asia,Summer,35235.14,Yes,581,2.7,6948,Low
+Nike_1802,Apparel,8.23,North America,Spring,46022.82,Yes,83,1.5,2568,Low
+Nike_1803,Apparel,3.19,Africa,Autumn,27597.29,Yes,58,2.7,7018,Low
+Nike_1804,Shoes,15.87,North America,Winter,48462.74,Yes,792,2.8,13897,Low
+Nike_1805,Apparel,11.02,Europe,Spring,47373.57,Yes,476,3.2,2205,Low
+Nike_1806,Apparel,25.77,North America,Spring,43927.81,Yes,594,1.4,6706,Low
+Nike_1807,Accessories,5.12,South America,Autumn,27498.98,Yes,717,5,4701,High
+Nike_1808,Apparel,37.59,North America,Winter,11340.68,Yes,920,2,5407,Low
+Nike_1809,Apparel,45.31,Asia,Winter,14805.7,Yes,188,1.8,6169,Low
+Nike_1810,Apparel,37.17,North America,Summer,34145.15,Yes,57,3.1,1257,Low
+Nike_1811,Accessories,26.64,Europe,Summer,23978.97,Yes,81,3.1,3911,Low
+Nike_1812,Shoes,43.03,North America,Winter,11606.07,Yes,122,2.8,6255,Low
+Nike_1813,Accessories,34.75,South America,Autumn,26554.73,Yes,766,4.1,654,Low
+Nike_1814,Accessories,0.53,Africa,Autumn,5784.37,Yes,906,3.1,2322,Low
+Nike_1815,Shoes,19.7,North America,Summer,38025.29,Yes,912,3.4,6672,Low
+Nike_1816,Accessories,42.55,North America,Spring,8311.16,Yes,830,3.9,2279,Low
+Nike_1817,Shoes,17.29,Asia,Autumn,33310.11,No,168,1.1,9567,Low
+Nike_1818,Accessories,1.76,South America,Spring,40685.46,Yes,795,3.3,4360,Low
+Nike_1819,Shoes,37.31,Africa,Autumn,10968.97,No,789,4.5,11092,Low
+Nike_1820,Apparel,40.1,Europe,Winter,28338.74,No,825,1.1,2830,Low
+Nike_1821,Accessories,8.03,North America,Summer,40058.04,Yes,39,2.6,1319,Low
+Nike_1822,Accessories,26.87,Africa,Spring,16728.51,Yes,106,4.7,1897,Low
+Nike_1823,Accessories,9.6,Europe,Spring,12331.25,No,260,2.4,2799,Low
+Nike_1824,Accessories,35.96,South America,Winter,20156.86,Yes,528,2.8,4897,Low
+Nike_1825,Apparel,13.58,South America,Autumn,29961.46,No,101,4.9,5325,Low
+Nike_1826,Accessories,15.81,Africa,Spring,30887.58,Yes,122,1.8,2519,Low
+Nike_1827,Apparel,42.25,Europe,Autumn,10889.44,Yes,268,1.3,4559,Low
+Nike_1828,Apparel,23.82,South America,Winter,25590.6,Yes,116,4.4,4715,Low
+Nike_1829,Apparel,33.49,Africa,Summer,17072.7,Yes,584,4.5,2980,Low
+Nike_1830,Apparel,20.12,South America,Spring,42891.09,Yes,399,2.9,1095,Low
+Nike_1831,Shoes,14.9,South America,Autumn,19110.88,Yes,367,3.1,14354,Low
+Nike_1832,Shoes,31.27,South America,Spring,42741.7,No,792,4.3,7318,Low
+Nike_1833,Accessories,7.74,Asia,Autumn,24285.41,No,208,4,2948,Low
+Nike_1834,Shoes,18.65,Europe,Autumn,37696.36,Yes,436,2.1,3224,Low
+Nike_1835,Shoes,10.45,Africa,Autumn,27952.71,No,487,1.1,13062,Low
+Nike_1836,Accessories,34.79,Africa,Winter,32988.32,No,868,2.9,1878,Low
+Nike_1837,Accessories,47.21,Europe,Summer,22791.04,No,858,4.4,3828,Low
+Nike_1838,Accessories,49.78,Europe,Spring,39569.3,Yes,512,4.6,4807,Low
+Nike_1839,Shoes,22.51,Europe,Summer,24133.52,No,667,4.8,10097,High
+Nike_1840,Shoes,12.63,Europe,Autumn,25585.77,Yes,927,4.5,3962,High
+Nike_1841,Accessories,22.14,North America,Autumn,28295.54,Yes,582,3.3,869,Low
+Nike_1842,Apparel,42.36,Africa,Summer,42432.09,No,129,2.8,4696,Low
+Nike_1843,Accessories,10.3,North America,Summer,34672.05,Yes,582,4.1,2038,High
+Nike_1844,Apparel,47.6,South America,Spring,20712.22,Yes,318,4,7294,Low
+Nike_1845,Apparel,17.09,South America,Autumn,35164.38,No,547,3.2,7786,Low
+Nike_1846,Accessories,49.29,Africa,Summer,33909.2,Yes,636,1.3,2849,Low
+Nike_1847,Accessories,41.93,South America,Winter,46895.87,No,484,4.7,4504,Low
+Nike_1848,Accessories,40.43,Europe,Autumn,42863.74,No,561,2.8,3255,Low
+Nike_1849,Shoes,15.9,North America,Autumn,34135.11,Yes,353,2.5,12133,Low
+Nike_1850,Apparel,0.44,Europe,Spring,20367.82,Yes,637,3.5,4467,Low
+Nike_1851,Shoes,19.11,South America,Winter,40080.94,No,145,3.7,7390,Low
+Nike_1852,Shoes,15.09,North America,Spring,30884.37,Yes,286,1.8,5458,Low
+Nike_1853,Accessories,1.87,Europe,Winter,49337.15,No,998,4.3,1537,High
+Nike_1854,Shoes,25.27,Africa,Spring,16137.78,No,820,2.2,4115,Low
+Nike_1855,Accessories,20.15,Europe,Winter,8584.51,Yes,542,1.7,1497,Low
+Nike_1856,Apparel,31.73,South America,Winter,8145.13,Yes,908,2.6,2263,Low
+Nike_1857,Accessories,31.06,North America,Winter,33801.37,No,40,3.9,1117,Low
+Nike_1858,Shoes,6.04,Africa,Summer,47266.71,Yes,256,4.9,10597,Low
+Nike_1859,Shoes,48.85,North America,Autumn,5086.94,Yes,420,4.2,8136,Low
+Nike_1860,Accessories,9.35,Africa,Winter,37659.7,No,36,4.8,3987,Low
+Nike_1861,Accessories,22.26,North America,Summer,34567.93,No,82,1.6,1541,Low
+Nike_1862,Shoes,24.41,South America,Summer,37953.69,Yes,962,1.3,9792,Low
+Nike_1863,Apparel,40.65,Africa,Spring,20993.24,Yes,106,3.2,1820,Low
+Nike_1864,Apparel,4.96,Asia,Autumn,41922.34,Yes,682,2.2,6736,Low
+Nike_1865,Accessories,21.43,North America,Autumn,7011.81,No,355,4.3,2092,Low
+Nike_1866,Apparel,31.43,North America,Spring,38994.4,No,485,3.7,3302,Low
+Nike_1867,Shoes,10.76,Europe,Autumn,17018.24,No,309,4.9,13798,Low
+Nike_1868,Accessories,31.37,Africa,Spring,26457.7,Yes,308,2,4117,Low
+Nike_1869,Shoes,46.18,Asia,Summer,42018.63,No,296,2.9,3604,Low
+Nike_1870,Shoes,49.88,South America,Summer,17211.16,No,894,3,10274,Low
+Nike_1871,Apparel,1.62,Europe,Winter,13334.34,Yes,458,2,5145,Low
+Nike_1872,Accessories,11.78,Asia,Spring,35659.09,Yes,221,3.4,3260,Low
+Nike_1873,Accessories,15.52,Africa,Summer,29002.77,No,85,2.8,1454,Low
+Nike_1874,Apparel,19.96,Asia,Summer,28148.17,Yes,410,2.8,4086,Low
+Nike_1875,Shoes,12.11,North America,Spring,16554.63,Yes,664,2.5,10313,Low
+Nike_1876,Shoes,10.17,North America,Summer,6569.61,Yes,43,1.1,5235,Low
+Nike_1877,Shoes,47.73,Europe,Autumn,23462.11,Yes,507,3.1,5944,Low
+Nike_1878,Shoes,45.93,Africa,Summer,9795.18,Yes,857,2.3,12786,Low
+Nike_1879,Accessories,2.35,Africa,Spring,45769.51,Yes,525,1,2483,Low
+Nike_1880,Accessories,16.94,Asia,Autumn,6856.26,No,337,2.2,4057,Low
+Nike_1881,Apparel,20.26,Europe,Autumn,24424.29,No,107,2.1,7155,Low
+Nike_1882,Apparel,11.95,Africa,Summer,7351.05,No,375,2.6,1909,Low
+Nike_1883,Accessories,31.44,North America,Winter,9299.47,Yes,738,1.5,2859,Low
+Nike_1884,Accessories,32.02,Asia,Autumn,34649,No,472,3,2944,Low
+Nike_1885,Shoes,42.53,South America,Spring,34120.01,No,37,3.8,8234,Low
+Nike_1886,Shoes,37.04,North America,Winter,6487.35,Yes,722,3.5,14413,Low
+Nike_1887,Apparel,27.13,Europe,Winter,5050.92,Yes,395,4.2,3812,Low
+Nike_1888,Accessories,32.68,Africa,Autumn,8546.81,Yes,282,2.8,1567,Low
+Nike_1889,Apparel,13.7,North America,Summer,39334.95,No,835,3.1,3829,Low
+Nike_1890,Accessories,29.65,South America,Winter,31305.94,Yes,136,4.2,4128,Low
+Nike_1891,Shoes,24.46,South America,Summer,6715.32,No,211,2.7,11455,Low
+Nike_1892,Apparel,6.67,Europe,Autumn,26964.37,Yes,530,3.8,5069,High
+Nike_1893,Apparel,12.13,North America,Spring,37041.32,Yes,296,2.7,7317,Low
+Nike_1894,Accessories,14.58,Asia,Winter,44102.81,No,459,2.7,2991,Low
+Nike_1895,Shoes,46.22,North America,Spring,47031.64,Yes,97,4,10023,Low
+Nike_1896,Apparel,11.52,South America,Summer,19734.83,Yes,327,1.7,7799,Low
+Nike_1897,Shoes,14.46,Europe,Summer,11112.46,No,28,2.4,6205,Low
+Nike_1898,Apparel,18.47,Europe,Spring,15661.67,No,602,1.9,5798,Low
+Nike_1899,Shoes,33.19,Asia,Autumn,39927.72,Yes,116,2.4,8060,Low
+Nike_1900,Accessories,5.91,Europe,Autumn,48716.79,Yes,467,1.9,2824,Low
+Nike_1901,Apparel,47.7,Europe,Winter,25987.71,Yes,320,3.3,5568,Low
+Nike_1902,Apparel,43.28,Europe,Winter,18740.89,No,421,4.2,2314,Low
+Nike_1903,Shoes,28.86,Europe,Autumn,24313.58,Yes,751,4.1,8565,High
+Nike_1904,Shoes,33.7,Europe,Autumn,18716.59,Yes,633,2.5,12013,Low
+Nike_1905,Apparel,0.83,South America,Spring,16541.94,Yes,741,5,2438,High
+Nike_1906,Accessories,16.95,North America,Summer,31718.78,No,644,3.4,4043,Low
+Nike_1907,Shoes,39.78,Africa,Summer,5708.12,No,507,2.6,6947,Low
+Nike_1908,Shoes,3.87,Europe,Winter,16679.85,No,253,4.3,3594,Low
+Nike_1909,Shoes,14.12,Africa,Autumn,34762.19,Yes,699,3.9,12053,High
+Nike_1910,Apparel,29.26,Africa,Spring,6442.82,No,586,4,4648,High
+Nike_1911,Apparel,12.82,South America,Winter,8744.08,Yes,389,1.8,3197,Low
+Nike_1912,Apparel,46.7,Europe,Spring,18202.83,Yes,524,2.9,2447,Low
+Nike_1913,Apparel,6.55,Africa,Autumn,44501.22,No,216,4.4,4554,Low
+Nike_1914,Accessories,39.87,Europe,Autumn,39419.88,Yes,957,3,4691,Low
+Nike_1915,Accessories,25.4,Asia,Autumn,5997.05,Yes,403,3.7,3619,Low
+Nike_1916,Apparel,37.52,Asia,Summer,27577.08,No,30,3.4,6411,Low
+Nike_1917,Accessories,15.54,Asia,Autumn,17360.94,Yes,814,4.4,3134,High
+Nike_1918,Shoes,25.72,Africa,Winter,34189.05,Yes,536,2.1,7412,Low
+Nike_1919,Shoes,42.84,Asia,Summer,37469.92,Yes,352,3.3,6944,Low
+Nike_1920,Shoes,23.34,South America,Spring,43828.82,Yes,727,1.5,9171,Low
+Nike_1921,Apparel,17.99,South America,Winter,26393.73,No,984,3.8,3780,High
+Nike_1922,Shoes,26.81,Africa,Winter,49750.25,Yes,211,3.9,5429,Low
+Nike_1923,Accessories,35.87,Europe,Spring,49099.37,No,129,1.2,606,Low
+Nike_1924,Apparel,22.18,North America,Summer,44697.5,Yes,658,3.7,5700,High
+Nike_1925,Accessories,46.94,Europe,Winter,30869.13,Yes,821,2.7,1762,Low
+Nike_1926,Shoes,14.75,Europe,Winter,22910.29,Yes,816,1.5,14659,Low
+Nike_1927,Shoes,23.77,Europe,Winter,21397.38,No,398,2.7,13294,Low
+Nike_1928,Shoes,37.85,Europe,Summer,5545.61,Yes,546,1.8,5997,Low
+Nike_1929,Apparel,34.46,North America,Summer,16212.85,No,833,2.7,1547,Low
+Nike_1930,Accessories,43.18,Asia,Summer,37346.37,Yes,243,2.5,2725,Low
+Nike_1931,Apparel,49.84,Europe,Winter,32163.44,No,642,4,2500,Low
+Nike_1932,Apparel,21.34,South America,Autumn,46239,No,611,4.1,1988,High
+Nike_1933,Shoes,5.56,Africa,Spring,7251,No,329,3.4,12322,Low
+Nike_1934,Apparel,1.52,Africa,Autumn,11987.45,No,721,1.1,6992,Low
+Nike_1935,Apparel,36.34,South America,Summer,40515.97,Yes,991,4.7,7913,Low
+Nike_1936,Shoes,43.7,Europe,Winter,21132.84,No,189,3.7,14967,Low
+Nike_1937,Apparel,11.04,North America,Winter,10325.54,Yes,866,1.1,1113,Low
+Nike_1938,Shoes,7.92,Asia,Autumn,49840.27,Yes,377,4.3,4017,Low
+Nike_1939,Shoes,3.11,Africa,Autumn,40426.26,Yes,85,1.8,14653,Low
+Nike_1940,Shoes,41.14,Asia,Spring,23393.35,Yes,658,3.3,4159,Low
+Nike_1941,Shoes,15.57,North America,Winter,42050.64,Yes,659,2.9,10719,Low
+Nike_1942,Apparel,20.08,Africa,Autumn,35627.17,Yes,505,2.7,1184,Low
+Nike_1943,Shoes,25.14,Asia,Spring,40548.86,Yes,531,4.6,13494,High
+Nike_1944,Shoes,41.97,North America,Summer,41684.29,Yes,210,2.7,13242,Low
+Nike_1945,Apparel,32.54,Asia,Autumn,8812.79,Yes,839,1.3,2525,Low
+Nike_1946,Apparel,30.75,Europe,Summer,33033.78,No,355,4.8,3549,Low
+Nike_1947,Accessories,8.78,North America,Spring,5305.35,No,492,4.7,1452,Low
+Nike_1948,Apparel,25.66,Asia,Summer,6955.53,No,228,3.7,2608,Low
+Nike_1949,Apparel,35.77,Europe,Winter,45679.1,Yes,69,2.9,1106,Low
+Nike_1950,Accessories,48.66,Europe,Winter,28740.37,Yes,668,1.4,3828,Low
+Nike_1951,Apparel,10.07,North America,Summer,38115.59,No,628,4.2,3101,High
+Nike_1952,Apparel,0.48,South America,Winter,42732.54,No,559,1.3,2307,Low
+Nike_1953,Apparel,3.77,Africa,Spring,47731.4,No,655,1.3,1535,Low
+Nike_1954,Apparel,18.79,North America,Winter,44120.88,Yes,920,3.1,4302,Low
+Nike_1955,Accessories,41.03,Europe,Summer,26749.02,Yes,230,1.6,2325,Low
+Nike_1956,Apparel,0.36,Europe,Summer,20118.66,No,824,1,3571,Low
+Nike_1957,Apparel,22.84,North America,Summer,11952.2,Yes,950,2.7,2280,Low
+Nike_1958,Accessories,16.46,South America,Autumn,23014.47,Yes,511,1.5,3726,Low
+Nike_1959,Shoes,2.62,Africa,Summer,21492.21,No,142,1.6,6920,Low
+Nike_1960,Accessories,22.51,Asia,Spring,30180.87,No,855,1.3,2845,Low
+Nike_1961,Shoes,12.74,North America,Winter,34947.92,Yes,62,1.8,9421,Low
+Nike_1962,Accessories,17.59,Africa,Winter,49024.65,Yes,459,3.9,3359,Low
+Nike_1963,Accessories,35.28,Africa,Autumn,37777.38,No,71,4.2,2568,Low
+Nike_1964,Apparel,26.08,Europe,Autumn,33968.68,Yes,32,2.8,1424,Low
+Nike_1965,Shoes,6.23,Asia,Spring,20079.16,No,53,3,10769,Low
+Nike_1966,Apparel,48.07,North America,Summer,6552.67,No,829,1.1,1530,Low
+Nike_1967,Shoes,31.8,Europe,Autumn,17965.63,No,567,1.3,9590,Low
+Nike_1968,Accessories,38.29,Europe,Winter,39580.16,No,668,2,3433,Low
+Nike_1969,Accessories,3.96,South America,Autumn,14237.24,Yes,737,3.2,4050,Low
+Nike_1970,Shoes,2.35,Africa,Autumn,37048.47,Yes,861,4,11611,High
+Nike_1971,Apparel,0.97,North America,Summer,31090.09,Yes,56,3.4,1260,Low
+Nike_1972,Apparel,9.44,North America,Autumn,12733.56,Yes,868,2.6,4051,Low
+Nike_1973,Apparel,20.72,North America,Spring,16773.12,Yes,829,1.5,2128,Low
+Nike_1974,Apparel,46.79,Europe,Winter,27333.66,Yes,33,4.1,7777,Low
+Nike_1975,Accessories,22.85,South America,Summer,23826.86,No,666,2.5,1475,Low
+Nike_1976,Accessories,14.51,Asia,Winter,40035.37,Yes,98,3.9,688,Low
+Nike_1977,Accessories,28.1,Europe,Spring,38048.21,Yes,183,3.1,3676,Low
+Nike_1978,Accessories,5.6,Asia,Spring,30855.85,Yes,585,4,2006,High
+Nike_1979,Accessories,30.48,South America,Autumn,42002.36,Yes,128,4.6,4959,Low
+Nike_1980,Apparel,28.42,Africa,Autumn,30320.13,Yes,744,4.7,4240,High
+Nike_1981,Apparel,39.6,North America,Autumn,48397.52,Yes,677,3.1,2807,Low
+Nike_1982,Apparel,49.33,Asia,Winter,14775.08,Yes,187,3,2578,Low
+Nike_1983,Apparel,12.54,Europe,Spring,37135.94,No,841,2.1,1030,Low
+Nike_1984,Accessories,25.48,Asia,Summer,21647.49,No,933,4.7,2715,High
+Nike_1985,Accessories,45.44,Africa,Autumn,17553.48,No,351,2.8,1905,Low
+Nike_1986,Accessories,39.26,North America,Winter,13117.44,Yes,577,1.5,1257,Low
+Nike_1987,Shoes,24.37,Asia,Autumn,29862.66,Yes,68,2.7,3189,Low
+Nike_1988,Apparel,47.27,Africa,Spring,14696.12,Yes,910,1.5,2261,Low
+Nike_1989,Apparel,2.86,Europe,Summer,14015.79,Yes,447,3,2083,Low
+Nike_1990,Accessories,46.55,South America,Spring,49573.94,Yes,437,3.2,2790,Low
+Nike_1991,Apparel,2.53,Europe,Winter,41078.63,Yes,435,2.4,5188,Low
+Nike_1992,Apparel,27.37,North America,Autumn,38672.46,No,977,1.3,3812,Low
+Nike_1993,Accessories,44.52,Europe,Spring,40732.73,Yes,390,4.8,4552,Low
+Nike_1994,Shoes,13.14,Europe,Winter,48601.53,Yes,495,4.1,4759,Low
+Nike_1995,Shoes,23.61,Europe,Autumn,30797.45,Yes,741,4.4,5814,High
+Nike_1996,Shoes,16.22,Europe,Summer,14910.97,Yes,194,2.5,13466,Low
+Nike_1997,Accessories,47.61,North America,Spring,43799.43,No,568,4,3062,Low
+Nike_1998,Apparel,41.18,Africa,Autumn,38422.88,Yes,469,2.9,3109,Low
+Nike_1999,Accessories,35.45,Asia,Autumn,23643.87,Yes,898,1.8,4721,Low
+Nike_2000,Accessories,29.38,South America,Autumn,26310.63,Yes,930,1.5,4824,Low
